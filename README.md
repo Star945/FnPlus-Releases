@@ -5,7 +5,8 @@
 本仓库为 **FnPlus** 官方公开分发仓库，提供 **Windows / macOS 安装包、SHA-256 完整性校验、公开问题反馈（Issues）** 以及 **87 款经过官方说明书 / QMK 固件逐键核验的机械键盘 Fn 配置文件（`profiles/`）**。
 
 - 🌐 **官方网站**：[https://fnplus.xunshanai.com](https://fnplus.xunshanai.com)
-- 📦 **最新版本下载（v0.2.0）**：[前往 Releases 下载安装包与查看 SHA-256](https://github.com/Star945/FnPlus-Releases/releases/latest)
+- 📦 **最新版本下载（v0.2.1）**：[前往 Releases 下载安装包与查看 SHA-256](https://github.com/Star945/FnPlus-Releases/releases/latest)
+- ☁️ **国内蓝奏云高速备用网盘**：[前往蓝奏云文件夹](https://wwasg.lanzouv.com/b01jtn022d)（提取码：`a8qt`，含 `.zip` 打包版，不限速）
 - 💖 **正版永久买断（7 天免费试用 · 限时 8 折 ¥3.99 / 3 台设备）**：[爱发电官方主页 (afdian.com/a/xunshanai)](https://afdian.com/a/xunshanai)
 - 🐛 **问题反馈 / 键盘纠错 / 新型号适配**：[提交 Issue](https://github.com/Star945/FnPlus-Releases/issues/new/choose)
 
@@ -21,14 +22,16 @@
 
 ---
 
-## 快速下载（v0.2.0）
+## 快速下载（v0.2.1）
 
 | 平台 | 推荐安装包 | 官网加速直链 |
 |---|---|---|
-| **Windows (x64 安装版)** | `FnPlus_0.2.0_x64-setup.exe` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/win-setup) |
-| **Windows (x64 免安装绿色版)** | `FnPlus_0.2.0_x64_portable.exe` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/win-portable) |
-| **macOS (Apple Silicon M1–M4)** | `FnPlus_0.2.0_aarch64.dmg` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/mac-arm64) |
-| **macOS (Intel x64)** | `FnPlus_0.2.0_x64.dmg` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/mac-x64) |
+| **Windows (x64 安装版)** | `FnPlus_0.2.1_x64-setup.exe` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/win-setup) |
+| **Windows (x64 免安装绿色版)** | `FnPlus_0.2.1_x64_portable.exe` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/win-portable) |
+| **macOS (Apple Silicon M1–M4)** | `FnPlus_0.2.1_aarch64.dmg` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/mac-arm64) |
+| **macOS (Intel x64)** | `FnPlus_0.2.1_x64.dmg` | [立即下载](https://fnplus.xunshanai.com/api/v1/releases/download/mac-x64) |
+
+> **国内蓝奏云高速备用**：如果 GitHub 或直链下载较慢，可前往 [蓝奏云文件夹](https://wwasg.lanzouv.com/b01jtn022d)（提取码：`a8qt`）直接下载对应平台的 `.zip` 解压即用。
 
 > **macOS 首次安装提示**：未公证独立应用首次打开若提示「Apple 无法验证 FnPlus」，将 `FnPlus.app` 拖入「应用程序」后在终端执行：
 > ```bash
