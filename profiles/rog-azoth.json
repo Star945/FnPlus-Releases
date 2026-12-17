@@ -1,0 +1,219 @@
+{
+  "id": "rog-azoth",
+  "brand": "ROG",
+  "model": "夜魔 Azoth / Azoth Extreme",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "ROG 夜魔 Azoth / Azoth Extreme"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电池电量、连接状态（有线/2.4G/蓝牙）、当前配置文件及 Caps/Scroll Lock 状态直接通过右上角 2 英寸 OLED 屏幕查看。；Fn + Tab 切换 Windows/PC 与 Mac 模式。；长按 Fn + Esc 直至指示灯闪烁绿灯恢复出厂设置（ASUS 支持说明提到约 10-15 秒）。；Fn 键在 ASUS Armoury Crate 中为硬件层硬编码，不可重映射；Win 键锁定可在 Armoury Crate 的按键禁用设置中配置。；特殊硬件/扩展功能键：Fn + Ins（Pause 暂停键）",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘背部配备三档物理连接开关：左档 = 蓝牙模式，中档 = USB 有线模式，右档 = 2.4GHz RF 无线模式（ROG SpeedNova）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "将背部开关拨至左档蓝牙模式；长按侧面功能切换键 3 秒并按压控制旋钮进入（或退出）配对模式；前后拨动三向控制旋钮在已配对的蓝牙主机之间切换。"
+    },
+    "wireless24g": {
+      "steps": "将背部开关拨至右档 2.4GHz RF 无线模式，并将附带的 2.4GHz USB 接收器插入电脑。"
+    },
+    "wired": {
+      "steps": "将背部开关拨至中档 USB 模式，通过 USB-C 数据线连接电脑。"
+    },
+    "systemSwitch": "通过 Fn + Tab 在 Windows (PC) 模式与 Mac 模式之间切换。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard/ROG_Azoth/Q20535_M701_ROG_AZOTH_QSG_WEB.pdf）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方 PDF] ASUS ROG Azoth (M701) Official Quick Start Guide PDF (Q20535)",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard/ROG_Azoth/Q20535_M701_ROG_AZOTH_QSG_WEB.pdf",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] ASUS ROG Azoth Official Manual & Document Support Page",
+      "url": "https://rog.asus.com/keyboards/keyboards/compact/rog-azoth-model/helpdesk_manual/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] ASUS ROG Azoth Wireless Mechanical Gaming Keyboard User Manual",
+      "url": "https://manuals.plus/asus/asus-rog-azoth-wireless-mechanical-gaming-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（ROG 夜魔 Azoth / Azoth Extreme）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "切换至板载配置文件 1",
+      "shortLabel": "配置1",
+      "description": "Fn + 1：切换至板载配置文件 1（依据：Fn + 1 to 5 / 6: Switch profiles (Profile 6 is the default) — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit2": {
+      "label": "切换至板载配置文件 2",
+      "shortLabel": "配置2",
+      "description": "Fn + 2：切换至板载配置文件 2（依据：Fn + 1 to 5 / 6: Switch profiles (Profile 6 is the default) — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit3": {
+      "label": "切换至板载配置文件 3",
+      "shortLabel": "配置3",
+      "description": "Fn + 3：切换至板载配置文件 3（依据：Fn + 1 to 5 / 6: Switch profiles (Profile 6 is the default) — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit4": {
+      "label": "切换至板载配置文件 4",
+      "shortLabel": "配置4",
+      "description": "Fn + 4：切换至板载配置文件 4（依据：Fn + 1 to 5 / 6: Switch profiles (Profile 6 is the default) — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit5": {
+      "label": "切换至板载配置文件 5",
+      "shortLabel": "配置5",
+      "description": "Fn + 5：切换至板载配置文件 5（依据：Fn + 1 to 5 / 6: Switch profiles (Profile 6 is the default) — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit6": {
+      "label": "切换至默认板载配置文件 6",
+      "shortLabel": "默认配置",
+      "description": "Fn + 6：切换至默认板载配置文件 6（依据：Fn + 1 to 5 or 6 (Profile 6 is the default onboard profile) — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "ArrowLeft": {
+      "label": "切换上一个键盘背光灯效",
+      "shortLabel": "上个灯效",
+      "description": "Fn + Left Arrow：切换上一个键盘背光灯效（依据：Fn + Left Arrow / Right Arrow: Cycle through lighting effects — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "切换下一个键盘背光灯效",
+      "shortLabel": "下个灯效",
+      "description": "Fn + Right Arrow：切换下一个键盘背光灯效（依据：Fn + Left Arrow / Right Arrow: Cycle through lighting effects — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "提高键盘背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + Up Arrow：提高键盘背光亮度（依据：Fn + Up Arrow: Increase keyboard brightness — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低键盘背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + Down Arrow：降低键盘背光亮度（依据：Fn + Down Arrow: Decrease keyboard brightness — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "BracketLeft": {
+      "label": "降低 OLED 屏幕亮度",
+      "shortLabel": "屏亮-",
+      "description": "Fn + [：降低 OLED 屏幕亮度（依据：Fn + [: OLED screen brightness down — manuals.plus & device.report (Q20535)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "BracketRight": {
+      "label": "提高 OLED 屏幕亮度",
+      "shortLabel": "屏亮+",
+      "description": "Fn + ]：提高 OLED 屏幕亮度（依据：Fn + ]: OLED screen brightness up — manuals.plus & device.report (Q20535)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "Delete": {
+      "label": "Scroll Lock 滚动锁定",
+      "shortLabel": "滚动锁",
+      "description": "Fn + Del：Scroll Lock 滚动锁定（依据：Fn + Del: Scroll Lock — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "PageUp": {
+      "label": "Home 键",
+      "shortLabel": "Home",
+      "description": "Fn + PgUp：Home 键（依据：Fn + PgUp: Home — manuals.plus & asus.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "PageDown": {
+      "label": "End 键",
+      "shortLabel": "End",
+      "description": "Fn + PgDn：End 键（依据：Fn + PgDn: End — manuals.plus & asus.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyP": {
+      "label": "Print Screen 截屏键",
+      "shortLabel": "截屏",
+      "description": "Fn + P：Print Screen 截屏键（依据：Fn + P: Print Screen (PrntScrn) — manuals.plus & asus.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "ControlRight": {
+      "label": "打开右键菜单键 (Menu)",
+      "shortLabel": "菜单",
+      "description": "Fn + R-Ctrl：打开右键菜单键 (Menu)（依据：Fn + R-Ctrl: Menu — manuals.plus (ASUS ROG Azoth QSG)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F12": {
+      "label": "隐身模式（立即隐藏所有应用窗口并静音）",
+      "shortLabel": "隐身",
+      "description": "Fn + F12：隐身模式（立即隐藏所有应用窗口并静音）（依据：Fn + F12: Stealth mode (hides all apps and mutes audio) — manuals.plus）",
+      "category": "system",
+      "icon": "volume-x"
+    },
+    "Tab": {
+      "label": "在 Mac 模式与 PC (Windows) 模式之间切换",
+      "shortLabel": "系统切",
+      "description": "Fn + Tab：在 Mac 模式与 PC (Windows) 模式之间切换（依据：Fn + Tab: Switch between Mac and PC mode — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "AltLeft": {
+      "label": "实时宏录制（按一次开始，输入序列后再按一次停止并分配至目标按键）",
+      "shortLabel": "宏录制",
+      "description": "Fn + Left-ALT：实时宏录制（按一次开始，输入序列后再按一次停止并分配至目标按键）（依据：Fn + Left-ALT: On-the-fly macro recording (start/end recording and assign to desired key) — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按直至键盘 RGB 指示灯闪烁绿灯）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：恢复出厂设置（长按直至键盘 RGB 指示灯闪烁绿灯）（依据：Fn + Esc: Factory Reset (Press and hold both keys until the RGB LED indicators flash/blink green; ASUS support cites 10-15 seconds) — manuals.plus & asus.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 10
+    },
+    "Knob": {
+      "label": "短按侧面键切换音量/媒体/灯效/OLED亮度等模式并拨动旋钮调节；蓝牙模式下长按侧面键 3 秒配对、拨动旋钮切换蓝牙设备",
+      "shortLabel": "三向旋钮",
+      "description": "侧面功能键 + 三向控制旋钮：短按侧面键切换音量/媒体/灯效/OLED亮度等模式并拨动旋钮调节；蓝牙模式下长按侧面键 3 秒配对、拨动旋钮切换蓝牙设备（依据：OLED Control Wheel & side Function Switch Button: press side button to cycle modes (media, volume, lighting, brightness); hold side button 3s in BT mode to pair and push knob to switch Bluetooth hosts — manuals.plus）",
+      "category": "media",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    }
+  }
+}

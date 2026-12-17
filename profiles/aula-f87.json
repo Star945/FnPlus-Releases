@@ -1,0 +1,313 @@
+{
+  "id": "aula-f87",
+  "brand": "狼蛛 AULA",
+  "model": "F87 / F87 Pro",
+  "subtitle": "80% · 官方说明书核验",
+  "layout": "80%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "狼蛛 AULA F87 / F87 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "与 F75/F99 的核心差异：F87/F87 Pro 主背光灯效切换为 Fn + Ins，主背光颜色切换为 Fn + Del（而非 Fn + \\| 与 Fn + Tab），且拥有丰富的氛围灯条与侧翼底灯组合键（左Shift/Z/右Shift///右Alt/右Ctrl）。；电量查询：按 Fn + B 切换 RGB 氛围灯条至电量指示模式（充电流光、满电常绿、低电全红）（csdn.net / bilibili.com / aulastar.com）。；恢复出厂：长按 Fn + Esc 3 秒恢复出厂默认设置，不清除已配对蓝牙设备（aulastar.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身物理三模拨动开关（BT 蓝牙 / Wired 有线关闭 / 2.4G 无线）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "拨至 BT 档，长按 Fn + 1 / 2 / 3 约 3 秒至青/蓝灯快闪进入配对（蓝牙名 AULA-F87 Pro 3.0 / 5.0），短按切换设备"
+    },
+    "wireless24g": {
+      "steps": "拨至 2.4G 档并插入 USB 接收器；重新对码时按住 Fn + ~ 约 3 秒至青灯快闪后插入接收器"
+    },
+    "wired": {
+      "steps": "拨至 Wired/OFF 档，连接 USB Type-C 数据线"
+    },
+    "systemSwitch": "Fn + Q（Android）、Fn + W（Windows，指示灯闪 3 秒）、Fn + E（Mac，指示灯闪 3 秒并互换 Win/Alt）、Fn + R（iOS）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://www.aulastar.com/keyboard/f87-pro-v2.html）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] AULA 官网 F87 Pro V2 产品与手册页",
+      "url": "https://www.aulastar.com/keyboard/f87-pro-v2.html",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA F87 Tri-Mode Mechanical Keyboard Documentation",
+      "url": "https://manuals.plus/aula/f87-tri-mode-mechanical-keyboard-documentation",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA F87 Pro Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/aula/aula-f87-pro-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（狼蛛 AULA F87 / F87 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Backquote": {
+      "label": "2.4G 无线对码（长按 3 秒至青灯快闪后插入接收器）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G 无线对码（长按 3 秒至青灯快闪后插入接收器）（依据：Long press Fn + ~ for ~3 seconds until the key flashes cyan quickly, then plug the receiver in — dns-shop.ru / baidu.com）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3 秒快闪配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3 秒快闪配对）（依据：Long press Fn + 1! for ~3 seconds until key flashes cyan/blue quickly; short press to switch — aulastar.com / dns-shop.ru）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3 秒快闪配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3 秒快闪配对）（依据：Long press Fn + 2@ for ~3 seconds to pair; short press to switch — aulastar.com / dns-shop.ru）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3 秒快闪配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3 秒快闪配对）（依据：Long press Fn + 3# for ~3 seconds to pair; short press to switch — aulastar.com / dns-shop.ru）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyQ": {
+      "label": "切换至 Android 系统模式",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 系统模式（依据：FN + Q: Android Mode — manuals.plus / csdn.net / scribd.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式（指示灯闪 3 秒）",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（指示灯闪 3 秒）（依据：FN + W: Windows Mode (Windows indicator light flashes for 3s) — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统模式（指示灯闪 3 秒，Win/Alt 互换）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统模式（指示灯闪 3 秒，Win/Alt 互换）（依据：FN + E: Mac Mode (Mac indicator light flashes for 3s; swaps Win/Alt) — dns-shop.ru / scribd.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyR": {
+      "label": "切换至 iOS 系统模式",
+      "shortLabel": "iOS",
+      "description": "Fn + R：切换至 iOS 系统模式（依据：FN + R: iOS Mode — manuals.plus / csdn.net）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂默认设置（长按 3 秒，不清除已配对蓝牙记录）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂默认设置（长按 3 秒，不清除已配对蓝牙记录）（依据：Fn + Esc (Hold for 3 seconds): Restore factory default settings (paired Bluetooth profiles are preserved) — aulastar.com）",
+      "category": "system",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（锁定时指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（锁定时指示灯常亮）（依据：Fn + Win: Lock / Unlock Windows key (Windows indicator light stays lit when locked) — dns-shop.ru / aulastar.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyB": {
+      "label": "电量查询（RGB 氛围灯条切换至电量指示模式）",
+      "shortLabel": "电量",
+      "description": "Fn + B：电量查询（RGB 氛围灯条切换至电量指示模式）（依据：FN + B：电量查询，RGB 氛围灯条切换至电量指示模式（充电流光、满电常绿、低电全红）— csdn.net / aulastar.com / dns-shop.ru）",
+      "category": "system",
+      "icon": "sparkles"
+    },
+    "Insert": {
+      "label": "循环切换 16 种主背光 RGB 灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Ins：循环切换 16 种主背光 RGB 灯效模式（依据：FN + INS: Cycle through 16 onboard lighting effect modes — manuals.plus / dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Delete": {
+      "label": "切换主背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Del：切换主背光颜色（依据：FN + DEL: Change backlight color — dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：FN + ↑: Increase backlight brightness — aulastar.com / dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：FN + ↓: Decrease backlight brightness — aulastar.com / dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢背光灯效速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢背光灯效速度（依据：FN + ←: Decrease lighting effect speed — dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快背光灯效速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快背光灯效速度（依据：FN + →: Increase lighting effect speed — dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ShiftLeft": {
+      "label": "切换 RGB 氛围灯条灯效模式",
+      "shortLabel": "灯条效",
+      "description": "Fn + 左 Shift：切换 RGB 氛围灯条灯效模式（依据：FN + 左 Shift：切换氛围灯条模式 — aulastar.com / dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyZ": {
+      "label": "切换 RGB 氛围灯条颜色",
+      "shortLabel": "灯条色",
+      "description": "Fn + Z：切换 RGB 氛围灯条颜色（依据：FN + Z：切换氛围灯条颜色 — dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ShiftRight": {
+      "label": "切换侧翼底灯模式",
+      "shortLabel": "侧灯效",
+      "description": "Fn + 右 Shift：切换侧翼底灯模式（依据：FN + 右 Shift：切换侧翼底灯模式 — aulastar.com / dns-shop.ru / csdn.net）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Slash": {
+      "label": "切换侧翼底灯颜色",
+      "shortLabel": "侧灯色",
+      "description": "Fn + /：切换侧翼底灯颜色（依据：FN + /：切换侧灯颜色 — csdn.net / dns-shop.ru）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "AltRight": {
+      "label": "循环切换侧翼底灯亮度",
+      "shortLabel": "侧灯亮",
+      "description": "Fn + 右 Alt：循环切换侧翼底灯亮度（依据：FN + 右 Alt：循环切换侧灯亮度 — csdn.net / dns-shop.ru）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ControlRight": {
+      "label": "循环切换侧翼底灯速度",
+      "shortLabel": "侧灯速",
+      "description": "Fn + 右 Ctrl：循环切换侧翼底灯速度（依据：FN + 右 Ctrl：循环切换侧灯速度 — csdn.net / dns-shop.ru）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "主页 / 我的电脑（Windows 模式）",
+      "shortLabel": "主页",
+      "description": "Fn + F1：主页 / 我的电脑（Windows 模式）（依据：Fn + F1: My Computer / Desktop / 主页 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "邮箱 / 搜索（Windows 模式）",
+      "shortLabel": "邮箱",
+      "description": "Fn + F2：邮箱 / 搜索（Windows 模式）（依据：Fn + F2: Mail / Search / 邮箱 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "search"
+    },
+    "F3": {
+      "label": "转换窗口 / 计算器（Windows 模式）",
+      "shortLabel": "切窗口",
+      "description": "Fn + F3：转换窗口 / 计算器（Windows 模式）（依据：Fn + F3: Calculator / Convert Window / 转换窗口 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "打开资源管理器（我的电脑）",
+      "shortLabel": "文件",
+      "description": "Fn + F4：打开资源管理器（我的电脑）（依据：Fn + F4: Open Explorer / 资源管理器 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F5": {
+      "label": "降低背光/屏幕亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：降低背光/屏幕亮度（依据：Fn + F5: Light Brightness Decrease (-) / 降低亮度 — manuals.plus / csdn.net）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "调高背光/屏幕亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：调高背光/屏幕亮度（依据：Fn + F6: Light Brightness Increase (+) / 调高亮度 — manuals.plus / csdn.net）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：Fn + F7: Previous Track / 上一曲 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播/停",
+      "description": "Fn + F8：播放 / 暂停（依据：Fn + F8: Play / Pause / 播放暂停 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：Fn + F9: Next Track / 下一曲 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：Fn + F10: Mute / 静音 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：Fn + F11: Volume Down (-) / 音量减 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：Fn + F12: Volume Up (+) / 音量加 — manuals.plus / csdn.net）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

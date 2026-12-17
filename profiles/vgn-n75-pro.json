@@ -1,0 +1,291 @@
+{
+  "id": "vgn-n75-pro",
+  "brand": "VGN",
+  "model": "N75 Pro（旋钮版）",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "VGN N75 Pro（旋钮版）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量查询（Fn + Backspace，无线模式有效）：100%-50% 数字键亮绿灯，50%-30% 亮 1-5 黄灯，低于 20% 亮 1-3 红灯（低电慢闪预警），充电中亮蓝灯、充满亮绿灯（vgnlab.com & manuals.plus）。；Mac 模式（Fn + S）下 F1-F12 默认多媒体键，WIN 与 ALT 键功能互换（vgnlab.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "底部物理三模拨动开关：BT（蓝牙）/ 中间（有线）/ 2.4G",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "底部开关拨至蓝牙，长按 Fn+1 / Fn+2 / Fn+3（约 3 秒）至指示灯快闪进入配对（支持 3 台设备，名称 VGN N75 BT / VGN_N75_Pro）；短按 Fn+1/2/3 切换设备"
+    },
+    "wireless24g": {
+      "steps": "底部开关拨至 2.4G，取出收纳槽内 USB 接收器插入电脑（部分资料提及长按 Fn+4 重新对码）"
+    },
+    "wired": {
+      "steps": "底部开关拨至中间有线档并插入 Type-C 数据线"
+    },
+    "systemSwitch": "Fn+A 切换 Windows 模式（默认）；Fn+S 切换 Mac 模式（Win 与 Alt 互换，F1-F12 变为多媒体键）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/vgn/n75-pro-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] VGN N75 Pro Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/vgn/n75-pro-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] VGN Official User Manuals Blog Index",
+      "url": "https://vgnlab.com/blogs/news",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] VGN HUB Software & Drivers",
+      "url": "https://vgnlab.com/pages/vgn-hub",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（VGN N75 Pro（旋钮版））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "左右旋转调节系统音量，向下按压一键静音/取消静音",
+      "shortLabel": "音量旋钮",
+      "description": "旋钮（旋转 / 按下）：左右旋转调节系统音量，向下按压一键静音/取消静音（依据：Rotate Left/Right: Decrease/Increase Master Volume; Press Down: Mute/Unmute — vgnlab.com & manuals.plus）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1 切换（短按）/ 配对（长按 3 秒）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1 切换（短按）/ 配对（长按 3 秒）（依据：Long-press FN + 1, 2, or 3 until indicator flashes rapidly to pair; short press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2 切换（短按）/ 配对（长按 3 秒）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2 切换（短按）/ 配对（长按 3 秒）（依据：Long-press FN + 1, 2, or 3 to pair; short press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3 切换（短按）/ 配对（长按 3 秒）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3 切换（短按）/ 配对（长按 3 秒）（依据：Long-press FN + 1, 2, or 3 to pair; short press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线重新对码（部分版本为 Fn+~）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + 4：2.4G 无线重新对码（部分版本为 Fn+~）（依据：若需重新对码，长按 Fn + 4（部分版本为 Fn + ~） — manuals.plus & kjjw.cc）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Backspace": {
+      "label": "无线模式下查看电量（数字键亮灯显示电量颜色与比例）",
+      "shortLabel": "查电量",
+      "description": "Fn + Backspace：无线模式下查看电量（数字键亮灯显示电量颜色与比例）（依据：Press FN + BACKSPACE in wireless/Bluetooth mode: 100-50% Green, 50-30% keys 1-5 Yellow, <20% keys 1-3 Red — vgnlab.com & manuals.plus）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Delete": {
+      "label": "切换背光模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Del：切换背光模式（依据：用户核对确认：Fn + Del 切换背光模式）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Minus": {
+      "label": "切换背光颜色",
+      "shortLabel": "切灯色",
+      "description": "Fn + -：切换背光颜色（依据：用户核对确认：Fn + - 切换背光颜色）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyA": {
+      "label": "切换 Windows 模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换 Windows 模式（依据：FN + A: Switch to Windows Mode — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换 Mac 模式（Win/Alt 互换，F1-F12 变多媒体）",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换 Mac 模式（Win/Alt 互换，F1-F12 变多媒体）（依据：FN + S: Switch to Mac Mode (F1-F12 act as multimedia keys; WIN and ALT swap) — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（依据：FN + Win: Lock / Unlock the Windows Key — vgnlab.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Escape": {
+      "label": "长按 3 秒恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：长按 3 秒恢复出厂设置（依据：FN + ESC: Long-press for 3 seconds to restore factory settings — vgnlab.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "Space": {
+      "label": "关闭/开启背光（带记忆功能）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Space：关闭/开启背光（带记忆功能）（依据：FN + SPACE: Turns the backlight on or off (with memory) — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：FN + UP / DOWN: adjust backlight brightness — vgnlab.com & manuals.plus）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：FN + UP / DOWN: adjust backlight brightness — vgnlab.com & manuals.plus）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "调节灯光动态速度/方向",
+      "shortLabel": "灯速-",
+      "description": "Fn + ←：调节灯光动态速度/方向（依据：FN + LEFT / RIGHT: adjust dynamic effect speeds/directions — vgnlab.com & manuals.plus）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "调节灯光动态速度/方向",
+      "shortLabel": "灯速+",
+      "description": "Fn + →：调节灯光动态速度/方向（依据：FN + LEFT / RIGHT: adjust dynamic effect speeds/directions — vgnlab.com & manuals.plus）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyI": {
+      "label": "PrintScreen（截屏）",
+      "shortLabel": "截屏",
+      "description": "Fn + I：PrintScreen（截屏）（依据：FN + I: PrintScreen (PrtSc) — vgnlab.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyO": {
+      "label": "Scroll Lock",
+      "shortLabel": "滚动锁",
+      "description": "Fn + O：Scroll Lock（依据：FN + O: Scroll Lock (ScrLk) — vgnlab.com）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "KeyP": {
+      "label": "Pause Break",
+      "shortLabel": "暂停键",
+      "description": "Fn + P：Pause Break（依据：FN + P: Pause Break (Pause) — vgnlab.com）",
+      "category": "navigation",
+      "icon": "play"
+    },
+    "F1": {
+      "label": "我的电脑",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：我的电脑（依据：FN + F1: My Computer — vgnlab.com）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "主页",
+      "shortLabel": "主页",
+      "description": "Fn + F2：主页（依据：FN + F2: Home Page — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F3": {
+      "label": "计算器",
+      "shortLabel": "计算器",
+      "description": "Fn + F3：计算器（依据：FN + F3: Calculator — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F4": {
+      "label": "多媒体播放器",
+      "shortLabel": "播放器",
+      "description": "Fn + F4：多媒体播放器（依据：FN + F4: Multimedia Player — vgnlab.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F5：上一曲（依据：FN + F5: Previous Track — vgnlab.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F6：下一曲（依据：FN + F6: Next Track — vgnlab.com）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F7": {
+      "label": "播放/暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F7：播放/暂停（依据：FN + F7: Play / Pause — vgnlab.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F8": {
+      "label": "停止",
+      "shortLabel": "停止",
+      "description": "Fn + F8：停止（依据：FN + F8: Stop — vgnlab.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音（依据：FN + F9: Mute — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减小（依据：FN + F10: Volume Down — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量增大（依据：FN + F11: Volume Up — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "邮件",
+      "shortLabel": "邮件",
+      "description": "Fn + F12：邮件（依据：FN + F12: Mail — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    }
+  }
+}

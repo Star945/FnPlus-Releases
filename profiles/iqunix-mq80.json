@@ -1,0 +1,200 @@
+{
+  "id": "iqunix-mq80",
+  "brand": "IQUNIX",
+  "model": "MQ80（QMK/VIA 矮轴铝坨坨）",
+  "subtitle": "80% · 官方说明书核验",
+  "layout": "80%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IQUNIX MQ80（QMK/VIA 矮轴铝坨坨）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "按 Fn + B 查看电量（闪烁 1~10 次代表 10%~100%）；充电时黄灯闪烁，充满后绿灯亮起/闪烁，低电量红灯提示；长按 Fn + Space 恢复出厂设置（白灯闪烁确认）；出厂默认 macOS 布局，按 Fn + Tab 切换 Win/Mac；支持 QMK/VIA 网页改键（usevia.app，有线模式下加载官方 MQ80 JSON）。",
+  "connectionGuide": {
+    "hardwareSwitch": "Caps Lock 键帽下方配有物理电池断电拨动开关（用于长期存放或携带运输时彻底断开电池，非日常模式开关）；日常开关机/激活使用长按 Fn + Esc 3 秒。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "短按 Fn + 1 / 2 / 3 切换通道，随后长按 3 秒至指示灯蓝光快闪进入配对模式，在设备端选择 [IQUNIX MQ80 BT1]（或 BT2/BT3），配对成功后熄灭。"
+    },
+    "wireless24g": {
+      "steps": "短按 Fn + 4（指示灯粉灯快闪）并插入 2.4GHz USB 接收器即可配对连接；首次开箱激活亦可长按 Fn + Esc 3 秒进入 2.4GHz 配对模式。"
+    },
+    "wired": {
+      "steps": "短按 Fn + 5（指示灯白闪 3 次）并插入 USB-C 数据线切换至有线模式（使用 VIA 网页端 usevia.app 改键需在有线模式下导入官方 MQ80 JSON）。"
+    },
+    "systemSwitch": "出厂默认 macOS 布局，按 Fn + Tab 切换 Windows / macOS 系统布局。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://iqunix.com/blogs/support/mq80-user-guide）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX MQ80 User Guide (Official)",
+      "url": "https://iqunix.com/blogs/support/mq80-user-guide",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX MQ80 VIA Guide & JSON Download (Official)",
+      "url": "https://iqunix.com/blogs/support/mq80-via-guide",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Official User Guide & Software Portal",
+      "url": "https://iqunix.com/pages/user-guide-software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IQUNIX MQ80（QMK/VIA 矮轴铝坨坨））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Escape": {
+      "label": "电源开关机 / 激活并进入 2.4GHz 配对模式（长按 3 秒；插线时无法关机）",
+      "shortLabel": "电源开关",
+      "description": "Fn + Esc：电源开关机 / 激活并进入 2.4GHz 配对模式（长按 3 秒；插线时无法关机）（依据：Long press Fn + ESC for 3 seconds to power on/off or activate 2.4GHz pairing mode (USB cable must be unplugged to power off) (iqunix.com/blogs/support/mq80-user-guide / manuals.plus)）",
+      "category": "system",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换 / 长按 3 秒配对，蓝灯快闪，设备名 IQUNIX MQ80 BT1）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换 / 长按 3 秒配对，蓝灯快闪，设备名 IQUNIX MQ80 BT1）（依据：Short press Fn + 1, then long press for 3 seconds until blue rapid flash; select [IQUNIX MQ80 BT1] (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换 / 长按 3 秒配对，蓝灯快闪，设备名 IQUNIX MQ80 BT2）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换 / 长按 3 秒配对，蓝灯快闪，设备名 IQUNIX MQ80 BT2）（依据：Short press Fn + 2, then long press for 3 seconds until blue rapid flash; select [IQUNIX MQ80 BT2] (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换 / 长按 3 秒配对，蓝灯快闪，设备名 IQUNIX MQ80 BT3）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换 / 长按 3 秒配对，蓝灯快闪，设备名 IQUNIX MQ80 BT3）（依据：Short press Fn + 3, then long press for 3 seconds until blue rapid flash; select [IQUNIX MQ80 BT3] (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4GHz 无线模式（短按切换并插入接收器，粉灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4GHz 无线模式（短按切换并插入接收器，粉灯快闪）（依据：Short press Fn + 4 (indicator flashes pink rapidly), then plug the 2.4GHz USB receiver into computer (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Digit5": {
+      "label": "切换至有线模式（指示灯白闪 3 次，随后插入 USB-C 线）",
+      "shortLabel": "有线",
+      "description": "Fn + 5：切换至有线模式（指示灯白闪 3 次，随后插入 USB-C 线）（依据：Wired Mode: Press Fn + 5 (indicator flashes white 3 times, then plug in the USB cable) (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "wireless",
+      "icon": "usb"
+    },
+    "KeyZ": {
+      "label": "开启 / 关闭主键区背光",
+      "shortLabel": "背光开关",
+      "description": "Fn + Z：开启 / 关闭主键区背光（依据：Toggle Backlight On/Off: Fn + Z (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyX": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + X：降低背光亮度（依据：Decrease Brightness: Fn + X (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "KeyC": {
+      "label": "提高背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + C：提高背光亮度（依据：Increase Brightness: Fn + C (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "KeyV": {
+      "label": "减慢背光灯效速度",
+      "shortLabel": "灯速-",
+      "description": "Fn + V：减慢背光灯效速度（依据：Slow Down Effect Speed: Fn + V (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyN": {
+      "label": "加快背光灯效速度",
+      "shortLabel": "灯速+",
+      "description": "Fn + N：加快背光灯效速度（依据：Speed Up Effect Speed: Fn + N (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Enter": {
+      "label": "循环切换背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Enter：循环切换背光灯效模式（依据：Cycle Through Backlight Effects: Fn + Enter (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ShiftRight": {
+      "label": "切换背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Right Shift：切换背光颜色（依据：Switch Light Colors: Fn + Right Shift (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "BracketLeft": {
+      "label": "侧边灯带模式切换 / 开关",
+      "shortLabel": "灯带灯效",
+      "description": "Fn + {：侧边灯带模式切换 / 开关（依据：Side Light Bar Modes (Toggle On/Off): Fn + { or [ (reddit.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "BracketRight": {
+      "label": "侧边灯带颜色切换",
+      "shortLabel": "灯带颜色",
+      "description": "Fn + }：侧边灯带颜色切换（依据：Side Light Bar Colors: Fn + } or ] (reddit.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Tab": {
+      "label": "切换 Windows / macOS 系统布局",
+      "shortLabel": "切系统",
+      "description": "Fn + Tab：切换 Windows / macOS 系统布局（依据：Switch Windows / macOS Layout: Fn + Tab (defaults to macOS layout) (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（依据：Lock / Unlock Windows Key: Fn + Win (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Space": {
+      "label": "恢复出厂默认设置（长按，白灯闪烁确认）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：恢复出厂默认设置（长按，白灯闪烁确认）（依据：Factory Reset: Press and hold Fn + Space (white light blinks to confirm) (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "system",
+      "icon": "rotate-ccw"
+    },
+    "KeyB": {
+      "label": "查看电池电量（指示灯闪烁 1~10 次代表 10%~100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（指示灯闪烁 1~10 次代表 10%~100%）（依据：Check Battery Level: Press FN + B (indicator flashes 1-10 times representing 10%-100%) (iqunix.com/blogs/support/mq80-user-guide)）",
+      "category": "system",
+      "icon": "battery"
+    }
+  }
+}

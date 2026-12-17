@@ -1,0 +1,142 @@
+{
+  "id": "durgod-k320w",
+  "brand": "杜伽 Durgod",
+  "model": "K320W 金牛座三模",
+  "subtitle": "80% 87 键经典大厂三模 · 长续航",
+  "layout": "80%",
+  "hasKnob": false,
+  "$schema": "./schema/keyboard-profile.schema.json",
+  "protocol": "static",
+  "match": {
+    "vid": [
+      "0x2F68"
+    ],
+    "pid": [
+      "0x0082",
+      "0x0083"
+    ],
+    "productNames": [
+      "Durgod K320W",
+      "DURGOD Taurus K320",
+      "K320W"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "杜伽 K320W 以稳健的 Cherry 原厂轴与超长无线续航著称，通过 Fn + Q / W / E / R 快捷切换双蓝牙、2.4G 与有线模式。",
+  "connectionGuide": {
+    "hardwareSwitch": "背面左侧电源拨动开关：拨至 ON 开启无线电源 / OFF 关闭无线（纯有线）",
+    "bluetooth": {
+      "channels": 2,
+      "pairShortcut": "长按 Fn + Q / W (3秒)",
+      "switchShortcut": "短按 Fn + Q / W",
+      "steps": "打开背面电源开关，长按 Fn+Q（蓝牙 1）或 Fn+W（蓝牙 2）约 3 秒待右上角蓝牙指示灯快闪进入配对；配对完成后短按 Fn+Q / W 切换 2 台蓝牙设备。"
+    },
+    "wireless24g": {
+      "shortcut": "短按 Fn + E（长按 3秒对码）",
+      "steps": "打开背面电源并插入杜伽 2.4G 接收器，短按 Fn+E 切入 2.4G 无线模式；若未连接，长按 Fn+E 约 3 秒待 2.4G 指示灯快闪后重新插入接收器。"
+    },
+    "wired": {
+      "shortcut": "短按 Fn + R / 插线直连",
+      "steps": "插入 USB-C 数据线并短按 Fn+R 切入有线模式（支持 Durgod Zeus Engine 驱动改键）。"
+    },
+    "systemSwitch": "支持通过 Durgod Zeus Engine 宙斯驱动自定义 Mac/Win 键位与宏；Fn + 左 Win 锁定 Win 键。"
+  },
+  "author": "FnPlus Core",
+  "verified": true,
+  "fnLayer": {
+    "F1": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放",
+      "category": "media",
+      "icon": "play"
+    },
+    "F2": {
+      "label": "停止播放",
+      "shortLabel": "停止",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F4": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F5": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F6": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F7": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "切换板载配置 Profile",
+      "shortLabel": "切配置",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyQ": {
+      "label": "蓝牙通道 1",
+      "shortLabel": "BT 1",
+      "description": "短按切蓝牙 1，长按 3 秒进入配对",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙通道 2",
+      "shortLabel": "BT 2",
+      "description": "短按切蓝牙 2，长按 3 秒进入配对",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "2.4G 无线模式",
+      "shortLabel": "2.4G",
+      "description": "短按切 2.4G，长按 3 秒重新对码",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "KeyR": {
+      "label": "USB 有线模式",
+      "shortLabel": "有线",
+      "category": "wireless",
+      "icon": "usb"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Win 键",
+      "shortLabel": "锁Win",
+      "category": "system",
+      "icon": "lock"
+    }
+  },
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据 杜伽 Durgod Taurus K320W 官方说明书核验。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "Durgod Taurus K320W Official User Manual & Side-Printed Keycap Legend",
+      "url": "https://www.durgod.com/",
+      "verifiedAt": "2026-12-14"
+    }
+  ]
+}

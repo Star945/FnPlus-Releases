@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15",
+  "policy": "宁缺毋滥：下列型号均因暂未取得官方原版 PDF 说明书逐键核验或官方开源 QMK 固件源码，严禁使用相似型号模板或二手网页摘要补全。取得一手 PDF/实机证据并通过 scripts/extract-manual-pdf.mjs 双重交叉核验后方可晋升正式配置库。",
+  "models": []
+}

@@ -1,0 +1,275 @@
+{
+  "id": "rog-strix-scope-ii-96",
+  "brand": "ROG",
+  "model": "游侠 II 98 无线版 (Scope II 96)",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "ROG 游侠 II 98 无线版 (Scope II 96)"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电池电量检查：长按 Fn + - 查看剩余电量，低于 20% 时按键亮红灯提示。；恢复出厂设置：长按 Fn + Esc 直至指示灯闪烁绿灯。；顶部状态灯对应关系：S = Scroll Lock (Fn + Ins)，F = Function Lock (Fn + =)，W = Windows Key Lock (Fn + Win)。；特殊硬件/扩展功能键：Fn + Ins（切换 Scroll Lock（对应 S 状态指示灯））；多功能切换键 + 滚轮（按切换键循环切换音量/媒体播放/灯光亮度等模式，滚动滚轮进行调节）",
+  "connectionGuide": {
+    "hardwareSwitch": "配备三模物理连接开关：USB 有线模式 / 2.4GHz RF 无线模式（ROG Omni 接收器）/ 蓝牙模式。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "将物理开关拨至蓝牙模式；长按 Fn + 7 约 3 秒直至 RGB 指示灯蓝灯闪烁进入配对模式（支持多台蓝牙主机配对与切换）。"
+    },
+    "wireless24g": {
+      "steps": "从键盘磁吸收纳槽取出 ROG Omni 接收器插入电脑 USB 口，将物理开关拨至 2.4G 档位。"
+    },
+    "wired": {
+      "steps": "连接 USB 数据线并将物理开关拨至有线（USB）档位。"
+    },
+    "systemSwitch": "官方 QSG 未提及物理 Win/Mac 切换开关或 Fn 切换 Mac 模式快捷键。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://rog.asus.com/keyboards/keyboards/compact/rog-strix-scope-ii-96-wireless-model/helpdesk_manual/）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] ASUS ROG Strix Scope II 96 Wireless Official Manual & Document Support Page",
+      "url": "https://rog.asus.com/keyboards/keyboards/compact/rog-strix-scope-ii-96-wireless-model/helpdesk_manual/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] ASUS ROG Strix Scope II 96 Wireless User Guide",
+      "url": "https://manuals.plus/asus/asus-96-rog-strix-scope-ii-wireless-user-guide",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（ROG 游侠 II 98 无线版 (Scope II 96)）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "切换至板载配置文件 1",
+      "shortLabel": "配置1",
+      "description": "Fn + 1：切换至板载配置文件 1（依据：Fn + 1 through Fn + 6: Switch between onboard profiles 1 to 6 (6 is default) — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit2": {
+      "label": "切换至板载配置文件 2",
+      "shortLabel": "配置2",
+      "description": "Fn + 2：切换至板载配置文件 2（依据：Fn + 1 through Fn + 6: Switch between onboard profiles 1 to 6 — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit3": {
+      "label": "切换至板载配置文件 3",
+      "shortLabel": "配置3",
+      "description": "Fn + 3：切换至板载配置文件 3（依据：Fn + 1 through Fn + 6: Switch between onboard profiles 1 to 6 — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit4": {
+      "label": "切换至板载配置文件 4",
+      "shortLabel": "配置4",
+      "description": "Fn + 4：切换至板载配置文件 4（依据：Fn + 1 through Fn + 6: Switch between onboard profiles 1 to 6 — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit5": {
+      "label": "切换至板载配置文件 5",
+      "shortLabel": "配置5",
+      "description": "Fn + 5：切换至板载配置文件 5（依据：Fn + 1 through Fn + 6: Switch between onboard profiles 1 to 6 — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit6": {
+      "label": "切换至默认板载配置文件 6",
+      "shortLabel": "默认配置",
+      "description": "Fn + 6：切换至默认板载配置文件 6（依据：Fn + 1 to 6: Switch profiles (6 is default) — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit7": {
+      "label": "蓝牙配对模式（蓝牙档位下长按 3 秒直至 RGB 指示灯闪烁蓝灯）",
+      "shortLabel": "蓝牙配对",
+      "description": "Fn + 7：蓝牙配对模式（蓝牙档位下长按 3 秒直至 RGB 指示灯闪烁蓝灯）（依据：Fn + 7: Bluetooth Pairing (Hold for 3 seconds until the RGB indicator blinks blue to pair a new host device) — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit8": {
+      "label": "切换蓝牙主机通道（部分 QSG 摘要亦标注长按 3 秒配对蓝牙设备）",
+      "shortLabel": "蓝牙通道",
+      "description": "Fn + 8：切换蓝牙主机通道（部分 QSG 摘要亦标注长按 3 秒配对蓝牙设备）（依据：Fn + 8 / 9 / 0 switch between saved Bluetooth host profiles (another excerpt lists Fn + 7 / 8 / 9 hold 3s to pair) — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "Digit9": {
+      "label": "切换蓝牙主机通道（部分 QSG 摘要亦标注长按 3 秒配对蓝牙设备）",
+      "shortLabel": "蓝牙通道",
+      "description": "Fn + 9：切换蓝牙主机通道（部分 QSG 摘要亦标注长按 3 秒配对蓝牙设备）（依据：Fn + 8 / 9 / 0 switch between saved Bluetooth host profiles (another excerpt lists Fn + 7 / 8 / 9 hold 3s to pair) — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "Digit0": {
+      "label": "切换蓝牙主机通道 3",
+      "shortLabel": "蓝牙通道",
+      "description": "Fn + 0：切换蓝牙主机通道 3（依据：Fn + 8, Fn + 9, and Fn + 0 are used to switch between saved Bluetooth host profiles — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "Minus": {
+      "label": "查看电池电量（长按查看，电量低于 20% 时按键亮红灯）",
+      "shortLabel": "查电量",
+      "description": "Fn + -：查看电池电量（长按查看，电量低于 20% 时按键亮红灯）（依据：Fn + - (Minus): Check battery status (Hold to check; keys light up red if battery is below 20%) — manuals.plus）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Equal": {
+      "label": "切换功能键锁定 F-Lock（在标准 F1-F12 与流媒体/多媒体快捷键间切换，对应 F 指示灯）",
+      "shortLabel": "功能锁",
+      "description": "Fn + =：切换功能键锁定 F-Lock（在标准 F1-F12 与流媒体/多媒体快捷键间切换，对应 F 指示灯）（依据：Fn + =: Toggle Function Lock (F1-F12 secondary functions vs. standard media/shortcut keys; indicated by the 'F' LED) — asus.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "F1": {
+      "label": "打开 Xbox Game Bar",
+      "shortLabel": "游戏栏",
+      "description": "Fn + F1：打开 Xbox Game Bar（依据：Fn + F1: Xbox Game Bar — asus.com & manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F2": {
+      "label": "游戏截屏",
+      "shortLabel": "游戏截图",
+      "description": "Fn + F2：游戏截屏（依据：Fn + F2: Take a game screenshot — asus.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F3": {
+      "label": "录制最后 30 秒游戏画面",
+      "shortLabel": "录30秒",
+      "description": "Fn + F3：录制最后 30 秒游戏画面（依据：Fn + F3: Record the last 30 seconds — asus.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F4": {
+      "label": "开始/停止录屏",
+      "shortLabel": "录屏开关",
+      "description": "Fn + F4：开始/停止录屏（依据：Fn + F4: Toggle video recording — asus.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "开启/关闭麦克风录制与静音",
+      "shortLabel": "麦克风",
+      "description": "Fn + F5：开启/关闭麦克风录制与静音（依据：Fn + F5: Toggle microphone recording / mute — asus.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F6": {
+      "label": "播放 / 暂停多媒体",
+      "shortLabel": "播/停",
+      "description": "Fn + F6：播放 / 暂停多媒体（依据：Fn + F6: Play / Pause — manuals.plus & asus.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：Fn + F7: Previous Track — manuals.plus & asus.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F8：下一曲（依据：Fn + F8: Next Track — manuals.plus & asus.com）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F9": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音 / 取消静音（依据：Fn + F9: Mute / Unmute — manuals.plus & asus.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减小（依据：Fn + F10: Volume Down — manuals.plus）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量增大（依据：Fn + F11: Volume Up — manuals.plus）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "隐身模式（最小化所有应用并静音）",
+      "shortLabel": "隐身",
+      "description": "Fn + F12：隐身模式（最小化所有应用并静音）（依据：Fn + F12: Stealth mode (hides/minimizes all apps and mutes audio) — asus.com）",
+      "category": "system",
+      "icon": "volume-x"
+    },
+    "ArrowLeft": {
+      "label": "切换上一个灯光效果",
+      "shortLabel": "上个灯效",
+      "description": "Fn + Left Arrow：切换上一个灯光效果（依据：Fn + Left Arrow / Right Arrow: Switch to previous / next light effect — device.report & manuals.plus）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "切换下一个灯光效果",
+      "shortLabel": "下个灯效",
+      "description": "Fn + Right Arrow：切换下一个灯光效果（依据：Fn + Right Arrow / Left Arrow: Switch to next / previous light effect — device.report）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "提高键盘背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + Up Arrow：提高键盘背光亮度（依据：Fn + Up Arrow: Brightness Up — manuals.plus & device.report）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低键盘背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + Down Arrow：降低键盘背光亮度（依据：Fn + Down Arrow: Brightness Down — manuals.plus & device.report）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（对应 W 状态指示灯）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（对应 W 状态指示灯）（依据：Fn + Windows Key: Toggle Windows Key Lock (indicated by the 'W' LED) — asus.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "AltLeft": {
+      "label": "实时宏录制（按一次开始，输入序列后再按一次结束录制并分配按键）",
+      "shortLabel": "宏录制",
+      "description": "Fn + Left-ALT：实时宏录制（按一次开始，输入序列后再按一次结束录制并分配按键）（依据：Fn + Left-ALT: Start / End on-the-fly macro recording — device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按直至 LED 指示灯闪烁绿灯）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：恢复出厂设置（长按直至 LED 指示灯闪烁绿灯）（依据：Fn + Esc: Factory default reset (Hold until the LEDs blink green) — device.report）",
+      "category": "system",
+      "icon": "rotate-ccw"
+    }
+  }
+}

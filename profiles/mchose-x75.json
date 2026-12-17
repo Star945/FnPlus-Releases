@@ -1,0 +1,308 @@
+{
+  "id": "mchose-x75",
+  "brand": "迈从 MCHOSE",
+  "model": "X75 / X75 V2",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "迈从 MCHOSE X75 / X75 V2"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "状态查询：单按住 Fn 键可临时点亮当前模式与系统指示键（~代表2.4G、1-3代表蓝牙通道、4代表有线、Q/W/E代表当前系统）（device.report / manuals.plus）。电池查看：无线/2.4G模式下按 Fn + B 通过氛围灯条查看电量（manuals.plus / scribd.com）。驱动配置：官方驱动支持在有线或2.4G模式下调节灯光与改键（device.report）。",
+  "connectionGuide": {
+    "hardwareSwitch": "侧边三模物理开关：2.4G为2.4G无线模式，OFF/USB为有线模式，B为蓝牙无线模式（manuals.plus / maicong.cn）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "开关拨至B档；长按 Fn + 1 / 2 / 3 约3秒至对应数字键指示灯快闪进入配对（蓝牙名 MCHOSE X75 3.0/5.0 或 MCHOSE X75 V2 3.0/5.0）；短按 Fn + 1 / 2 / 3 切换已配对设备（manuals.plus / maicong.cn）"
+    },
+    "wireless24g": {
+      "steps": "开关拨至2.4G档并插入USB接收器；手动对码长按 Fn + ~（部分批次提及 Fn + -）约3秒至绿/青灯快闪后插入接收器（manuals.plus / maicong.cn）"
+    },
+    "wired": {
+      "steps": "开关拨至OFF/USB档，连接Type-C线使用（manuals.plus / maicong.cn）"
+    },
+    "systemSwitch": "Fn + Q 切换 Android 模式，Fn + W 切换 Windows 模式，Fn + E 切换 Mac 模式（Alt变为Command）（manuals.plus / maicong.cn）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/mchose/x75-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] MCHOSE X75 Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/mchose/x75-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] MCHOSE Official User Manual Hub",
+      "url": "https://www.mchose.store/pages/user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（迈从 MCHOSE X75 / X75 V2）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "向上滚动音量加，向下滚动音量减，按压静音/取消静音",
+      "shortLabel": "音量钮",
+      "description": "旋钮（滚动/按压）：向上滚动音量加，向下滚动音量减，按压静音/取消静音（依据：Multimedia Knob Operation: Slide/Rotate Up = Volume Up (+); Slide/Rotate Down = Volume Down (-); Press Down (Click) = Mute/Unmute (manuals.plus / device.report)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Backquote": {
+      "label": "2.4G无线手动对码（长按3秒至指示灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G无线手动对码（长按3秒至指示灯快闪）（依据：Fn + ~ (Hold for 3s): 2.4GHz manual dongle pairing mode (indicator flashes green/cyan) (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙通道1（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙通道1（短按切换，长按3秒配对）（依据：Fn + 1 (Hold for 3s): Bluetooth pairing for device 1; short press to switch (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道2（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙通道2（短按切换，长按3秒配对）（依据：Fn + 2 (Hold for 3s): Bluetooth pairing for device 2; short press to switch (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道3（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙通道3（短按切换，长按3秒配对）（依据：Fn + 3 (Hold for 3s): Bluetooth pairing for device 3; short press to switch (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyQ": {
+      "label": "切换至 Android 系统模式",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 系统模式（依据：Fn + Q: Switch to Android system mode (manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（依据：Fn + W: Switch to Windows system mode (manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统模式（Alt变为Command）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统模式（Alt变为Command）（依据：Fn + E: Switch to Mac system mode (Alt acts as Command) (manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Windows 键（锁定时Win键指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Windows 键（锁定时Win键指示灯常亮）（依据：FN + Win: 锁定/解锁 Win 键（锁定时Win键指示灯常亮） (manuals.plus)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按3秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按3秒）（依据：Fn + ESC (Hold for 3s): Restore factory default settings (manuals.plus / device.report)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyB": {
+      "label": "查看电池电量（无线/2.4G模式下通过RGB氛围灯条/数字区指示，满电绿色/低电红色）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（无线/2.4G模式下通过RGB氛围灯条/数字区指示，满电绿色/低电红色）（依据：Fn + B (in 2.4G/Wireless mode): Displays current battery level via RGB status/atmosphere light bar (Full green = high, red = low) (manuals.plus / maicong.cn / scribd.com)）",
+      "category": "system",
+      "icon": "wifi"
+    },
+    "Backslash": {
+      "label": "切换RGB背光灯效模式（15-16种内置灯效）",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换RGB背光灯效模式（15-16种内置灯效）（依据：Fn + \\: Switch between the built-in RGB backlight effects (15–16 modes) (manuals.plus / device.report / scribd.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "切换背光颜色",
+      "shortLabel": "切灯色",
+      "description": "Fn + Tab：切换背光颜色（依据：FN + Tab: 切换背光颜色 (scribd.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：FN + ↑: 调整背光亮度调亮 (scribd.com / youtube.com)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度降低（依据：FN + ↓: 调整背光亮度调暗 (scribd.com / youtube.com)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光动态速度减慢",
+      "shortLabel": "灯速-",
+      "description": "Fn + ←：背光动态速度减慢（依据：FN + ←: 调整背光流动/动态速度变慢 (scribd.com / youtube.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光动态速度加快",
+      "shortLabel": "灯速+",
+      "description": "Fn + →：背光动态速度加快（依据：FN + →: 调整背光流动/动态速度变快 (scribd.com / youtube.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ShiftRight": {
+      "label": "切换侧灯模式 / 长按3秒开启或关闭背光",
+      "shortLabel": "侧灯效",
+      "description": "Fn + Right Shift：切换侧灯模式 / 长按3秒开启或关闭背光（依据：Fn + Right Shift (Hold for 3s): Turn off/on backlight effects (manuals.plus); FN + 右Shift: 切换侧灯模式 (scribd.com)）",
+      "category": "lighting",
+      "icon": "sparkles",
+      "holdSeconds": 3
+    },
+    "ControlRight": {
+      "label": "循环切换侧灯速度",
+      "shortLabel": "侧灯速",
+      "description": "Fn + Right Ctrl：循环切换侧灯速度（依据：FN + 右Ctrl: 循环切换侧灯速度 (scribd.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "AltRight": {
+      "label": "循环切换侧灯亮度",
+      "shortLabel": "侧灯亮",
+      "description": "Fn + Right Alt：循环切换侧灯亮度（依据：FN + 右Alt: 循环切换侧灯亮度 (scribd.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Slash": {
+      "label": "切换侧灯颜色",
+      "shortLabel": "侧灯色",
+      "description": "Fn + /?：切换侧灯颜色（依据：FN + ? / /: 切换侧灯颜色 (scribd.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ShiftLeft": {
+      "label": "切换氛围灯灯光模式",
+      "shortLabel": "氛围灯",
+      "description": "Fn + Left Shift：切换氛围灯灯光模式（依据：FN + 左Shift: 切换氛围灯灯光模式 (scribd.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyZ": {
+      "label": "切换氛围灯颜色",
+      "shortLabel": "氛围色",
+      "description": "Fn + Z：切换氛围灯颜色（依据：FN + Z: 切换氛围灯颜色 (scribd.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "F1": {
+      "label": "屏幕亮度减（Windows模式）",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减（Windows模式）（依据：MCHOSE X75 manual: Fn + F1 = Screen Brightness - (manuals.plus)）",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加（Windows模式）",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度加（Windows模式）（依据：MCHOSE X75 manual: Fn + F2 = Screen Brightness + (manuals.plus)）",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "任务视图 / 切换窗口（Windows模式）",
+      "shortLabel": "任务",
+      "description": "Fn + F3：任务视图 / 切换窗口（Windows模式）（依据：MCHOSE X75 manual: Fn + F3 = Task View / Transfer Window (manuals.plus)）",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "返回桌面（Windows模式）",
+      "shortLabel": "桌面",
+      "description": "Fn + F4：返回桌面（Windows模式）（依据：MCHOSE X75 manual: Fn + F4 = Back to Desktop (manuals.plus)）",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F5": {
+      "label": "背光亮度减（Windows模式）",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：背光亮度减（Windows模式）（依据：MCHOSE X75 manual: Fn + F5 = Brightness - (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "背光亮度加（Windows模式）",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：背光亮度加（Windows模式）（依据：MCHOSE X75 manual: Fn + F6 = Brightness + (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：MCHOSE X75 manual: Fn + F7 = Previous Track (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放",
+      "description": "Fn + F8：播放 / 暂停（依据：MCHOSE X75 manual: Fn + F8 = Play / Pause (manuals.plus)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：MCHOSE X75 manual: Fn + F9 = Next Track (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：MCHOSE X75 manual: Fn + F10 = Mute (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：MCHOSE X75 manual: Fn + F11 = Volume - (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：MCHOSE X75 manual: Fn + F12 = Volume + (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

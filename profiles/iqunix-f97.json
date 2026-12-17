@@ -1,0 +1,238 @@
+{
+  "id": "iqunix-f97",
+  "brand": "IQUNIX",
+  "model": "F97 漫游指南 / 涂鸦日记",
+  "subtitle": "98% · 官方说明书核验",
+  "layout": "98%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IQUNIX F97 漫游指南 / 涂鸦日记"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "状态指示灯位于 G 键与 H 键之间：红灯闪烁代表低电量，白灯常亮/闪烁代表 CapsLock 或特殊组合键触发；短按 Fn + B 闪烁 1~10 次分别代表 10%~100% 电量；长按 Fn + Tab 5 秒切换 Win/Mac；长按 Fn + Space 5 秒恢复出厂设置（注：manua.ls 曾有旧版提及 Fn + Pause 重置，以 Manuals+ F97 手册 Fn + Space 为准）。",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘物理模式开关拨至无线档位（用于蓝牙/2.4G）或有线档位（用于有线连接）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至无线档位；短按 Fn + 1 / 2 / 3 切换蓝牙通道（G/H 间指示灯慢闪蓝/青/黄），长按 5 秒至快闪进入配对，在设备端选择 [IQUNIX F97 BT 1/2/3]，配对成功后指示灯熄灭。"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至无线档位，将 2.4GHz USB 接收器插入电脑；短按 Fn + 4 切换至 2.4G 模式（长按 5 秒至粉灯快闪可重新配对），连接成功后指示灯熄灭。"
+    },
+    "wired": {
+      "steps": "将物理开关拨至有线档位并插入 USB-C 数据线（无线版本插线时可配合 Fn + 5 切换至有线模式）。"
+    },
+    "systemSwitch": "长按 Fn + Tab 约 5 秒切换 Windows / macOS 系统布局。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/iqunix/iqunix-f97-series-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] IQUNIX F97 Series Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/iqunix/iqunix-f97-series-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] IQUNIX F97 User Manual Illustration (Device Report)",
+      "url": "https://device.report/m/cd9783b3dc6a9e58900d3818bb191bbc0c1729e02582201e446698a21e584b7e.png",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Official User Guide & Software Portal",
+      "url": "https://iqunix.com/pages/user-guide-software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IQUNIX F97 漫游指南 / 涂鸦日记）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换 / 长按 5 秒进入配对，蓝灯闪烁）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换 / 长按 5 秒进入配对，蓝灯闪烁）（依据：Short Press FN + 1 (blue blink), Long Press FN + 1 for 5 seconds to enter pairing mode [IQUNIX F97 BT 1] (manuals.plus / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换 / 长按 5 秒进入配对，青灯闪烁）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换 / 长按 5 秒进入配对，青灯闪烁）（依据：FN + 2: Bluetooth Device #2 (Turquoise light blinking/flashing, hold 5s to pair) (manuals.plus)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换 / 长按 5 秒进入配对，黄灯闪烁）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换 / 长按 5 秒进入配对，黄灯闪烁）（依据：FN + 3: Bluetooth Device #3 (Yellow light blinking/flashing, hold 5s to pair) (manuals.plus)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit4": {
+      "label": "2.4GHz 无线模式（短按切换 / 长按 5 秒重新配对，粉灯闪烁）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4GHz 无线模式（短按切换 / 长按 5 秒重新配对，粉灯闪烁）（依据：FN + 4: 2.4GHz Wireless Mode (Pink light blinking/flashing, long press 5s to pair) (manuals.plus / device.report)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 5
+    },
+    "Digit5": {
+      "label": "有线模式切换（适用于无线版本连接线缆时）",
+      "shortLabel": "有线",
+      "description": "Fn + 5：有线模式切换（适用于无线版本连接线缆时）（依据：FN + 5: Wired Mode (for wireless-capable versions when plugged in) (manuals.plus / device.report)）",
+      "category": "wireless",
+      "icon": "usb"
+    },
+    "Tab": {
+      "label": "切换 Windows / macOS 系统布局（长按 5 秒）",
+      "shortLabel": "切系统",
+      "description": "Fn + Tab：切换 Windows / macOS 系统布局（长按 5 秒）（依据：Long Press FN + Tab (5 seconds): Switch between Mac and Windows layout (manuals.plus)）",
+      "category": "system",
+      "icon": "sliders",
+      "holdSeconds": 5
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（长按）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（长按）（依据：Long Press FN + Win: WinLock (Lock/Unlock the Windows key) (manuals.plus)）",
+      "category": "system",
+      "icon": "lock",
+      "holdSeconds": 5
+    },
+    "Space": {
+      "label": "恢复出厂默认设置（长按 5 秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：恢复出厂默认设置（长按 5 秒）（依据：Long Press FN + Spacebar for about 5 seconds: Reset keyboard to factory default settings (manuals.plus)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 5
+    },
+    "KeyB": {
+      "label": "查看电池电量（短按，指示灯闪烁 1~10 次代表 10%~100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（短按，指示灯闪烁 1~10 次代表 10%~100%）（依据：Short Press FN + B: Battery level check (LED indicator blinks 1 to 10 times, representing 10% to 100% battery) (manuals.plus)）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "PageUp": {
+      "label": "增加背光亮度（仅背光版）",
+      "shortLabel": "亮度+",
+      "description": "Fn + PgUp：增加背光亮度（仅背光版）（依据：Backlight Key Combinations (Short Press): FN + PgUp: Increase Backlight Brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "PageDown": {
+      "label": "降低背光亮度（仅背光版）",
+      "shortLabel": "亮度-",
+      "description": "Fn + PgDn：降低背光亮度（仅背光版）（依据：Backlight Key Combinations (Short Press): FN + PgDn: Decrease Backlight Brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "NumpadSubtract": {
+      "label": "切换背光颜色（仅背光版）",
+      "shortLabel": "切颜色",
+      "description": "Fn + NumPad -：切换背光颜色（仅背光版）（依据：Backlight Key Combinations (Short Press): FN + NumPad -: Backlight Colors Switching (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "NumpadAdd": {
+      "label": "切换背光灯效模式（仅背光版）",
+      "shortLabel": "切灯效",
+      "description": "Fn + NumPad +：切换背光灯效模式（仅背光版）（依据：Backlight Key Combinations (Short Press): FN + NumPad +: Backlight Effects Switching (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "NumpadEnter": {
+      "label": "开启 / 关闭背光（仅背光版）",
+      "shortLabel": "背光开关",
+      "description": "Fn + NumPad Enter：开启 / 关闭背光（仅背光版）（依据：Backlight Key Combinations (Short Press): FN + NumPad Enter: Backlight On / Off (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "F3": {
+      "label": "打开浏览器（Windows 布局）",
+      "shortLabel": "浏览器",
+      "description": "Fn + F3：打开浏览器（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F3: Browser (device.report)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F4": {
+      "label": "打开计算器（Windows 布局）",
+      "shortLabel": "计算器",
+      "description": "Fn + F4：打开计算器（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F4: Calculator (device.report)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F5": {
+      "label": "打开我的电脑（Windows 布局）",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F5：打开我的电脑（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F5: My Computer (device.report)）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F6": {
+      "label": "打开任务管理器（Windows 布局）",
+      "shortLabel": "任务管理",
+      "description": "Fn + F6：打开任务管理器（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F6: Task Manager (device.report)）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F7": {
+      "label": "媒体播放 / 暂停（Windows 布局）",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F7：媒体播放 / 暂停（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F7: Play / Pause (device.report)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F8": {
+      "label": "静音（Windows 布局）",
+      "shortLabel": "静音",
+      "description": "Fn + F8：静音（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F8: Mute (device.report)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F9": {
+      "label": "音量减（Windows 布局）",
+      "shortLabel": "音量-",
+      "description": "Fn + F9：音量减（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F9: Volume Down (device.report)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F10": {
+      "label": "音量加（Windows 布局）",
+      "shortLabel": "音量+",
+      "description": "Fn + F10：音量加（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F10: Volume Up (device.report)）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F11": {
+      "label": "上一曲（Windows 布局）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F11：上一曲（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F11: Previous Track (device.report)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F12": {
+      "label": "下一曲（Windows 布局）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F12：下一曲（Windows 布局）（依据：Function Keys & Media Combinations (Windows Layout): F12: Next Track (device.report)）",
+      "category": "media",
+      "icon": "skip-forward"
+    }
+  }
+}

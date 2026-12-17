@@ -1,0 +1,285 @@
+{
+  "id": "mchose-k99",
+  "brand": "迈从 MCHOSE",
+  "model": "K99 / K99 V2",
+  "subtitle": "98% · 官方说明书核验",
+  "layout": "98%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "迈从 MCHOSE K99 / K99 V2"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "休眠省电：无线状态下无操作3分钟关闭背光，30分钟深度休眠断开连接，按任意键唤醒（maicong.cn / manuals.plus）。电量与充电：充电时指示灯流光或闪烁，充满后恢复常亮/正常灯效；无线下按 Fn + B 查看电量（绿高/蓝中/红低）（maicong.cn）。Win/Mac 差异：Mac模式下 F5 为长按呼出 Siri、F6 为截屏（Windows下 F5/F6 未分配或为浏览器搜索）（manuals.plus / scribd.com）。软件配置：MCHOSE HUB 建议在有线模式下使用（mchose.store）。",
+  "connectionGuide": {
+    "hardwareSwitch": "三模物理开关（位于侧面或底部）：BT/B为蓝牙模式，OFF/Wired为有线模式，2.4G为2.4G无线模式（mchose.store / manuals.plus / maicong.cn）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "拨至BT/B档；长按 Fn + 1 / 2 / 3 约3秒进入配对（通道1蓝灯快闪、通道2紫灯快闪、通道3青/绿灯快闪），蓝牙名 MCHOSE K99 3.0 / 5.0；短按 Fn + 1 / 2 / 3 切换已配对设备（manuals.plus / mchose.store / media-amazon.com）"
+    },
+    "wireless24g": {
+      "steps": "拨至2.4G档并插入USB接收器；手动对码长按 Fn + ~ 约3秒至绿灯快闪，再插入接收器（manuals.plus / maicong.cn）"
+    },
+    "wired": {
+      "steps": "拨至OFF/有线档，连接Type-C数据线至电脑使用并充电（mchose.store / manuals.plus）"
+    },
+    "systemSwitch": "长按或点按 Fn + A 切换 Windows 模式，Fn + S 切换 Mac 模式（Mac模式下Win与左Alt互换，F1-F12单按直接为多媒体功能，Fn+F1~F12为标准F键）（mchose.store / device.report / maicong.cn）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/mchose/k99-wireless-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] MCHOSE K99 Wireless Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/mchose/k99-wireless-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] MCHOSE Official User Manual Hub",
+      "url": "https://www.mchose.store/pages/user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] MCHOSE HUB Driver Portal",
+      "url": "https://www.mchose.store/pages/mchose-hub",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（迈从 MCHOSE K99 / K99 V2）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Backquote": {
+      "label": "2.4G无线手动对码（长按约3秒至绿灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G无线手动对码（长按约3秒至绿灯快闪）（依据：Manual Re-pairing: Press and hold FN + ~ for about 3 seconds until the indicator flashes Green, then plug the receiver in (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙通道1（蓝灯指示；短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙通道1（蓝灯指示；短按切换，长按3秒配对）（依据：Channel 1: Press and hold FN + 1 for 3s, Flashing Blue (MCHOSE K99 3.0/5.0); short-press to switch (manuals.plus / mchose.store)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道2（紫灯指示；短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙通道2（紫灯指示；短按切换，长按3秒配对） | 另：Fn + 2 (小键盘/状态灯) 状态指示灯亮度降低（依据：Channel 2: Press and hold FN + 2 for 3s, Flashing Purple; short-press to switch (manuals.plus / media-amazon.com) ; Status Light Settings: Fn + 2 = Decrease status indicator brightness (manuals.plus)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道3（青/绿灯指示；短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙通道3（青/绿灯指示；短按切换，长按3秒配对）（依据：Channel 3: Press and hold FN + 3 for 3s, Flashing Cyan/Green; short-press to switch (manuals.plus / media-amazon.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyA": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + A：切换至 Windows 系统模式（依据：FN + A: Switch to Windows mode (mchose.store / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 Mac 系统模式（Win与左Alt互换）",
+      "shortLabel": "Mac",
+      "description": "Fn + S：切换至 Mac 系统模式（Win与左Alt互换）（依据：FN + S: Switch to macOS mode (swaps Windows and Left-Alt keys) (mchose.store / device.report / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Windows 键（锁定时指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Windows 键（锁定时指示灯常亮）（依据：FN + Win: Lock/Unlock the Windows key (mchose.store / manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按3-5秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按3-5秒）（依据：Factory Reset: Press and hold FN + Esc for about 3 to 5 seconds until the board flashes/resets (mchose.store / manuals.plus)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 5
+    },
+    "KeyB": {
+      "label": "查看电池电量（无线/2.4G模式下）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（无线/2.4G模式下）（依据：在无线/2.4G连接状态下按 FN + B 查看电量（绿高/蓝中/红低） (maicong.cn)）",
+      "category": "system",
+      "icon": "wifi"
+    },
+    "Delete": {
+      "label": "切换17种RGB背光灯效/颜色",
+      "shortLabel": "切灯效",
+      "description": "Fn + Del：切换17种RGB背光灯效/颜色（依据：Fn + Del: Switch between 17 built-in light effects / backlight color (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ShiftRight": {
+      "label": "开启/关闭键盘背光",
+      "shortLabel": "背光关",
+      "description": "Fn + Right Shift：开启/关闭键盘背光（依据：Fn + Right Shift: Turn On / Off the backlight (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Enter": {
+      "label": "切换背光模式/颜色",
+      "shortLabel": "切灯色",
+      "description": "Fn + Enter：切换背光模式/颜色（依据：Fn + Enter: Switch backlight modes / colors (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：Fn + Up Arrow: Increase backlight brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度降低（依据：Fn + Down Arrow: Decrease backlight brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光动态速度减慢",
+      "shortLabel": "灯速-",
+      "description": "Fn + ←：背光动态速度减慢（依据：Fn + Left Arrow: Decrease backlight effect speed (manuals.plus)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光动态速度加快",
+      "shortLabel": "灯速+",
+      "description": "Fn + →：背光动态速度加快（依据：Fn + Right Arrow: Increase backlight effect speed (manuals.plus)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Home": {
+      "label": "切换状态指示灯/氛围灯效",
+      "shortLabel": "指示灯",
+      "description": "Fn + Home：切换状态指示灯/氛围灯效（依据：Fn + Home: Switch status indicator light effect (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Equal": {
+      "label": "切换状态指示灯颜色",
+      "shortLabel": "指示色",
+      "description": "Fn + =：切换状态指示灯颜色（依据：Fn + =: Switch status indicator color (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Digit8": {
+      "label": "状态指示灯亮度增加",
+      "shortLabel": "指亮+",
+      "description": "Fn + 8：状态指示灯亮度增加（依据：Status Light Settings: Fn + 8 = Increase status indicator brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "Digit6": {
+      "label": "状态指示灯速度加快",
+      "shortLabel": "指速+",
+      "description": "Fn + 6：状态指示灯速度加快（依据：Status Light Settings: Fn + 6 = Increase status indicator speed (manuals.plus)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Digit4": {
+      "label": "状态指示灯速度减慢",
+      "shortLabel": "指速-",
+      "description": "Fn + 4：状态指示灯速度减慢（依据：Status Light Settings: Fn + 4 = Decrease status indicator speed (manuals.plus)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "屏幕亮度减",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减（依据：F1–F12 Function Table: F1 = Screen Brightness – (manuals.plus / scribd.com / maicong.cn)）",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度加（依据：F1–F12 Function Table: F2 = Screen Brightness + (manuals.plus / scribd.com / maicong.cn)）",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "切换窗口（Win）/ 调度中心（Mac）",
+      "shortLabel": "切窗口",
+      "description": "Fn + F3：切换窗口（Win）/ 调度中心（Mac）（依据：F1–F12 Function Table: F3 = Switch Windows (Win) / Mission Control (Mac) (manuals.plus / mchose.store)）",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "文件资源管理器（Win）/ 返回桌面（Mac）",
+      "shortLabel": "文件",
+      "description": "Fn + F4：文件资源管理器（Win）/ 返回桌面（Mac）（依据：F1–F12 Function Table: F4 = File Explorer / My Computer (Win) / Return to Desktop (Mac) (manuals.plus / scribd.com)）",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：F1–F12 Function Table: F7 = Previous Track (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放",
+      "description": "Fn + F8：播放 / 暂停（依据：F1–F12 Function Table: F8 = Play / Pause (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：F1–F12 Function Table: F9 = Next Track (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：F1–F12 Function Table: F10 = Mute (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：F1–F12 Function Table: F11 = Volume Down (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：F1–F12 Function Table: F12 = Volume Up (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

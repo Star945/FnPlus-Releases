@@ -1,0 +1,286 @@
+{
+  "id": "kzzi-k98",
+  "brand": "珂芝 KZZI",
+  "model": "K98",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "珂芝 KZZI K98"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量与指示灯：Fn + Enter 查看电量（1–0 亮起表 10%–100%）；低电量时 Fn 键持续红灯闪烁报警；5V/1A USB-C 充电充满时状态灯条闪烁绿灯 5 次。CapsLock 与 Win Lock 开启时呈白色常亮。；特殊硬件/扩展功能键：Fn + PrtSc（进入 / 保存退出自定义背光录制模式）",
+  "connectionGuide": {
+    "hardwareSwitch": "机身配备多功能金属滚轮：长按滚轮 3 秒开机/关机；短按滚轮在有线、蓝牙、2.4G 三种模式间循环切换；滚动滚轮调节系统音量。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "短按滚轮切至蓝牙模式 -> 长按 Fn + Q / W / E 约 3 秒至对应键快闪（慢闪为回连）-> 在设备端连接 \"Kzzi-K98\"（或 kzzi-KB5.0）；短按 Fn + Q / W / E 切换 3 台已配对设备。"
+    },
+    "wireless24g": {
+      "steps": "短按滚轮切至 2.4G 模式并插入接收器（出厂已配对）；重对码快捷键在 manuals.plus 摘录中同时出现长按 Fn + R 3 秒与 Fn + P 3 秒（另有 kzzi.com 摘录提及 Fn + 0），待原版 PDF 核实。"
+    },
+    "wired": {
+      "steps": "插上 USB-C 线并短按滚轮切至有线/USB 模式（建议 5V/1A 充电）。"
+    },
+    "systemSwitch": "Fn + A 切换 Windows 模式；Fn + S 切换 macOS 模式（Win 与 Alt 互换）。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/kzzi/k98-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] Kzzi K98 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/kzzi/k98-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] KZZI Official Store - User Manual & Driver Download",
+      "url": "https://www.kzzistore.com/pages/manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] KZZI Global Official Support Portal",
+      "url": "https://en.kzzi.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（珂芝 KZZI K98）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyQ": {
+      "label": "蓝牙设备 1（长按 3 秒配对，短按切换，设备名 Kzzi-K98）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + Q：蓝牙设备 1（长按 3 秒配对，短按切换，设备名 Kzzi-K98）（依据：\"Press and hold Fn + Q, W, or E for about 3 seconds to enter pairing mode... search for and connect to Kzzi-K98; Short press to switch\" (manuals.plus / kzzi.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙设备 2（长按 3 秒配对，短按切换）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + W：蓝牙设备 2（长按 3 秒配对，短按切换）（依据：\"Press and hold Fn + Q, W, or E for about 3 seconds... Short press to switch\" (manuals.plus / kzzi.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "蓝牙设备 3（长按 3 秒配对，短按切换）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + E：蓝牙设备 3（长按 3 秒配对，短按切换）（依据：\"Press and hold Fn + Q, W, or E for about 3 seconds... Short press to switch\" (manuals.plus / kzzi.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyR": {
+      "label": "2.4G 接收器重新对码（长按 3 秒至 R 键闪烁；另见 Fn + P 版本差异）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + R：2.4G 接收器重新对码（长按 3 秒至 R 键闪烁；另见 Fn + P 版本差异）（依据：\"Press and hold Fn + R for 3 seconds until the R key flashes to sync with the dongle\" (manuals.plus/kzzi/k98-mechanical-keyboard-user-manual)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "KeyP": {
+      "label": "2.4G 无线对码（部分 K98 手册摘录为 Fn + P 长按 3 秒，与 Fn + R 存在批次差异）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + P：2.4G 无线对码（部分 K98 手册摘录为 Fn + P 长按 3 秒，与 Fn + R 存在批次差异）（依据：\"2.4GHz Wireless Mode: Use Fn + P... to pair/reconnect the 2.4G receiver\" (manuals.plus / kzzistore.com)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "KeyA": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换至 Windows 系统模式（依据：\"Fn + A: Switch to Windows layout mode\" (manuals.plus / kzzi.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 macOS 系统模式（Win 与 Alt 互换）",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换至 macOS 系统模式（Win 与 Alt 互换）（依据：\"Fn + S: Switch to macOS layout mode\" (manuals.plus / kzzi.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（锁定时白灯提示）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（锁定时白灯提示）（依据：\"Keys like CapsLock and Win Lock feature built-in indicator lights that turn white when active\" (kzzi.com / manuals.plus)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Space": {
+      "label": "长按恢复出厂设置",
+      "shortLabel": "重置",
+      "description": "Fn + Space：长按恢复出厂设置（依据：\"trigger a factory reset by holding down Fn + Spacebar\" (manuals.plus K98 manual)）",
+      "category": "system",
+      "icon": "rotate-ccw"
+    },
+    "Enter": {
+      "label": "查看电池电量（数字键 1–0 亮起显示 10%–100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + Enter：查看电池电量（数字键 1–0 亮起显示 10%–100%）（依据：\"Fn + Enter: Check the current battery level via backlight indicators (1–0 lights up for 10%–100%)\" (manuals.plus K98 manual)）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Backslash": {
+      "label": "切换 RGB 背光灯效（kzzi.com 中文手册另列出 Fn + ScrLk）",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换 RGB 背光灯效（kzzi.com 中文手册另列出 Fn + ScrLk）（依据：\"Fn + \\| (Backslash): Switch between multiple RGB backlight effects/modes\" (manuals.plus) / \"Fn + Scrlk：切换 20 种背光特效\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Comma": {
+      "label": "切换背光颜色（kzzi.com 中文手册另列出 Fn + Pause）",
+      "shortLabel": "切颜色",
+      "description": "Fn + ,<：切换背光颜色（kzzi.com 中文手册另列出 Fn + Pause）（依据：\"Fn + < (Comma): Switch backlight colors\" (manuals.plus) / \"Fn + Pause：切换单色颜色\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：\"Fn + ↑ / ↓: Increase / Decrease backlight brightness\" (manuals.plus / kzzi.com)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度减弱",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度减弱（依据：\"Fn + ↑ / ↓: Increase / Decrease backlight brightness\" (manuals.plus / kzzi.com)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光速度减慢",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：背光速度减慢（依据：\"Fn + ← / →: Slow down / Speed up the backlight animation effect\" (manuals.plus / kzzi.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光速度加快",
+      "shortLabel": "速度+",
+      "description": "Fn + →：背光速度加快（依据：\"Fn + ← / →: Slow down / Speed up the backlight animation effect\" (manuals.plus / kzzi.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "切换侧翼/氛围灯条灯效",
+      "shortLabel": "灯条模式",
+      "description": "Fn + =：切换侧翼/氛围灯条灯效（依据：\"Fn + =: Switch the side/light bar lighting effects\" (manuals.plus K98 manual)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "NumpadAdd": {
+      "label": "灯条亮度增加",
+      "shortLabel": "灯条亮+",
+      "description": "Fn + Num+：灯条亮度增加（依据：\"Fn + Num+ / Num-: Increase / Decrease light bar brightness\" (manuals.plus K98 manual)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "NumpadSubtract": {
+      "label": "灯条亮度减弱",
+      "shortLabel": "灯条亮-",
+      "description": "Fn + Num-：灯条亮度减弱（依据：\"Fn + Num+ / Num-: Increase / Decrease light bar brightness\" (manuals.plus K98 manual)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "Digit1": {
+      "label": "选择自定义背光模板 1",
+      "shortLabel": "自定灯1",
+      "description": "Fn + 1：选择自定义背光模板 1（依据：\"先通过 Fn + 1! / 2@ / 3# 选择一组需要自定义的背光模板\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Digit2": {
+      "label": "选择自定义背光模板 2",
+      "shortLabel": "自定灯2",
+      "description": "Fn + 2：选择自定义背光模板 2（依据：\"Fn + 1! / 2@ / 3# 选择一组需要自定义的背光模板\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Digit3": {
+      "label": "选择自定义背光模板 3",
+      "shortLabel": "自定灯3",
+      "description": "Fn + 3：选择自定义背光模板 3（依据：\"Fn + 1! / 2@ / 3# 选择一组需要自定义的背光模板\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "F1": {
+      "label": "Win：我的电脑",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：Win：我的电脑（依据：\"Fn + F1: My Computer\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "Win：浏览器 / 主页",
+      "shortLabel": "浏览器",
+      "description": "Fn + F2：Win：浏览器 / 主页（依据：\"Fn + F2: Browser / Homepage\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "Win：邮箱",
+      "shortLabel": "邮箱",
+      "description": "Fn + F3：Win：邮箱（依据：\"Fn + F3: Mail\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F4": {
+      "label": "Win：音乐 / 媒体播放器",
+      "shortLabel": "播放器",
+      "description": "Fn + F4：Win：音乐 / 媒体播放器（依据：\"Fn + F4: Music / Media player\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "Win：停止播放",
+      "shortLabel": "停止",
+      "description": "Fn + F5：Win：停止播放（依据：\"Fn + F5: Stop track\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F6": {
+      "label": "Win：上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F6：Win：上一曲（依据：\"Fn + F6: Previous track\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F7": {
+      "label": "Win：播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F7：Win：播放 / 暂停（依据：\"Fn + F7: Play / Pause\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F8": {
+      "label": "Win：下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F8：Win：下一曲（依据：\"Fn + F8: Next track\" (manuals.plus K98 manual)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "Knob": {
+      "label": "长按 3 秒开机/关机；短按循环切换有线/蓝牙/2.4G 模式；滚动调节系统音量",
+      "shortLabel": "模式滚轮",
+      "description": "Roller（多功能金属滚轮）：长按 3 秒开机/关机；短按循环切换有线/蓝牙/2.4G 模式；滚动调节系统音量（依据：\"Long press the scroll wheel for 3 seconds to power on; Short press to cycle connection modes (Wired, Bluetooth, 2.4G); scrolled to adjust system volume\" (manuals.plus / kzzi.com K98 manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "id": "keychron-k8-pro",
+  "brand": "Keychron",
+  "model": "K8 Pro",
+  "subtitle": "80% TKL 87键 · 蓝牙三模 / QMK VIA",
+  "layout": "80%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x3434"
+    ],
+    "pid": [
+      "0x0280",
+      "0x0281"
+    ],
+    "productNames": [
+      "Keychron K8 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "Keychron K8 Pro（蓝牙/有线双模）与 K8 Max（新增 2.4G 三模）均为 87 键标准 TKL 配列，全面支持 VIA 有线一键同步 Fn 层。",
+  "connectionGuide": {
+    "hardwareSwitch": "左侧双拨动开关：连接模式（BT / Cable / K8 Max 含 2.4G G 档）+ 系统开关（Mac/iOS ↔ Win/Android）",
+    "bluetooth": {
+      "channels": 3,
+      "pairShortcut": "长按 Fn + 1 / 2 / 3 (4秒)",
+      "switchShortcut": "短按 Fn + 1 / 2 / 3",
+      "steps": "左侧开关拨至 BT，长按 Fn+1/2/3 约 4 秒至指示灯蓝灯快闪配对；配对后短按 Fn+1/2/3 秒切 3 台设备。"
+    },
+    "wireless24g": {
+      "shortcut": "K8 Max 专用：拨至 G 档（Fn+4 长按 4秒对码）",
+      "steps": "K8 Max 三模版拨至 2.4G (G) 档并插入接收器自动连接；如需重新对码则长按 Fn+4 约 4 秒（K8 Pro 为蓝牙+有线双模无 2.4G）。"
+    },
+    "wired": {
+      "shortcut": "左侧开关拨至 Cable 档",
+      "steps": "拨至 Cable 档并插上 USB-C 线即可有线连接与 VIA 实时改键同步。"
+    },
+    "systemSwitch": "拨动左侧实体开关一键切 Mac / Win；按 Fn + B 通过 1~0 灯带查看当前电量。"
+  },
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 Keychron/qmk_firmware (keyboards/keychron/k8_pro/ansi/rgb/keymaps/via/keymap.c, sha256:8a1524174c3b5894)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "Keychron/qmk_firmware — keyboards/keychron/k8_pro/ansi/rgb/keymaps/via/keymap.c",
+      "url": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k8_pro/ansi/rgb/keymaps/via/keymap.c",
+      "sha256": "8a1524174c3b5894",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "Keychron/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k8_pro/ansi/rgb/info.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "屏幕亮度减",
+      "shortLabel": "屏暗",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加",
+      "shortLabel": "屏亮",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "任务视图 (Win+Tab)",
+      "shortLabel": "任务视图",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "文件资源管理器 (Win+E)",
+      "shortLabel": "资源管理",
+      "category": "system",
+      "icon": "folder"
+    },
+    "F5": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量减",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量增",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Digit1": {
+      "label": "蓝牙通道 1（长按配对）",
+      "shortLabel": "BT 1",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit2": {
+      "label": "蓝牙通道 2（长按配对）",
+      "shortLabel": "BT 2",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit3": {
+      "label": "蓝牙通道 3（长按配对）",
+      "shortLabel": "BT 3",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Tab": {
+      "label": "开关键盘背光",
+      "shortLabel": "背光开关",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyQ": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyW": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "KeyE": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyR": {
+      "label": "背光饱和度增加",
+      "shortLabel": "饱和增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyT": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyA": {
+      "label": "上一预设灯效",
+      "shortLabel": "上灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyS": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "KeyD": {
+      "label": "背光色相减少",
+      "shortLabel": "色相减",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyF": {
+      "label": "背光饱和度减少",
+      "shortLabel": "饱和减",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyG": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyB": {
+      "label": "查询剩余电量",
+      "shortLabel": "查电量",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "KeyN": {
+      "label": "切换全键无冲 (NKRO)",
+      "shortLabel": "全键无冲",
+      "category": "system",
+      "icon": "keyboard"
+    }
+  }
+}

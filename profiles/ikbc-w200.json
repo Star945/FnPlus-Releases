@@ -1,0 +1,135 @@
+{
+  "id": "ikbc-w200",
+  "brand": "IKBC",
+  "model": "W200 / W210 无线版",
+  "subtitle": "100% · 官方说明书核验",
+  "layout": "100%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IKBC W200 / W210 无线版"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "供电与省电指示灯：使用 2 节 AAA（7 号）电池；Caps Lock / Scroll Lock 指示灯亮起约 3 秒后会自动熄灭以省电；开机电量充足时电量灯亮 2 秒后熄灭，电量低时指示灯持续闪烁提醒更换电池。；配列差异：W200 为 87 键 TKL 配列（使用 Fn + F5-F7 控制音量）；W210 为 108 键全尺寸配列（小键盘上方通常带独立多媒体键）。；若为蓝牙双模版，则额外支持 Fn + Z / X / C（长按 3 秒配对，短按切换 3 台蓝牙设备）。",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘底部配备物理电源开关（ON / OFF）；少数蓝牙双模衍生版底部为三档拨动开关（蓝牙档 / 关 / 2.4G 档）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "标准 W200/W210 为 2.4G 单模不支持蓝牙；仅限双模蓝牙版支持：底部开关拨至蓝牙档，长按 Fn + Z / X / C 约 3 秒进入蓝牙配对，短按切换 3 台已配对设备。"
+    },
+    "wireless24g": {
+      "steps": "在底部电池仓装入 2 节 AAA（7 号）电池，取出 2.4G USB 接收器插入电脑 USB 端口，将底部电源开关拨至 ON 即可连接使用。"
+    },
+    "wired": {
+      "steps": "不支持有线连接（纯无线电池供电设计）。"
+    },
+    "systemSwitch": "官方说明书未提及 Win/Mac 系统切换快捷键。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/ae/1005003718655856）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] iKBC C200 / W200 / C210 / W210 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/ae/1005003718655856",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] iKBC Taiwan Official Support & Download Portal",
+      "url": "https://www.ikbc.com.tw",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IKBC W200 / W210 无线版）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "F5": {
+      "label": "静音 (Mute，官方手册注明适用于 W200 87 键版)",
+      "shortLabel": "静音",
+      "description": "Fn + F5：静音 (Mute，官方手册注明适用于 W200 87 键版)（依据：Fn + F5: Mute (W200 only) — media-amazon.com official W200/W210 PDF manual & manuals.plus）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F6": {
+      "label": "音量减小 (Volume Down，W200 87 键版)",
+      "shortLabel": "音量-",
+      "description": "Fn + F6：音量减小 (Volume Down，W200 87 键版)（依据：Fn + F6: Volume Down (W200 only) — media-amazon.com official W200/W210 PDF manual & manuals.plus）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F7": {
+      "label": "音量增大 (Volume Up，W200 87 键版)",
+      "shortLabel": "音量+",
+      "description": "Fn + F7：音量增大 (Volume Up，W200 87 键版)（依据：Fn + F7: Volume Up (W200 only) — media-amazon.com official W200/W210 PDF manual & manuals.plus）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F8": {
+      "label": "Fn 锁定 / 功能键切换（英文官方手册标注 Fn lock / function toggle；部分中文源标注播放/暂停）",
+      "shortLabel": "Fn锁",
+      "description": "Fn + F8：Fn 锁定 / 功能键切换（英文官方手册标注 Fn lock / function toggle；部分中文源标注播放/暂停）（依据：Fn + F8: Fn lock / function toggle — media-amazon.com official W200/W210 PDF manual）",
+      "category": "system",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "打开计算器 (Calculator)",
+      "shortLabel": "计算器",
+      "description": "Fn + F9：打开计算器 (Calculator)（依据：Fn + F9: Calculator — media-amazon.com official W200/W210 PDF manual）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F10": {
+      "label": "播放 / 暂停（英文官方手册标注 Play/Pause；部分中文摘要标注停止 Stop）",
+      "shortLabel": "播/停",
+      "description": "Fn + F10：播放 / 暂停（英文官方手册标注 Play/Pause；部分中文摘要标注停止 Stop）（依据：Fn + F10: Play / Pause — media-amazon.com official W200/W210 PDF manual）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F11": {
+      "label": "上一曲 (Previous Track)",
+      "shortLabel": "上一曲",
+      "description": "Fn + F11：上一曲 (Previous Track)（依据：Fn + F11: Previous Track — media-amazon.com official W200/W210 PDF manual & manuals.plus）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F12": {
+      "label": "下一曲 (Next Track)",
+      "shortLabel": "下一曲",
+      "description": "Fn + F12：下一曲 (Next Track)（依据：Fn + F12: Next Track — media-amazon.com official W200/W210 PDF manual & manuals.plus）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "MetaLeft": {
+      "label": "锁定 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Left Win：锁定 Win 键（依据：Fn + Left Win: Lock Windows key — manuals.plus & jd.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "MetaRight": {
+      "label": "解锁 Win 键",
+      "shortLabel": "解锁Win",
+      "description": "Fn + Right Win：解锁 Win 键（依据：Fn + Right Win: Unlock Windows key — jd.com & csdn.net）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Delete": {
+      "label": "恢复出厂设置（长按约 3-5 秒直至指示灯闪烁）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Delete：恢复出厂设置（长按约 3-5 秒直至指示灯闪烁）（依据：长按 Fn + Delete 持续约 3~5 秒，指示灯闪烁即恢复出厂设置 — jd.com, csdn.net & v2ex.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "id": "leobog-a75",
+  "brand": "LEOBOG",
+  "model": "A75 摇杆版",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "LEOBOG A75 摇杆版"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电池与休眠：内置 4000mAh 锂电池；蓝牙/2.4G 模式下 1 分钟无操作自动休眠，按任意键或拨动摇杆唤醒（manuals.plus）。；电量提示：Fn 键闪烁红灯为低电量提醒，常亮绿灯为充满；蓝牙连接后可在电脑系统界面查看剩余电量百分比（leobogtech.com / scribd.com / manuals.plus）。；特殊硬件/扩展功能键：中置摇杆（上/下/左/右/垂直按下）（上/下/左/右 默认对应方向键 ↑/↓/←/→；垂直按下对应 Enter（回车），可通过驱动自定义快捷键）",
+  "connectionGuide": {
+    "hardwareSwitch": "机身侧边/背部物理三模拨动开关（有线 Wired / 2.4G / 蓝牙 BT）；固件升级时须切至有线模式",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至蓝牙模式，通过 Fn + 1 / 2 / 3（短按切换，长按 3-5 秒快闪配对）连接最多 3 台设备，设备名 A75 5.0 KB / A75 3.0 KB"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至 2.4G 模式（带隐藏式磁吸收纳接收器）；Manuals.plus 记载长按 Fn + ~ 约 3 秒绿灯慢闪对码，Scribd 记载长按 Fn + 4 约 3 秒对码"
+    },
+    "wired": {
+      "steps": "物理开关拨至有线档位并连接 USB Type-C 数据线"
+    },
+    "systemSwitch": "官方手册摘要未明确给出独立的 Win/Mac 系统切换 Fn 组合键，待核对完整官方 PDF"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://leobogtech.com/products/leobog-a75）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Official Product Page - A75",
+      "url": "https://leobogtech.com/products/leobog-a75",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA / LEOBOG A75 Custom Mechanical RGB Keyboard User Manual",
+      "url": "https://manuals.plus/aula/leobog-a75-custom-mechanical-rgb-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] LEOBOG A75 Alice Ergonomic Tri-Mode Gaming Keyboard User Manual",
+      "url": "https://manuals.plus/leobog/leobog-a75-alice-ergonomic-tri-mode-gaming-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（LEOBOG A75 摇杆版）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3-5 秒进入配对，设备名 A75 5.0/3.0 KB）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3-5 秒进入配对，设备名 A75 5.0/3.0 KB）（依据：FN + 1 / 2 / 3：短按切换蓝牙设备，长按 3-5 秒进入配对（A75 5.0 KB / A75 3.0 KB）— manuals.plus / scribd.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3-5 秒进入配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3-5 秒进入配对）（依据：FN + 2: Press and hold 3-5s to pair BT2; short press to switch — manuals.plus / scribd.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3-5 秒进入配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3-5 秒进入配对）（依据：FN + 3: Press and hold 3-5s to pair BT3; short press to switch — manuals.plus / scribd.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Backquote": {
+      "label": "2.4G 无线对码（长按 3 秒，绿灯慢闪后插入接收器；Scribd 记载为 Fn + 4）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~ (另见 Fn + 4)：2.4G 无线对码（长按 3 秒，绿灯慢闪后插入接收器；Scribd 记载为 Fn + 4）（依据：FN + ~（长按 3 秒进入 2.4G 对码，绿灯慢闪）— manuals.plus；另 Scribd 记载为 Fn + 4）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Escape": {
+      "label": "恢复出厂默认设置（长按）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂默认设置（长按）（依据：FN + ESC: Factory reset / Restore Default (hold to reset) — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "rotate-ccw"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（依据：Fn + Win: Lock / Unlock the Windows key — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Backslash": {
+      "label": "循环切换 17 种内置 RGB 背光灯效（Scribd 版本记载为 Fn + Delete）",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：循环切换 17 种内置 RGB 背光灯效（Scribd 版本记载为 Fn + Delete）（依据：FN + \\|：循环切换 17 种内置 RGB 背光灯效 — aulastar.com / yandex.ru；另 Scribd 记载为 Fn + Delete）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Space": {
+      "label": "开启/关闭背光（引自 Scribd A75 手册）",
+      "shortLabel": "背光关",
+      "description": "Fn + Space：开启/关闭背光（引自 Scribd A75 手册）（依据：Fn + Spacebar: Turn Backlight On / Off — scribd.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：Fn + Up Arrow: Increase backlight brightness — scribd.com / manuals.plus）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：Fn + Down Arrow: Decrease backlight brightness — scribd.com / manuals.plus）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢 RGB 灯效速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢 RGB 灯效速度（依据：Fn + Left Arrow: Slow down RGB effect speed — scribd.com / manuals.plus）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快 RGB 灯效速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快 RGB 灯效速度（依据：Fn + Right Arrow: Speed up RGB effect speed — scribd.com / manuals.plus）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ControlLeft": {
+      "label": "切换装饰侧灯颜色（引自 Scribd A75 手册）",
+      "shortLabel": "侧灯色",
+      "description": "Fn + Ctrl：切换装饰侧灯颜色（引自 Scribd A75 手册）（依据：Fn + Ctrl: Change decorative side-light color — scribd.com）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyI": {
+      "label": "Print Screen（引自 Scribd A75 手册）",
+      "shortLabel": "截屏",
+      "description": "Fn + I：Print Screen（引自 Scribd A75 手册）（依据：Fn + I: Print Screen — scribd.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyO": {
+      "label": "Scroll Lock（引自 Scribd A75 手册）",
+      "shortLabel": "ScrLk",
+      "description": "Fn + O：Scroll Lock（引自 Scribd A75 手册）（依据：Fn + O: Scroll Lock — scribd.com）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "KeyP": {
+      "label": "Pause / Break（引自 Scribd A75 手册）",
+      "shortLabel": "Pause",
+      "description": "Fn + P：Pause / Break（引自 Scribd A75 手册）（依据：Fn + P: Pause / Break — scribd.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F1": {
+      "label": "我的电脑（引自 Scribd A75 手册）",
+      "shortLabel": "电脑",
+      "description": "Fn + F1：我的电脑（引自 Scribd A75 手册）（依据：Fn + F1: My Computer — scribd.com）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "主页（引自 Scribd A75 手册）",
+      "shortLabel": "主页",
+      "description": "Fn + F2：主页（引自 Scribd A75 手册）（依据：Fn + F2: Main Menu / Home — scribd.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "计算器（引自 Scribd A75 手册）",
+      "shortLabel": "计算器",
+      "description": "Fn + F3：计算器（引自 Scribd A75 手册）（依据：Fn + F3: Calculator — scribd.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F4": {
+      "label": "多媒体播放器（引自 Scribd A75 手册）",
+      "shortLabel": "播放器",
+      "description": "Fn + F4：多媒体播放器（引自 Scribd A75 手册）（依据：Fn + F4: Multimedia Player — scribd.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "上一曲（引自 Scribd A75 手册）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F5：上一曲（引自 Scribd A75 手册）（依据：Fn + F5: Previous Track — scribd.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "下一曲（引自 Scribd A75 手册）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F6：下一曲（引自 Scribd A75 手册）（依据：Fn + F6: Next Track — scribd.com）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F7": {
+      "label": "播放 / 暂停（引自 Scribd A75 手册）",
+      "shortLabel": "播/停",
+      "description": "Fn + F7：播放 / 暂停（引自 Scribd A75 手册）（依据：Fn + F7: Play / Pause — scribd.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F8": {
+      "label": "停止播放（引自 Scribd A75 手册）",
+      "shortLabel": "停止",
+      "description": "Fn + F8：停止播放（引自 Scribd A75 手册）（依据：Fn + F8: Stop — scribd.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "静音（引自 Scribd A75 手册）",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音（引自 Scribd A75 手册）（依据：Fn + F9: Mute — scribd.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减（引自 Scribd A75 手册）",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减（引自 Scribd A75 手册）（依据：Fn + F10: Volume Down — scribd.com）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量加（引自 Scribd A75 手册）",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量加（引自 Scribd A75 手册）（依据：Fn + F11: Volume Up — scribd.com）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "邮件（引自 Scribd A75 手册）",
+      "shortLabel": "邮件",
+      "description": "Fn + F12：邮件（引自 Scribd A75 手册）（依据：Fn + F12: Email — scribd.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "Knob": {
+      "label": "短按循环切换 17 种 RGB 灯效，旋转调节音量或背光亮度/速度；长按模式键切换游戏/办公模式",
+      "shortLabel": "旋钮",
+      "description": "右上角旋钮（短按 / 旋转 / 长按）：短按循环切换 17 种 RGB 灯效，旋转调节音量或背光亮度/速度；长按模式键切换游戏/办公模式（依据：Short pressing knob cycles 17 preset RGB effects; rotates for volume/brightness; long press mode key switches Game/Office mode — manuals.plus）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

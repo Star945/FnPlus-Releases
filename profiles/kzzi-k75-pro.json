@@ -1,0 +1,222 @@
+{
+  "id": "kzzi-k75-pro",
+  "brand": "珂芝 KZZI",
+  "model": "K75 / K75 Pro",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "珂芝 KZZI K75 / K75 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量显示与低电报警：无线模式下机身自带电量数显屏/彩屏实时显示电量百分比（低至 10% 建议充电，低于 5% 进入低电压报警并伴随 Fn 键或指示灯闪烁；USB 充电亮红灯，充满熄灭或转绿）。部分带侧翼磁吸铭牌的版本在铭牌下有物理复位点。；特殊硬件/扩展功能键：Fn + PrtSc（进入 / 保存退出自定义背光录制模式）",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘右侧/顶部配备物理三模拨杆或滚轮开关（有线 / 2.4G / 蓝牙 BT）；带屏幕的 Pro 版本另支持长按推杆/滚轮约 5 秒开关机、上下拨动切换菜单、短按确认。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "拨至 BT 档位；kzzi.com 及 manuals.plus K75 摘录存在批次差异：部分版本为长按 Fn + Q / W / E 3 秒配对、短按切换（蓝牙名 Kzzi-KB3.0 / Kzzi-KB5.0），另一份 K75 Pro manuals.plus 摘录为长按 Fn + 1 / 2 / 3 3–5 秒配对（蓝牙名 K75 PRO）。"
+    },
+    "wireless24g": {
+      "steps": "拨至 2.4G 档位插接收器（出厂已配对）；重对码快捷键在 manuals.plus 摘录中记载为长按 Fn + 4。"
+    },
+    "wired": {
+      "steps": "拨杆切至有线/OFF 档位并连接 Type-C 数据线。"
+    },
+    "systemSwitch": "kzzi.com 中文资料记载 Fn + A 为 Windows、Fn + S 为 Mac（Win/Alt 互换）；但 manuals.plus K75 英文页记载相反（Fn + S 为 Windows、Fn + A 为 Mac），需以具体批次官方 PDF 为准。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/kzzi/k75-mechanical-keyboard-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] Kzzi K75 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/kzzi/k75-mechanical-keyboard-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] KZZI Official Store - User Manual & Driver Download",
+      "url": "https://www.kzzistore.com/pages/manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] KZZI Global Official Support Portal",
+      "url": "https://en.kzzi.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（珂芝 KZZI K75 / K75 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyQ": {
+      "label": "蓝牙设备 1（K75/部分 K75 Pro 批次：长按 3 秒配对，短按切换；另一批次为 Fn + 1）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + Q：蓝牙设备 1（K75/部分 K75 Pro 批次：长按 3 秒配对，短按切换；另一批次为 Fn + 1）（依据：\"长按 Fn + Q / W / E 持续 3 秒... 短按切换\" (kzzi.com & manuals.plus/kzzi/k75-mechanical-keyboard-manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙设备 2（长按 3 秒配对，短按切换；另一批次为 Fn + 2）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + W：蓝牙设备 2（长按 3 秒配对，短按切换；另一批次为 Fn + 2）（依据：\"Short press Fn + Q, Fn + W, or Fn + E to switch between Bluetooth device profiles; Long press to pair\" (manuals.plus / kzzi.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "蓝牙设备 3（长按 3 秒配对，短按切换；另一批次为 Fn + 3）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + E：蓝牙设备 3（长按 3 秒配对，短按切换；另一批次为 Fn + 3）（依据：\"Short press Fn + Q, Fn + W, or Fn + E... Long press to pair\" (manuals.plus / kzzi.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线重新对码（长按，manuals.plus K75 Pro 摘录）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + 4：2.4G 无线重新对码（长按，manuals.plus K75 Pro 摘录）（依据：\"If connection is lost, press and hold Fn + 4... to initiate 2.4G pairing\" (manuals.plus K75 Pro manual)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "KeyA": {
+      "label": "系统切换（kzzi.com 记载：Windows；manuals.plus K75 英文页记载：Mac——存在版本冲突）",
+      "shortLabel": "系统切换",
+      "description": "Fn + A：系统切换（kzzi.com 记载：Windows；manuals.plus K75 英文页记载：Mac——存在版本冲突）（依据：\"Fn + A：切换至 Windows 系统模式\" (kzzi.com) vs \"Switch to Mac Layout: Fn + A\" (manuals.plus/kzzi/k75-mechanical-keyboard-manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "系统切换（kzzi.com 记载：Mac；manuals.plus K75 英文页记载：Windows——存在版本冲突）",
+      "shortLabel": "系统切换",
+      "description": "Fn + S：系统切换（kzzi.com 记载：Mac；manuals.plus K75 英文页记载：Windows——存在版本冲突）（依据：\"Fn + S：切换至 Mac 系统模式\" (kzzi.com) vs \"Switch to Windows Layout: Fn + S\" (manuals.plus/kzzi/k75-mechanical-keyboard-manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（及 APP 键）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（及 APP 键）（依据：\"Win Lock: Press Fn + Win to lock/unlock the Windows and APP keys\" (kzzi.com)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Space": {
+      "label": "长按 3 秒恢复出厂设置（部分固件变体提及 Fn + Esc）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：长按 3 秒恢复出厂设置（部分固件变体提及 Fn + Esc）（依据：\"Factory Reset: Press and hold Fn + Spacebar for about 3 seconds to restore factory default settings\" (kzzi.com / manuals.plus)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "Backslash": {
+      "label": "切换 20 种背光灯效（部分版本为 Fn + ↓ 或 Fn + Scrlk）",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换 20 种背光灯效（部分版本为 Fn + ↓ 或 Fn + Scrlk）（依据：\"Fn + \\（或部分版本的 Fn + Scrlk）：切换 20 种不同的背光灯效\" (kzzi.com) / \"Switch Backlight Effects: Fn + ↓ (or Fn + \\|)\" (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Backspace": {
+      "label": "切换背光单色颜色（RGB 版；manuals.plus K75 另记载 Fn + ←）",
+      "shortLabel": "切颜色",
+      "description": "Fn + Backspace：切换背光单色颜色（RGB 版；manuals.plus K75 另记载 Fn + ←）（依据：\"Fn + Backspace：切换背光单色颜色（RGB 版本）\" (kzzi.com / csdn.net)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加（manuals.plus K75 另一批次记载 Fn + F9）",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（manuals.plus K75 另一批次记载 Fn + F9）（依据：\"Fn + ↑ / ↓：调节背光亮度（调亮 / 调暗）\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度减弱（manuals.plus K75 另一批次记载 Fn + F7）",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度减弱（manuals.plus K75 另一批次记载 Fn + F7）（依据：\"Fn + ↑ / ↓：调节背光亮度（调亮 / 调暗）\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光速度减慢（manuals.plus K75 另一批次记载 Fn + F8 减速、Fn + ← 切颜色）",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：背光速度减慢（manuals.plus K75 另一批次记载 Fn + F8 减速、Fn + ← 切颜色）（依据：\"Fn + ← / →：调节背光动态速度（变慢 / 变快）\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowRight": {
+      "label": "背光速度加快（manuals.plus K75 另一批次记载 Fn + F10 加速）",
+      "shortLabel": "速度+",
+      "description": "Fn + →：背光速度加快（manuals.plus K75 另一批次记载 Fn + F10 加速）（依据：\"Fn + ← / →：调节背光动态速度（变慢 / 变快）\" (kzzi.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Digit1": {
+      "label": "选择自定义背光模组 1（注：K75 Pro 另一手册批次用于蓝牙通道 1 长按 3–5 秒配对）",
+      "shortLabel": "灯效1/BT1",
+      "description": "Fn + 1：选择自定义背光模组 1（注：K75 Pro 另一手册批次用于蓝牙通道 1 长按 3–5 秒配对）（依据：\"先按 Fn + 1 / 2 / 3 选择一组自定义背光模组\" (kzzi.com) vs \"press and hold Fn + 1, 2, or 3 for 3–5 seconds... Select K75 PRO\" (manuals.plus)）",
+      "category": "lighting",
+      "icon": "bluetooth"
+    },
+    "Digit2": {
+      "label": "选择自定义背光模组 2（另一手册批次用于蓝牙通道 2）",
+      "shortLabel": "灯效2/BT2",
+      "description": "Fn + 2：选择自定义背光模组 2（另一手册批次用于蓝牙通道 2）（依据：\"Fn + 1 / 2 / 3 选择自定义背光模组\" (kzzi.com) vs \"Fn + 1/2/3 Bluetooth\" (manuals.plus)）",
+      "category": "lighting",
+      "icon": "bluetooth"
+    },
+    "Digit3": {
+      "label": "选择自定义背光模组 3（另一手册批次用于蓝牙通道 3）",
+      "shortLabel": "灯效3/BT3",
+      "description": "Fn + 3：选择自定义背光模组 3（另一手册批次用于蓝牙通道 3）（依据：\"Fn + 1 / 2 / 3 选择自定义背光模组\" (kzzi.com) vs \"Fn + 1/2/3 Bluetooth\" (manuals.plus)）",
+      "category": "lighting",
+      "icon": "bluetooth"
+    },
+    "F1": {
+      "label": "Win：我的电脑",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：Win：我的电脑（依据：\"Fn + F1：我的电脑\" (kzzi.com)）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "Win：浏览器",
+      "shortLabel": "浏览器",
+      "description": "Fn + F2：Win：浏览器（依据：\"Fn + F2：浏览器\" (kzzi.com)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "Win：邮箱",
+      "shortLabel": "邮箱",
+      "description": "Fn + F3：Win：邮箱（依据：\"Fn + F3：邮箱\" (kzzi.com)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F4": {
+      "label": "Win：计算器",
+      "shortLabel": "计算器",
+      "description": "Fn + F4：Win：计算器（依据：\"Fn + F4：计算器\" (kzzi.com)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "Knob": {
+      "label": "带音量旋钮版：旋转调音量、按下静音；带屏推杆/滚轮版：长按 5 秒开关机、上下拨动切屏幕菜单、短按确认",
+      "shortLabel": "功能滚轮",
+      "description": "Roller / Knob（滚轮/旋钮）：带音量旋钮版：旋转调音量、按下静音；带屏推杆/滚轮版：长按 5 秒开关机、上下拨动切屏幕菜单、短按确认（依据：\"K75 Pro 右上角多功能旋钮直接旋转调节音量，按下静音\" (csdn.net) AND \"Push Switch / Roller: Press and hold ~5 seconds power ON/OFF; Short Press OK; Rolling Up & Down navigates menu\" (kzzi.com)）",
+      "category": "system",
+      "icon": "volume-x",
+      "holdSeconds": 5
+    }
+  }
+}

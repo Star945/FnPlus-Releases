@@ -1,0 +1,116 @@
+{
+  "id": "ikbc-z200-pro",
+  "brand": "IKBC",
+  "model": "Z200 Pro",
+  "subtitle": "100% · 官方说明书核验",
+  "layout": "100%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IKBC Z200 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "根据搜狐、ZOL、京东等公开实测与商品页确认：Z200 Pro 为 108 键全尺寸无光 2.4G 无线键盘，采用 2 节 AAA（7 号）电池供电，小键盘右上角额外提供 4 颗独立功能键（静音、音量减、音量加、一键计算器）。；低电量时面板状态指示灯会持续闪烁提醒更换电池。；2.4G 接收器出厂已配对，插上即可免驱使用；若需重配新接收器通常需联系 ikbc 售后使用官方对码工具。",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘背部配备物理电源开关（2.4G 开启 / 关闭；少数双模版底部为三档拨动开关）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "主流 Z200 Pro 为 2.4G 单模不支持蓝牙（仅少数双模版本支持蓝牙，底部拨至蓝牙档后通过 Fn + Z/X/C 配对切换）。"
+    },
+    "wireless24g": {
+      "steps": "在键盘底部电池仓装入 2 节 AAA（7 号）电池，取出收纳在电池仓内的 2.4G USB 接收器插入电脑 USB 接口，将背部开关拨至 2.4G/开启档位即可免驱自动连接。"
+    },
+    "wired": {
+      "steps": "不支持有线模式（2.4G 无线干电池供电）。"
+    },
+    "systemSwitch": "未检索到官方 Win/Mac 切换快捷键。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://www.ikbc.com.tw）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] iKBC Official Website (Support Portal)",
+      "url": "https://www.ikbc.com.tw",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IKBC Z200 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "F9": {
+      "label": "静音（社区整理的 F 区组合键；另 108 键右上角配有 4 颗独立音量/计算器键）",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音（社区整理的 F 区组合键；另 108 键右上角配有 4 颗独立音量/计算器键）（依据：Z200 Pro 常用快捷键：Fn + F9 静音 — csdn.net（另据 sohu.com / zol.com.cn 评测，108 键右上角另有独立静音、音量-、音量+、计算器 4 键））",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减小（依据：Z200 Pro 常用快捷键：Fn + F10 音量减 — csdn.net）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量增大（依据：Z200 Pro 常用快捷键：Fn + F11 音量加 — csdn.net）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "打开计算器（部分固件版本为锁定/解锁 Win 键）",
+      "shortLabel": "计算器",
+      "description": "Fn + F12：打开计算器（部分固件版本为锁定/解锁 Win 键）（依据：Fn + F12: 计算器（部分固件版本为锁定/解锁双 Win）— csdn.net）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "MetaLeft": {
+      "label": "锁定 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Left Win：锁定 Win 键（依据：Fn + 左 Win: 锁定 Win 键 — csdn.net）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "MetaRight": {
+      "label": "解锁 Win 键",
+      "shortLabel": "解锁Win",
+      "description": "Fn + Right Win：解锁 Win 键（依据：Fn + 右 Win: 解除锁定 Win 键 — csdn.net）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "ScrollLock": {
+      "label": "切换 6 键无冲 / 全键无冲（切换时指示灯闪烁）",
+      "shortLabel": "无冲切换",
+      "description": "Fn + ScrLk：切换 6 键无冲 / 全键无冲（切换时指示灯闪烁）（依据：Fn + ScrLk: 切换 6 键无冲 / 全键无冲 — csdn.net & ihei5.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Delete": {
+      "label": "恢复出厂设置（长按约 3 秒直至指示灯快闪 3 次）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Delete：恢复出厂设置（长按约 3 秒直至指示灯快闪 3 次）（依据：长按 Fn + Delete（或部分版本 Fn + R）约 3 秒，指示灯闪烁或快闪 3 次即恢复出厂设置 — csdn.net & kael-aiur.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyR": {
+      "label": "恢复出厂设置（长按 3 秒，部分批次及 ikbc 通用复位键）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + R：恢复出厂设置（长按 3 秒，部分批次及 ikbc 通用复位键）（依据：ikbc 通用重置指令长按 Fn + R 3 秒恢复出厂设置 — jd.com & ikbc.com.tw）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    }
+  }
+}

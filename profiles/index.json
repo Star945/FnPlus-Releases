@@ -1,0 +1,2513 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-15",
+  "profiles": [
+    {
+      "id": "aula-f75",
+      "brand": "狼蛛 AULA",
+      "model": "F75 / F75 Pro",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 27,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.aulastar.com/keyboard/f75.html",
+      "file": "aula-f75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "狼蛛 AULA F75 / F75 Pro"
+        ]
+      }
+    },
+    {
+      "id": "aula-f87",
+      "brand": "狼蛛 AULA",
+      "model": "F87 / F87 Pro",
+      "subtitle": "80% · 官方说明书核验",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 35,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.aulastar.com/keyboard/f87-pro-v2.html",
+      "file": "aula-f87.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "狼蛛 AULA F87 / F87 Pro"
+        ]
+      }
+    },
+    {
+      "id": "aula-f99-pro",
+      "brand": "狼蛛 AULA",
+      "model": "F99 Pro（旋钮版）",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 36,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.aulastar.com/keyboard/f99-pro.html",
+      "file": "aula-f99-pro.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "狼蛛 AULA F99 Pro（旋钮版）"
+        ]
+      }
+    },
+    {
+      "id": "aula-f99",
+      "brand": "狼蛛 AULA",
+      "model": "F99（无旋钮版）",
+      "subtitle": "98% · 官方说明书核验",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 33,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/aula/f99-wireless-mechanical-keyboard-user-manual",
+      "file": "aula-f99.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "狼蛛 AULA F99（无旋钮版）"
+        ]
+      }
+    },
+    {
+      "id": "aula-s98-pro",
+      "brand": "狼蛛 AULA",
+      "model": "S98 Pro（屏幕+旋钮）",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 29,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.aulastar.com/keyboard/s98-pro.html",
+      "file": "aula-s98-pro.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "狼蛛 AULA S98 Pro（屏幕+旋钮）"
+        ]
+      }
+    },
+    {
+      "id": "colorful-kb8-pro",
+      "brand": "七彩虹 Colorful",
+      "model": "隐星 KB8 Pro",
+      "subtitle": "75% 81 键全铝三模 · CNC 旋钮 · 支持 VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": true,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "file": "colorful-kb8-pro.json",
+      "match": {
+        "vid": [
+          "0x362D"
+        ],
+        "pid": [
+          "0x1315"
+        ],
+        "productNames": [
+          "Colorful_KB8Pro",
+          "Colorful KB8Pro",
+          "Colorful KB8 Pro",
+          "KB8Pro",
+          "KB8 Pro"
+        ]
+      }
+    },
+    {
+      "id": "durgod-k320w",
+      "brand": "杜伽 Durgod",
+      "model": "K320W 金牛座三模",
+      "subtitle": "80% 87 键经典大厂三模 · 长续航",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 13,
+      "connectionModes": [
+        "蓝牙 2 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.durgod.com/",
+      "file": "durgod-k320w.json",
+      "match": {
+        "vid": [
+          "0x2F68"
+        ],
+        "pid": [
+          "0x0082",
+          "0x0083"
+        ],
+        "productNames": [
+          "Durgod K320W",
+          "DURGOD Taurus K320",
+          "K320W"
+        ]
+      }
+    },
+    {
+      "id": "gmmk-pro",
+      "brand": "Glorious",
+      "model": "GMMK Pro",
+      "subtitle": "75% CNC 铝壳旋钮 · 有线 QMK VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 22,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/gmmk/pro/rev1/ansi/keymaps/default/keymap.c",
+      "file": "gmmk-pro.json",
+      "match": {
+        "vid": [
+          "0x320F"
+        ],
+        "pid": [
+          "0x5044",
+          "0x5092"
+        ],
+        "productNames": [
+          "GMMK Pro"
+        ]
+      }
+    },
+    {
+      "id": "hhkb-pro",
+      "brand": "HHKB",
+      "model": "Professional Hybrid / Classic",
+      "subtitle": "经典静电容 60 键 · 钻石方向键",
+      "layout": "hhkb",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙 4 通道",
+        "USB 有线"
+      ],
+      "bundled": true,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://happyhackingkb.com/manual/hybrid/",
+      "file": "hhkb-pro.json",
+      "match": {
+        "vid": [
+          "0x04FE"
+        ],
+        "pid": [
+          "0x0020",
+          "0x0021"
+        ],
+        "productNames": [
+          "HHKB-Hybrid",
+          "HHKB Professional",
+          "HHKB-Classic"
+        ]
+      }
+    },
+    {
+      "id": "ikbc-c104",
+      "brand": "IKBC",
+      "model": "C104 / C210",
+      "subtitle": "100% · 官方说明书核验",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 10,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/ae/1005003718655856",
+      "file": "ikbc-c104.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IKBC C104 / C210"
+        ]
+      }
+    },
+    {
+      "id": "ikbc-c87",
+      "brand": "IKBC",
+      "model": "C87 / C200",
+      "subtitle": "80% · 官方说明书核验",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 10,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/asin/B076XMSF97",
+      "file": "ikbc-c87.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IKBC C87 / C200"
+        ]
+      }
+    },
+    {
+      "id": "ikbc-w200",
+      "brand": "IKBC",
+      "model": "W200 / W210 无线版",
+      "subtitle": "100% · 官方说明书核验",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 11,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/ae/1005003718655856",
+      "file": "ikbc-w200.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IKBC W200 / W210 无线版"
+        ]
+      }
+    },
+    {
+      "id": "ikbc-z200-pro",
+      "brand": "IKBC",
+      "model": "Z200 Pro",
+      "subtitle": "100% · 官方说明书核验",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 9,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.ikbc.com.tw",
+      "file": "ikbc-z200-pro.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IKBC Z200 Pro"
+        ]
+      }
+    },
+    {
+      "id": "iqunix-f97",
+      "brand": "IQUNIX",
+      "model": "F97 漫游指南 / 涂鸦日记",
+      "subtitle": "98% · 官方说明书核验",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 24,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/iqunix/iqunix-f97-series-mechanical-keyboard-user-manual",
+      "file": "iqunix-f97.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IQUNIX F97 漫游指南 / 涂鸦日记"
+        ]
+      }
+    },
+    {
+      "id": "iqunix-magi65",
+      "brand": "IQUNIX",
+      "model": "Magi65 / Magi65 Pro（QMK/VIA）",
+      "subtitle": "65% · 官方说明书核验",
+      "layout": "65%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 16,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://iqunix.com/blogs/support/magi-65-user-guide",
+      "file": "iqunix-magi65.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IQUNIX Magi65 / Magi65 Pro（QMK/VIA）"
+        ]
+      }
+    },
+    {
+      "id": "iqunix-mq80",
+      "brand": "IQUNIX",
+      "model": "MQ80（QMK/VIA 矮轴铝坨坨）",
+      "subtitle": "80% · 官方说明书核验",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 19,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://iqunix.com/blogs/support/mq80-user-guide",
+      "file": "iqunix-mq80.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IQUNIX MQ80（QMK/VIA 矮轴铝坨坨）"
+        ]
+      }
+    },
+    {
+      "id": "iqunix-og80",
+      "brand": "IQUNIX",
+      "model": "OG80 虫洞 / 快乐柠檬",
+      "subtitle": "75% · 官方说明书核验",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 19,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://iqunix.com/pages/user-guide-software",
+      "file": "iqunix-og80.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IQUNIX OG80 虫洞 / 快乐柠檬"
+        ]
+      }
+    },
+    {
+      "id": "iqunix-zx75",
+      "brand": "IQUNIX",
+      "model": "ZX75 重力波 / 暗夜黑",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 11,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/iqunix/iqunix-zx75-series-mechanical-keyboard-user-manual",
+      "file": "iqunix-zx75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "IQUNIX ZX75 重力波 / 暗夜黑"
+        ]
+      }
+    },
+    {
+      "id": "jamesdonkey-a3-3",
+      "brand": "贱驴 JamesDonkey",
+      "model": "A3 3.0",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/yunzii/a3-wireless-mechanical-keyboard-user-manual",
+      "file": "jamesdonkey-a3-3.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "贱驴 JamesDonkey A3 3.0"
+        ]
+      }
+    },
+    {
+      "id": "jamesdonkey-r2",
+      "brand": "贱驴 JamesDonkey",
+      "model": "R2 / SR2",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 10,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://launcher.jamesdonkey.com",
+      "file": "jamesdonkey-r2.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "贱驴 JamesDonkey R2 / SR2"
+        ]
+      }
+    },
+    {
+      "id": "jamesdonkey-rs2-3",
+      "brand": "贱驴 JamesDonkey",
+      "model": "RS2 3.0",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/yunzii/rs2-wireless-mechanical-keyboard-user-manual",
+      "file": "jamesdonkey-rs2-3.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "贱驴 JamesDonkey RS2 3.0"
+        ]
+      }
+    },
+    {
+      "id": "keychron-c1-pro",
+      "brand": "Keychron",
+      "model": "C1 Pro",
+      "subtitle": "80% TKL 有线 QMK VIA",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 17,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/keychron/c1_pro/ansi/white/keymaps/default/keymap.c",
+      "file": "keychron-c1-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0513"
+        ],
+        "productNames": [
+          "Keychron C1 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k1-pro",
+      "brand": "Keychron",
+      "model": "K1 Pro",
+      "subtitle": "80% TKL 矮轴 · 蓝牙三模 / QMK VIA",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k1_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k1-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0210"
+        ],
+        "productNames": [
+          "Keychron K1 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k10-max",
+      "brand": "Keychron",
+      "model": "K10 Max",
+      "subtitle": "100% 108键全尺寸无旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 29,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k10_max/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k10-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0AA0"
+        ],
+        "productNames": [
+          "Keychron K10 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k10-pro",
+      "brand": "Keychron",
+      "model": "K10 Pro",
+      "subtitle": "100% 108键全尺寸无旋钮 · 蓝牙三模 / QMK VIA",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k10_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k10-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x02A0"
+        ],
+        "productNames": [
+          "Keychron K10 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k2-max",
+      "brand": "Keychron",
+      "model": "K2 Max",
+      "subtitle": "75% 84键无旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 29,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k2_max/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k2-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0A20"
+        ],
+        "productNames": [
+          "Keychron K2 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k2-pro",
+      "brand": "Keychron",
+      "model": "K2 Pro",
+      "subtitle": "75% 84键无旋钮 · 蓝牙三模 / QMK VIA",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": true,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k2_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k2-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0220",
+          "0x0221",
+          "0x0223"
+        ],
+        "productNames": [
+          "Keychron K2 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k3-pro",
+      "brand": "Keychron",
+      "model": "K3 Pro",
+      "subtitle": "75% 84键超薄矮轴 · 蓝牙三模 / QMK VIA",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k3_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k3-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0230"
+        ],
+        "productNames": [
+          "Keychron K3 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k4-pro",
+      "brand": "Keychron",
+      "model": "K4 Pro",
+      "subtitle": "98% 100键无旋钮 · 蓝牙三模 / QMK VIA",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k4_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k4-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0240"
+        ],
+        "productNames": [
+          "Keychron K4 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k6-pro",
+      "brand": "Keychron",
+      "model": "K6 Pro",
+      "subtitle": "65% 68键紧凑 · 蓝牙三模 / QMK VIA",
+      "layout": "65%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "USB 有线"
+      ],
+      "bundled": true,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k6_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k6-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0260",
+          "0x0261"
+        ],
+        "productNames": [
+          "Keychron K6 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k8-max",
+      "brand": "Keychron",
+      "model": "K8 Max",
+      "subtitle": "80% TKL 87键 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k8_max/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k8-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0A80"
+        ],
+        "productNames": [
+          "Keychron K8 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-k8-pro",
+      "brand": "Keychron",
+      "model": "K8 Pro",
+      "subtitle": "80% TKL 87键 · 蓝牙三模 / QMK VIA",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k8_pro/ansi/rgb/keymaps/via/keymap.c",
+      "file": "keychron-k8-pro.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0280",
+          "0x0281"
+        ],
+        "productNames": [
+          "Keychron K8 Pro"
+        ]
+      }
+    },
+    {
+      "id": "keychron-q1-max",
+      "brand": "Keychron",
+      "model": "Q1 Max",
+      "subtitle": "75% 铝坨坨旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 31,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": true,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/q1_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-q1-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0810"
+        ],
+        "productNames": [
+          "Keychron Q1 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-q2-max",
+      "brand": "Keychron",
+      "model": "Q2 Max",
+      "subtitle": "65% 铝坨坨旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "65%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/q2_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-q2-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0820"
+        ],
+        "productNames": [
+          "Keychron Q2 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-q3-max",
+      "brand": "Keychron",
+      "model": "Q3 Max",
+      "subtitle": "80% TKL 铝坨坨旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "80%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/q3_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-q3-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0830"
+        ],
+        "productNames": [
+          "Keychron Q3 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-q5-max",
+      "brand": "Keychron",
+      "model": "Q5 Max",
+      "subtitle": "98% 旋钮铝坨坨 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 31,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/q5_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-q5-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0850",
+          "0x0851"
+        ],
+        "productNames": [
+          "Keychron Q5 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-q6-max",
+      "brand": "Keychron",
+      "model": "Q6 Max",
+      "subtitle": "100% 108键全尺寸铝坨坨旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "100%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/q6_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-q6-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0860"
+        ],
+        "productNames": [
+          "Keychron Q6 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-v1-max",
+      "brand": "Keychron",
+      "model": "V1 Max",
+      "subtitle": "75% 旋钮 Gasket · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 31,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v1_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-v1-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0913",
+          "0x0910"
+        ],
+        "productNames": [
+          "Keychron V1 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-v2-max",
+      "brand": "Keychron",
+      "model": "V2 Max",
+      "subtitle": "65% 旋钮 Gasket · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "65%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v2_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-v2-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0920"
+        ],
+        "productNames": [
+          "Keychron V2 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-v3-max",
+      "brand": "Keychron",
+      "model": "V3 Max",
+      "subtitle": "80% TKL 旋钮 Gasket · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "80%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 29,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v3_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-v3-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0933"
+        ],
+        "productNames": [
+          "Keychron V3 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-v5-max",
+      "brand": "Keychron",
+      "model": "V5 Max",
+      "subtitle": "98% 旋钮 Gasket · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v5_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-v5-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0950"
+        ],
+        "productNames": [
+          "Keychron V5 Max"
+        ]
+      }
+    },
+    {
+      "id": "keychron-v6-max",
+      "brand": "Keychron",
+      "model": "V6 Max",
+      "subtitle": "100% 108键全尺寸旋钮 Gasket · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "100%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v6_max/ansi_encoder/keymaps/via/keymap.c",
+      "file": "keychron-v6-max.json",
+      "match": {
+        "vid": [
+          "0x3434"
+        ],
+        "pid": [
+          "0x0960"
+        ],
+        "productNames": [
+          "Keychron V6 Max"
+        ]
+      }
+    },
+    {
+      "id": "kzzi-g68",
+      "brand": "珂芝 KZZI",
+      "model": "G68 / G68 SE",
+      "subtitle": "65% · 官方说明书核验",
+      "layout": "65%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 13,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.kzzistore.com/pages/manual",
+      "file": "kzzi-g68.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "珂芝 KZZI G68 / G68 SE"
+        ]
+      }
+    },
+    {
+      "id": "kzzi-k75-pro",
+      "brand": "珂芝 KZZI",
+      "model": "K75 / K75 Pro",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 22,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/kzzi/k75-mechanical-keyboard-manual",
+      "file": "kzzi-k75-pro.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "珂芝 KZZI K75 / K75 Pro"
+        ]
+      }
+    },
+    {
+      "id": "kzzi-k98",
+      "brand": "珂芝 KZZI",
+      "model": "K98",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 31,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/kzzi/k98-mechanical-keyboard-user-manual",
+      "file": "kzzi-k98.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "珂芝 KZZI K98"
+        ]
+      }
+    },
+    {
+      "id": "kzzi-z98",
+      "brand": "珂芝 KZZI",
+      "model": "Z98 / Z98 Pro",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 29,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/kzzi/z98-wireless-mechanical-keyboard-user-manual",
+      "file": "kzzi-z98.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "珂芝 KZZI Z98 / Z98 Pro"
+        ]
+      }
+    },
+    {
+      "id": "lemokey-p1-pro",
+      "brand": "Lemokey",
+      "model": "P1 Pro",
+      "subtitle": "75% 铝坨坨旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/lemokey/p1_pro/ansi_encoder/keymaps/via/keymap.c",
+      "file": "lemokey-p1-pro.json",
+      "match": {
+        "vid": [
+          "0x362D"
+        ],
+        "pid": [
+          "0x0303"
+        ],
+        "productNames": [
+          "Lemokey P1 Pro"
+        ]
+      }
+    },
+    {
+      "id": "leobog-a75",
+      "brand": "LEOBOG",
+      "model": "A75 摇杆版",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 29,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://leobogtech.com/products/leobog-a75",
+      "file": "leobog-a75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "LEOBOG A75 摇杆版"
+        ]
+      }
+    },
+    {
+      "id": "leobog-hi75",
+      "brand": "LEOBOG",
+      "model": "Hi75 / Hi75C",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 34,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://epomaker.com/cdn/shop/files/Epom_x_Leobog_Hi75_manual.pdf",
+      "file": "leobog-hi75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "LEOBOG Hi75 / Hi75C"
+        ]
+      }
+    },
+    {
+      "id": "leobog-hi8",
+      "brand": "LEOBOG",
+      "model": "Hi8 / Hi8 SE",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 15,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://leobogtech.com/products/leobog-hi8-se",
+      "file": "leobog-hi8.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "LEOBOG Hi8 / Hi8 SE"
+        ]
+      }
+    },
+    {
+      "id": "leobog-k81",
+      "brand": "LEOBOG",
+      "model": "K81 / K81 Pro",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 20,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://leobogtech.com/products/leobog-k81-75-wireless-mechanical-keyboard",
+      "file": "leobog-k81.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "LEOBOG K81 / K81 Pro"
+        ]
+      }
+    },
+    {
+      "id": "leopold-fc660m",
+      "brand": "Leopold 利奥博德",
+      "model": "FC660M / FC660C",
+      "subtitle": "65% 经典 66 键大厂配列",
+      "layout": "65%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 26,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.leopold.co.kr/",
+      "file": "leopold-fc660m.json",
+      "match": {
+        "vid": [
+          "0x0853"
+        ],
+        "pid": [
+          "0x0134",
+          "0x0136"
+        ],
+        "productNames": [
+          "Leopold FC660M",
+          "FC660M",
+          "FC660C"
+        ]
+      }
+    },
+    {
+      "id": "mchose-g75-pro",
+      "brand": "迈从 MCHOSE",
+      "model": "G75 Pro",
+      "subtitle": "75% · 官方说明书核验",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/m/deafd5d89b84f2d5ba24c8ec587ff7846698ac8603c61b2b2472fac16151f6dd",
+      "file": "mchose-g75-pro.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "迈从 MCHOSE G75 Pro"
+        ]
+      }
+    },
+    {
+      "id": "mchose-g87",
+      "brand": "迈从 MCHOSE",
+      "model": "G87",
+      "subtitle": "80%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "80%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 27,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/mchose/g87-tri-mode-mechanical-keyboard-user-manual",
+      "file": "mchose-g87.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "迈从 MCHOSE G87"
+        ]
+      }
+    },
+    {
+      "id": "mchose-k99",
+      "brand": "迈从 MCHOSE",
+      "model": "K99 / K99 V2",
+      "subtitle": "98% · 官方说明书核验",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 31,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/mchose/k99-wireless-mechanical-keyboard-user-manual",
+      "file": "mchose-k99.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "迈从 MCHOSE K99 / K99 V2"
+        ]
+      }
+    },
+    {
+      "id": "mchose-x75",
+      "brand": "迈从 MCHOSE",
+      "model": "X75 / X75 V2",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 35,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/mchose/x75-mechanical-keyboard-user-manual",
+      "file": "mchose-x75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "迈从 MCHOSE X75 / X75 V2"
+        ]
+      }
+    },
+    {
+      "id": "mchose-z75",
+      "brand": "迈从 MCHOSE",
+      "model": "Z75 / Z75S",
+      "subtitle": "75% · 官方说明书核验",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/mchose/z75-mechanical-keyboard-user-manual",
+      "file": "mchose-z75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "迈从 MCHOSE Z75 / Z75S"
+        ]
+      }
+    },
+    {
+      "id": "monsgeek-m1",
+      "brand": "MonsGeek",
+      "model": "M1 (QMK/VIA)",
+      "subtitle": "75% 铝坨坨旋钮 · 有线 QMK VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 26,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m1/keymaps/default/keymap.c",
+      "file": "monsgeek-m1.json",
+      "match": {
+        "vid": [
+          "0xFFFE"
+        ],
+        "pid": [
+          "0x0005"
+        ],
+        "productNames": [
+          "MonsGeek M1",
+          "M1 QMK"
+        ]
+      }
+    },
+    {
+      "id": "monsgeek-m2",
+      "brand": "MonsGeek",
+      "model": "M2 (QMK/VIA)",
+      "subtitle": "98% 铝坨坨无旋钮 · 有线 QMK VIA",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 24,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m2/keymaps/default/keymap.c",
+      "file": "monsgeek-m2.json",
+      "match": {
+        "vid": [
+          "0xFFFE"
+        ],
+        "pid": [
+          "0x0008"
+        ],
+        "productNames": [
+          "MonsGeek M2",
+          "M2 QMK"
+        ]
+      }
+    },
+    {
+      "id": "monsgeek-m3",
+      "brand": "MonsGeek",
+      "model": "M3 (QMK/VIA)",
+      "subtitle": "80% TKL 铝坨坨 · 有线 QMK VIA",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 23,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m3/keymaps/default/keymap.c",
+      "file": "monsgeek-m3.json",
+      "match": {
+        "vid": [
+          "0xFFFE"
+        ],
+        "pid": [
+          "0x0009"
+        ],
+        "productNames": [
+          "MonsGeek M3",
+          "M3 QMK"
+        ]
+      }
+    },
+    {
+      "id": "monsgeek-m5",
+      "brand": "MonsGeek",
+      "model": "M5 (QMK/VIA)",
+      "subtitle": "100% 108键全尺寸铝坨坨 · 有线 QMK VIA",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 18,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m5/keymaps/default/keymap.c",
+      "file": "monsgeek-m5.json",
+      "match": {
+        "vid": [
+          "0xFFFE"
+        ],
+        "pid": [
+          "0x000A"
+        ],
+        "productNames": [
+          "MonsGeek M5",
+          "M5 QMK"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-air60-v2",
+      "brand": "NuPhy",
+      "model": "Air60 V2",
+      "subtitle": "64% 64键带方向键矮轴 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "64%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 26,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/air60_v2/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-air60-v2.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x3255"
+        ],
+        "productNames": [
+          "NuPhy Air60 V2"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-air75-v2",
+      "brand": "NuPhy",
+      "model": "Air75 V2",
+      "subtitle": "75% 84键无旋钮矮轴 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 21,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/air75_v2/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-air75-v2.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x3246"
+        ],
+        "productNames": [
+          "NuPhy Air75 V2"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-air96-v2",
+      "brand": "NuPhy",
+      "model": "Air96 V2",
+      "subtitle": "98% 100键无旋钮矮轴 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 22,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": true,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/air96_v2/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-air96-v2.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x3266"
+        ],
+        "productNames": [
+          "NuPhy Air96 V2"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-gem80",
+      "brand": "NuPhy",
+      "model": "Gem80",
+      "subtitle": "80% TKL 客制化 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 21,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/gem80/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-gem80.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x3275"
+        ],
+        "productNames": [
+          "NuPhy Gem80"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-halo65-v2",
+      "brand": "NuPhy",
+      "model": "Halo65 V2",
+      "subtitle": "65% 67键无旋钮光环灯带 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "65%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 28,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo65_v2/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-halo65-v2.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x3315"
+        ],
+        "productNames": [
+          "NuPhy Halo65 V2"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-halo75-v2",
+      "brand": "NuPhy",
+      "model": "Halo75 V2",
+      "subtitle": "75% 83键无旋钮光环灯带 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 20,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo75_v2/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-halo75-v2.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x32F5"
+        ],
+        "productNames": [
+          "NuPhy Halo75 V2"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-halo96-v2",
+      "brand": "NuPhy",
+      "model": "Halo96 V2",
+      "subtitle": "98% 99键无旋钮光环灯带 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 22,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo96_v2/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-halo96-v2.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x3302"
+        ],
+        "productNames": [
+          "NuPhy Halo96 V2"
+        ]
+      }
+    },
+    {
+      "id": "nuphy-kick75",
+      "brand": "NuPhy",
+      "model": "Kick75",
+      "subtitle": "75% 矮轴/高轴双模旋钮 · 2.4G / 蓝牙 / 有线 QMK VIA",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 24,
+      "connectionModes": [
+        "蓝牙无线",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/kick75/ansi/keymaps/via/keymap.c",
+      "file": "nuphy-kick75.json",
+      "match": {
+        "vid": [
+          "0x19F5"
+        ],
+        "pid": [
+          "0x32D5"
+        ],
+        "productNames": [
+          "NuPhy Kick75"
+        ]
+      }
+    },
+    {
+      "id": "rk-m75",
+      "brand": "RK (Royal Kludge)",
+      "model": "M75（OLED+旋钮）",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 25,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/rk-royal-kludge/m75-mechanical-keyboard-user-manual",
+      "file": "rk-m75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "RK (Royal Kludge) M75（OLED+旋钮）"
+        ]
+      }
+    },
+    {
+      "id": "rk-r65",
+      "brand": "RK (Royal Kludge)",
+      "model": "R65",
+      "subtitle": "65%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "65%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 22,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/rk-royal-kludge/r65-mechanical-keyboard-user-manual",
+      "file": "rk-r65.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "RK (Royal Kludge) R65"
+        ]
+      }
+    },
+    {
+      "id": "rk-r75",
+      "brand": "RK (Royal Kludge)",
+      "model": "R75 / R75 Pro",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/rk-royal-kludge/r75-wireless-mechanical-keyboard-user-manual",
+      "file": "rk-r75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "RK (Royal Kludge) R75 / R75 Pro"
+        ]
+      }
+    },
+    {
+      "id": "rk-rk61-trimode",
+      "brand": "RK (Royal Kludge)",
+      "model": "RK61（三模/QMK分版本）",
+      "subtitle": "60% · 官方说明书核验",
+      "layout": "60%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 38,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/rk-royal-kludge/rk61-wireless-mechanical-gaming-keyboard-user-manual",
+      "file": "rk-rk61-trimode.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "RK (Royal Kludge) RK61（三模/QMK分版本）"
+        ]
+      }
+    },
+    {
+      "id": "rk-s98",
+      "brand": "RK (Royal Kludge)",
+      "model": "S98（屏幕+旋钮）",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 27,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/rk-royal-kludge/s98-mechanical-keyboard-user-manual",
+      "file": "rk-s98.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "RK (Royal Kludge) S98（屏幕+旋钮）"
+        ]
+      }
+    },
+    {
+      "id": "rog-azoth",
+      "brand": "ROG",
+      "model": "夜魔 Azoth / Azoth Extreme",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 22,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://dlcdnets.asus.com/pub/ASUS/Accessory/Keyboard/ROG_Azoth/Q20535_M701_ROG_AZOTH_QSG_WEB.pdf",
+      "file": "rog-azoth.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "ROG 夜魔 Azoth / Azoth Extreme"
+        ]
+      }
+    },
+    {
+      "id": "rog-falchion-rx-lp",
+      "brand": "ROG",
+      "model": "魔导士 RX Low Profile",
+      "subtitle": "65% · 官方说明书核验",
+      "layout": "65%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 21,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://dlcdnets.asus.com/pub/ASUS/GamingAccessory/ROG_Falchion_RX_Low_Profile/Q22471_ROG_Falchion_RX_Low_Profile_QSG_WEB.pdf",
+      "file": "rog-falchion-rx-lp.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "ROG 魔导士 RX Low Profile"
+        ]
+      }
+    },
+    {
+      "id": "rog-strix-scope-ii-104",
+      "brand": "ROG",
+      "model": "游侠 II RX / NX 全尺寸",
+      "subtitle": "100% · 官方说明书核验",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 27,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://dlcdnets.asus.com/pub/ASUS/GamingAccessory/ROG_Strix_Scope_II/EN_NL_AR_PT_BR_RO_RU_ZH_FI_ZH_SC_HU_KR_NO_DE_JP_PL_IT_HB_SK_ES_SV_TR_UA_CZ_FR_NAY.pdf",
+      "file": "rog-strix-scope-ii-104.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "ROG 游侠 II RX / NX 全尺寸"
+        ]
+      }
+    },
+    {
+      "id": "rog-strix-scope-ii-96",
+      "brand": "ROG",
+      "model": "游侠 II 98 无线版 (Scope II 96)",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 31,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://rog.asus.com/keyboards/keyboards/compact/rog-strix-scope-ii-96-wireless-model/helpdesk_manual/",
+      "file": "rog-strix-scope-ii-96.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "ROG 游侠 II 98 无线版 (Scope II 96)"
+        ]
+      }
+    },
+    {
+      "id": "skn-jiufeng",
+      "brand": "SKN",
+      "model": "九凤（104键全尺寸）",
+      "subtitle": "100% · 官方说明书核验",
+      "layout": "100%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 21,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://launcher.skn.net.cn/",
+      "file": "skn-jiufeng.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "SKN 九凤（分裂空格/客制化）"
+        ]
+      }
+    },
+    {
+      "id": "skn-qinglong-3",
+      "brand": "SKN 青龙",
+      "model": "青龙 3.0",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 23,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://launcher.skn.net.cn/",
+      "file": "skn-qinglong-3.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "SKN 青龙 青龙 3.0"
+        ]
+      }
+    },
+    {
+      "id": "skn-qinglong-4",
+      "brand": "SKN 青龙",
+      "model": "青龙 4.0 / 4.0 Ultra",
+      "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+      "layout": "98%-knob",
+      "hasKnob": true,
+      "protocol": "via",
+      "keysCount": 33,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://launcher.skn.net.cn/",
+      "file": "skn-qinglong-4.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "SKN 青龙 青龙 4.0 / 4.0 Ultra"
+        ]
+      }
+    },
+    {
+      "id": "vgn-a75",
+      "brand": "VGN",
+      "model": "A75 磁轴",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 29,
+      "connectionModes": [
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard",
+      "file": "vgn-a75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "VGN A75 磁轴"
+        ]
+      }
+    },
+    {
+      "id": "vgn-n75-pro",
+      "brand": "VGN",
+      "model": "N75 Pro（旋钮版）",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/vgn/n75-pro-mechanical-keyboard-user-manual",
+      "file": "vgn-n75-pro.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "VGN N75 Pro（旋钮版）"
+        ]
+      }
+    },
+    {
+      "id": "vgn-n75",
+      "brand": "VGN",
+      "model": "N75",
+      "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+      "layout": "75%-81",
+      "hasKnob": true,
+      "protocol": "static",
+      "keysCount": 32,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/vgn/n75-pro-mechanical-keyboard-user-manual",
+      "file": "vgn-n75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "VGN N75"
+        ]
+      }
+    },
+    {
+      "id": "vgn-s99",
+      "brand": "VGN",
+      "model": "S99 / S99 Pro",
+      "subtitle": "98% · 官方说明书核验",
+      "layout": "98%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 30,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://manuals.plus/vgn/s99-mechanical-keyboard-user-manual",
+      "file": "vgn-s99.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "VGN S99 / S99 Pro"
+        ]
+      }
+    },
+    {
+      "id": "vgn-v87",
+      "brand": "VGN",
+      "model": "V87 / V87 Pro",
+      "subtitle": "80% · 官方说明书核验",
+      "layout": "80%",
+      "hasKnob": false,
+      "protocol": "static",
+      "keysCount": 36,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://vgnlab.com/blogs/news/user-manual-for-vgn-v87-v87pro-keyboard",
+      "file": "vgn-v87.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "VGN V87 / V87 Pro"
+        ]
+      }
+    },
+    {
+      "id": "wob-rainy75",
+      "brand": "WOBKEY",
+      "model": "Rainy75（标准/Pro/Lite）",
+      "subtitle": "75% · 官方说明书核验",
+      "layout": "75%",
+      "hasKnob": false,
+      "protocol": "via",
+      "keysCount": 18,
+      "connectionModes": [
+        "蓝牙 3 通道",
+        "2.4G 无线",
+        "USB 有线"
+      ],
+      "bundled": false,
+      "verified": true,
+      "verificationStatus": "official-manual",
+      "sourceUrl": "https://www.wobkey.com/pages/rainy_75_support",
+      "file": "wob-rainy75.json",
+      "match": {
+        "vid": [],
+        "pid": [],
+        "productNames": [
+          "WOBKEY Rainy75（标准/Pro/Lite）"
+        ]
+      }
+    }
+  ]
+}

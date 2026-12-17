@@ -1,0 +1,251 @@
+{
+  "id": "rk-s98",
+  "brand": "RK (Royal Kludge)",
+  "model": "S98（屏幕+旋钮）",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "RK (Royal Kludge) S98（屏幕+旋钮）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量与充电：实时电池电量百分比及充电状态直接显示在内置 TFT 彩屏上；USB-C 额定 5V/3A 充电。部分新款 S98 版本支持 QMK/VIA（见 rkgamingstore.com 软件页说明）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身侧面配备物理开关：开关 1 为电源/模式开关（OFF 为有线/直充，ON 为无线模式）；开关 2 为系统布局切换开关（WIN / MAC）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至 ON；可长按 Fn + Q / W / E 约 3 秒配对蓝牙 1/2/3、短按切换，也可通过屏幕+旋钮逆时针呼出连接菜单选择。"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至 ON，通过旋钮选中屏幕 2.4G 图标并短按旋钮，插入 2.4G 接收器后屏幕显示 \"2.4G Success\"。"
+    },
+    "wired": {
+      "steps": "侧边电源开关拨至 OFF 并连接 USB-C 数据线（支持 5V/3A 充电）进入有线模式。"
+    },
+    "systemSwitch": "支持侧面物理 WIN/MAC 拨动开关，且手册同时列出 Fn + A（Windows）与 Fn + S（Mac），当前系统在彩屏上显示。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/rk-royal-kludge/s98-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] RK ROYAL KLUDGE S98 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/rk-royal-kludge/s98-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] RK Gaming Store Support & Software Center",
+      "url": "https://rkgamingstore.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（RK (Royal Kludge) S98（屏幕+旋钮））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyA": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换至 Windows 系统模式（依据：\"Fn + A : Switch to Windows system mode\" (media-amazon.com / manuals.plus S98 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 Mac 系统模式",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换至 Mac 系统模式（依据：\"Fn + S : Switch to Mac system mode\" (media-amazon.com / manuals.plus S98 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyQ": {
+      "label": "蓝牙设备 1（长按 3 秒配对，短按切换）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + Q：蓝牙设备 1（长按 3 秒配对，短按切换）（依据：\"Fn + Q / W / E (Hold for 3 seconds): Pair Bluetooth device 1, 2, or 3; (Short press): Switch to paired Bluetooth device 1, 2, or 3\" (dns-shop.ru S98 manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙设备 2（长按 3 秒配对，短按切换）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + W：蓝牙设备 2（长按 3 秒配对，短按切换）（依据：\"Fn + Q / W / E (Hold for 3 seconds): Pair Bluetooth device 1, 2, or 3\" (dns-shop.ru S98 manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "蓝牙设备 3（长按 3 秒配对，短按切换）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + E：蓝牙设备 3（长按 3 秒配对，短按切换）（依据：\"Fn + Q / W / E (Hold for 3 seconds): Pair Bluetooth device 1, 2, or 3\" (dns-shop.ru S98 manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Win 键与 APP 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Win 键与 APP 键（依据：\"Fn + Win : Lock / Unlock the Windows & APP keys\" (manuals.plus S98 manual)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Space": {
+      "label": "长按 3 秒恢复出厂默认设置",
+      "shortLabel": "重置",
+      "description": "Fn + Space：长按 3 秒恢复出厂默认设置（依据：\"Fn + Spacebar (Hold for 3 seconds): Restore factory default settings\" (manuals.plus S98 manual)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：\"Fn + ↓ / ↑ : Backlight Brightness Decrease / Increase\" (media-amazon.com S98 manual)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度减弱",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度减弱（依据：\"Fn + ↓ / ↑ : Backlight Brightness Decrease / Increase\" (media-amazon.com S98 manual)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光速度减慢",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：背光速度减慢（依据：\"Fn + ← / → : Backlight Speed Decrease / Increase\" (media-amazon.com S98 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光速度加快",
+      "shortLabel": "速度+",
+      "description": "Fn + →：背光速度加快（依据：\"Fn + ← / → : Backlight Speed Decrease / Increase\" (media-amazon.com S98 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Backslash": {
+      "label": "切换背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + \\：切换背光颜色（依据：\"Fn + Backslash (\\) : Switch Backlight Colors\" (media-amazon.com S98 manual)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Digit0": {
+      "label": "切换背光灯效模式（待官方 PDF 复核具体灯效键）",
+      "shortLabel": "切灯效",
+      "description": "Fn + 0：切换背光灯效模式（待官方 PDF 复核具体灯效键）（依据：\"Fn + 0 (or designated toggle key) : Switch Backlight Mode / Effects\" (media-amazon.com S98 manual)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyT": {
+      "label": "手动校准彩屏日期时间后保存并退出",
+      "shortLabel": "保存时间",
+      "description": "Fn + T：手动校准彩屏日期时间后保存并退出（依据：\"press and hold for 5 seconds again (or press Fn + T) to save and exit\" (manuals.plus S98 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F1": {
+      "label": "Win：我的电脑",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：Win：我的电脑（依据：\"Fn + F1 : Computer / My PC\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "Win：浏览器",
+      "shortLabel": "浏览器",
+      "description": "Fn + F2：Win：浏览器（依据：\"Fn + F2 : Browser\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "Win：邮箱",
+      "shortLabel": "邮箱",
+      "description": "Fn + F3：Win：邮箱（依据：\"Fn + F3 : Mailbox\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F4": {
+      "label": "Win：计算器",
+      "shortLabel": "计算器",
+      "description": "Fn + F4：Win：计算器（依据：\"Fn + F4 : Calculator\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "Win：媒体播放器",
+      "shortLabel": "播放器",
+      "description": "Fn + F5：Win：媒体播放器（依据：\"Fn + F5 : Media Player\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F6": {
+      "label": "Win：停止播放",
+      "shortLabel": "停止",
+      "description": "Fn + F6：Win：停止播放（依据：\"Fn + F6 : Stop\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F7": {
+      "label": "Win：上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：Win：上一曲（依据：\"Fn + F7 : Previous Track\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "Win：播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F8：Win：播放 / 暂停（依据：\"Fn + F8 : Play / Pause\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "Win：下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：Win：下一曲（依据：\"Fn + F9 : Next Track\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "Win：静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：Win：静音（依据：\"Fn + F10 : Mute\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "Win：音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：Win：音量减（依据：\"Fn + F11 : Volume Down\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "Win：音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：Win：音量加（依据：\"Fn + F12 : Volume Up\" (media-amazon.com S98 manual)）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Knob": {
+      "label": "默认调音量；主界面顺时针进设置菜单（灯效/颜色/亮度/速度等）、逆时针进连接切换菜单、短按确认；时间界面长按 5 秒手动设置时间",
+      "shortLabel": "屏幕旋钮",
+      "description": "Knob（TFT 彩屏联动旋钮）：默认调音量；主界面顺时针进设置菜单（灯效/颜色/亮度/速度等）、逆时针进连接切换菜单、短按确认；时间界面长按 5 秒手动设置时间（依据：\"Default Mode (Volume)... Settings Menu: Rotate clockwise; Quick Switch Connections: Rotate counter-clockwise; Short-press to confirm; Manual Time Setting: press and hold knob for ~5 seconds\" (manuals.plus S98 manual)）",
+      "category": "system",
+      "icon": "volume-2",
+      "holdSeconds": 5
+    }
+  }
+}

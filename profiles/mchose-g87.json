@@ -1,0 +1,251 @@
+{
+  "id": "mchose-g87",
+  "brand": "迈从 MCHOSE",
+  "model": "G87",
+  "subtitle": "80%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "80%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "迈从 MCHOSE G87"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "充电状态：充电时 ESC 键亮红灯，充满后熄灭或恢复正常灯效（device.report / manuals.plus）；官方提示建议使用电脑USB接口充电，勿使用手机快充头（maicong.cn）。电量查询：无线模式下按住 Fn + B 查看电量（manuals.plus / device.report）。",
+  "connectionGuide": {
+    "hardwareSwitch": "三模物理拨动开关：上档2.4G为2.4G无线模式，中档B为蓝牙无线模式，下档OFF为USB-C有线模式（device.report / scribd.com / manuals.plus）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "开关拨至B档；长按 Fn + 1 / 2 / 3 约3秒至指示灯快闪进入配对（蓝牙名 MCHOSE G87 3.0 / 5.0）；短按 Fn + 1 / 2 / 3 切换已配对设备（manuals.plus / device.report）"
+    },
+    "wireless24g": {
+      "steps": "开关拨至2.4G档，从磁吸收纳槽取出USB接收器插入电脑；手动对码长按 Fn + ~（部分批次提及 Fn + - / Fn + Q）3秒至快闪后插入接收器（manuals.plus / device.report / maicong.cn）"
+    },
+    "wired": {
+      "steps": "开关拨至OFF档，连接附带USB-C数据线使用（manuals.plus / device.report / maicong.cn）"
+    },
+    "systemSwitch": "Fn + W 切换 Windows 模式；Fn + E 切换 Mac 模式（Mac模式下左Alt变为Command，Win与左Alt互换，F1-F12功能层切换）（manuals.plus / device.report）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/mchose/g87-tri-mode-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] MCHOSE G87 Tri Mode Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/mchose/g87-tri-mode-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] MCHOSE Official User Manual Hub",
+      "url": "https://www.mchose.store/pages/user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（迈从 MCHOSE G87）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "左旋音量减，右旋音量加，按压静音/取消静音",
+      "shortLabel": "音量钮",
+      "description": "旋钮（旋转/按压）：左旋音量减，右旋音量加，按压静音/取消静音（依据：Volume Control Knob: Rotate Left = Decrease volume; Rotate Right = Increase volume; Press Down (Click) = Mute / Unmute (manuals.plus / scribd.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Backquote": {
+      "label": "2.4G无线手动对码（长按3秒至指示灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G无线手动对码（长按3秒至指示灯快闪）（依据：Fn + ~: Press and hold for 3 seconds to manual-pair the 2.4G USB receiver (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙通道1（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙通道1（短按切换，长按3秒配对）（依据：Fn + 1: Switch to Bluetooth device 1; press and hold for ~3 seconds to enter pairing mode (manuals.plus / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道2（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙通道2（短按切换，长按3秒配对）（依据：Fn + 2: Switch to Bluetooth device 2; press and hold for ~3 seconds to enter pairing mode (manuals.plus / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道3（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙通道3（短按切换，长按3秒配对）（依据：Fn + 3: Switch to Bluetooth device 3; press and hold for ~3 seconds to enter pairing mode (manuals.plus / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（依据：Fn + W: Switch to Windows System mode (manuals.plus / device.report)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统模式（左Alt变为Command）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统模式（左Alt变为Command）（依据：Fn + E: Switch to Mac System mode (left ALT acts as Command; swaps Win and left Alt) (manuals.plus)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按约3-6秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按约3-6秒）（依据：Fn + Esc (Press & hold for ~3–6 sec): Factory Reset / Restore default settings (manuals.plus / device.report / scribd.com)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 5
+    },
+    "KeyB": {
+      "label": "查看电池电量（无线/2.4G模式下按住，临时熄灭其余背光显示电量）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（无线/2.4G模式下按住，临时熄灭其余背光显示电量）（依据：FN + B: Check battery status level in 2.4GHz or Bluetooth mode; all other backlights turn off temporarily to display battery level until released (manuals.plus / device.report)）",
+      "category": "system",
+      "icon": "wifi"
+    },
+    "Insert": {
+      "label": "切换RGB背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Ins：切换RGB背光灯效模式（依据：Fn + Insert: Switch Lighting Modes (Cycle effects) (manuals.plus / device.report)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Delete": {
+      "label": "切换RGB背光颜色",
+      "shortLabel": "切灯色",
+      "description": "Fn + Del：切换RGB背光颜色（依据：Fn + Delete: Switch Lighting Colors (manuals.plus / device.report)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：Fn + Up Arrow (↑): Backlight Brightness + (Increase) (manuals.plus / device.report)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度降低（依据：Fn + Down Arrow (↓): Backlight Brightness – (Decrease) (manuals.plus / device.report)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光动态速度减慢",
+      "shortLabel": "灯速-",
+      "description": "Fn + ←：背光动态速度减慢（依据：Fn + Left Arrow (←): Lighting Animation Speed – (Slower) (manuals.plus / device.report)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光动态速度加快",
+      "shortLabel": "灯速+",
+      "description": "Fn + →：背光动态速度加快（依据：Fn + Right Arrow (→): Lighting Animation Speed + (Faster) (manuals.plus / device.report)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "屏幕亮度减",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减（依据：G87 User Manual Function Table: Fn + F1 = Screen Brightness - (manuals.plus)）",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度加（依据：G87 User Manual Function Table: Fn + F2 = Screen Brightness + (manuals.plus)）",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "灯光模式调节 / 窗口切换（Windows模式）",
+      "shortLabel": "灯模",
+      "description": "Fn + F3：灯光模式调节 / 窗口切换（Windows模式）（依据：G87 User Manual Function Table: Fn + F3 = Lighting Mode Adjustment (manuals.plus)）",
+      "category": "lighting",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "灯效调节 / 返回桌面（Windows模式）",
+      "shortLabel": "灯效",
+      "description": "Fn + F4：灯效调节 / 返回桌面（Windows模式）（依据：G87 User Manual Function Table: Fn + F4 = Lighting Effect Adjustment (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "F5": {
+      "label": "背光亮度减",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：背光亮度减（依据：G87 User Manual Function Table: Fn + F5 = Backlight Brightness - (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "背光亮度加",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：背光亮度加（依据：G87 User Manual Function Table: Fn + F6 = Backlight Brightness + (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：G87 User Manual Function Table: Fn + F7 = Previous Song / Track (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放",
+      "description": "Fn + F8：播放 / 暂停（依据：G87 User Manual Function Table: Fn + F8 = Play / Pause (manuals.plus)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：G87 User Manual Function Table: Fn + F9 = Next Song / Track (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：G87 User Manual Function Table: Fn + F10 = Mute (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：G87 User Manual Function Table: Fn + F11 = Volume - (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：G87 User Manual Function Table: Fn + F12 = Volume + (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

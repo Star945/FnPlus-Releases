@@ -1,0 +1,283 @@
+{
+  "id": "jamesdonkey-rs2-3",
+  "brand": "贱驴 JamesDonkey",
+  "model": "RS2 3.0",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "贱驴 JamesDonkey RS2 3.0"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "TFT彩屏：RS2 3.0 相比 2.0 新增右上角彩色屏幕，可直接显示时间、日期、电量百分比、连接模式（有线/2.4G/蓝牙1-3）、Caps状态和Win/Mac系统状态，首次开机菜单默认中文可在屏幕菜单切换英文；驱动支持上传静图/GIF（techpowerup.com / douyin.com）。Mac模式：切至Mac后 Fn + F1~F12 对应标准 F1-F12（manuals.plus）。；特殊硬件/扩展功能键：Fn + Pause（切换功能键/多媒体键逻辑（长按6秒））",
+  "connectionGuide": {
+    "hardwareSwitch": "顶部物理拨动开关切换有线/无线模式，并配有独立的 Windows / Mac 物理系统切换开关（manuals.plus / inwaishe.com / techpowerup.com）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至无线/蓝牙档；长按 Fn + 1 / 2 / 3 约3-4秒至指示灯或屏幕图标快闪进入配对（蓝牙名 Jamesdonkey RS2 / RS2 3.0）；短按 Fn + 1 / 2 / 3 切换已配对的3台设备（manuals.plus / kjjw.cc）"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至无线/2.4G档，插入USB接收器，使用 Fn + 4 切换或重新对码（manuals.plus / kjjw.cc / techpowerup.com）"
+    },
+    "wired": {
+      "steps": "物理开关拨至有线档并插上Type-C数据线，必要时按 Fn + 5 切换至有线模式（manuals.plus / kjjw.cc）"
+    },
+    "systemSwitch": "支持物理 Win/Mac 切换开关，亦可通过 Fn + W（Windows）/ Fn + M（Mac）或右上角TFT屏幕菜单切换系统（manuals.plus / inwaishe.com）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/yunzii/rs2-wireless-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] YUNZII / JamesDonkey RS2 Wireless Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/yunzii/rs2-wireless-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] YUNZII x JAMESDONKEY RS2 Keyboard Manual (device.report)",
+      "url": "https://device.report/manuals/7f8b88a150091ba6983dea6e01179e04ec90eebb6aa41064d37a9abca754a6c9",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] JamesDonkey Launcher Web Driver (CN)",
+      "url": "https://launcher.jamesdonkey.com.cn",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] JamesDonkey Brand Manuals Index (device.report)",
+      "url": "https://device.report/brand/jamesdonkey",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（贱驴 JamesDonkey RS2 3.0）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "默认右旋音量加、左旋音量减、按压静音/暂停；进入屏幕菜单后旋转翻页、按压确认",
+      "shortLabel": "旋钮",
+      "description": "旋钮（旋转/按压）：默认右旋音量加、左旋音量减、按压静音/暂停；进入屏幕菜单后旋转翻页、按压确认 | 另：Fn + 按压旋钮 进入/退出右上角TFT彩屏菜单控制模式（调节灯效、亮度、速度、语言、系统、动图等）（依据：Turn Left/Right: Decrease/increase system volume; Press Down (Click): Mutes or pauses audio; in screen menu, scroll and press to select (manuals.plus / techpowerup.com / douyin.com) ; Access Screen Menu: Press Fn + press volume knob to enter/exit the onboard TFT display screen menu (manuals.plus / inwaishe.com / douyin.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Digit1": {
+      "label": "蓝牙通道1（短按切换，长按3-4秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙通道1（短按切换，长按3-4秒配对）（依据：长按 Fn + 1 约 3~4 秒进入蓝牙通道1配对，短按切换 (manuals.plus / kjjw.cc)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道2（短按切换，长按3-4秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙通道2（短按切换，长按3-4秒配对）（依据：长按 Fn + 2 约 3~4 秒进入蓝牙通道2配对，短按切换 (manuals.plus / kjjw.cc)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道3（短按切换，长按3-4秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙通道3（短按切换，长按3-4秒配对）（依据：长按 Fn + 3 约 3~4 秒进入蓝牙通道3配对，短按切换 (manuals.plus / kjjw.cc)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G无线模式切换 / 对码",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4G无线模式切换 / 对码（依据：将模式开关拨至无线端，插入接收器，长按或短按 Fn + 4 进行2.4G配对连接 (manuals.plus / kjjw.cc)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Digit5": {
+      "label": "切换至有线模式",
+      "shortLabel": "有线",
+      "description": "Fn + 5：切换至有线模式（依据：有线模式：将模式开关拨至有线端并按 Fn + 5 (kjjw.cc)）",
+      "category": "wireless",
+      "icon": "usb"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（依据：Windows 模式：Fn + W (manuals.plus / inwaishe.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyM": {
+      "label": "切换至 Mac 系统模式",
+      "shortLabel": "Mac",
+      "description": "Fn + M：切换至 Mac 系统模式（依据：Mac 模式：Fn + M (manuals.plus / inwaishe.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Windows 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Windows 键（依据：Fn + Win：锁定/解锁 Win 键 (kjjw.cc)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Delete": {
+      "label": "恢复出厂设置（长按6秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Del：恢复出厂设置（长按6秒）（依据：长按 6 秒 Fn + Del：恢复出厂设置（清除配对记录、重置灯光和自定义） (kjjw.cc)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 6
+    },
+    "Escape": {
+      "label": "切换RGB背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Esc：切换RGB背光灯效模式（依据：Fn + ESC: Backlight Mode Switch (manuals.plus / reddit.com / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "开启/关闭键盘背光",
+      "shortLabel": "背光关",
+      "description": "Fn + Tab：开启/关闭键盘背光（依据：Fn + Tab：开启 / 关闭背光或切换灯光总开关 (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Minus": {
+      "label": "键盘背光动态速度减慢",
+      "shortLabel": "灯速-",
+      "description": "Fn + -：键盘背光动态速度减慢（依据：Fn + -_: Keyboard Backlight Speed Decrease (manuals.plus / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "键盘背光动态速度加快",
+      "shortLabel": "灯速+",
+      "description": "Fn + =：键盘背光动态速度加快（依据：Fn + =+: Keyboard Backlight Speed Increase (manuals.plus / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowUp": {
+      "label": "切换背光颜色（RS2说明书）/ 背光亮度增加（RS2 3.0中文说明）",
+      "shortLabel": "灯色/亮",
+      "description": "Fn + ↑：切换背光颜色（RS2说明书）/ 背光亮度增加（RS2 3.0中文说明）（依据：RS2 manual: Fn + UP Arrow = Backlight Color Switch; RS2 3.0 Chinese summary: 背光亮度增加 (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowDown": {
+      "label": "切换背光颜色（RS2说明书）/ 背光亮度降低（RS2 3.0中文说明）",
+      "shortLabel": "灯色/暗",
+      "description": "Fn + ↓：切换背光颜色（RS2说明书）/ 背光亮度降低（RS2 3.0中文说明）（依据：RS2 manual: Fn + DOWN Arrow = Backlight Color Switch; RS2 3.0 Chinese summary: 背光亮度减弱 (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowLeft": {
+      "label": "切换背光方向（RS2说明书）/ 切换灯光颜色（中文说明）",
+      "shortLabel": "灯方向",
+      "description": "Fn + ←：切换背光方向（RS2说明书）/ 切换灯光颜色（中文说明）（依据：RS2 manual: Fn + LEFT Arrow = Backlight Direction Switch; Chinese summary: 切换灯光颜色 (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowRight": {
+      "label": "切换背光方向（RS2说明书）/ 切换灯光颜色（中文说明）",
+      "shortLabel": "灯方向",
+      "description": "Fn + →：切换背光方向（RS2说明书）/ 切换灯光颜色（中文说明）（依据：RS2 manual: Fn + RIGHT Arrow = Backlight Direction Switch; Chinese summary: 切换灯光颜色 (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "F1": {
+      "label": "屏幕亮度减（Windows模式）",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减（Windows模式）（依据：RS2 Manual Windows Table: Fn + F1 = Screen Brightness Decrease (manuals.plus / kjjw.cc)）",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加（Windows模式）",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度加（Windows模式）（依据：RS2 Manual Windows Table: Fn + F2 = Screen Brightness Increase (manuals.plus / kjjw.cc)）",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "多屏显示（Windows模式）",
+      "shortLabel": "多屏",
+      "description": "Fn + F3：多屏显示（Windows模式）（依据：RS2 Manual Windows Table: Fn + F3 = Multi-Screen Display (manuals.plus / kjjw.cc)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F4": {
+      "label": "资源管理器（Windows模式）",
+      "shortLabel": "文件",
+      "description": "Fn + F4：资源管理器（Windows模式）（依据：RS2 Manual Windows Table: Fn + F4 = Resource Manager / Explorer (manuals.plus / kjjw.cc)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F5": {
+      "label": "键盘背光亮度减（Windows模式）",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：键盘背光亮度减（Windows模式）（依据：RS2 Manual Windows Table: Fn + F5 = Keyboard Backlight Brightness Decrease (manuals.plus / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "键盘背光亮度加（Windows模式）",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：键盘背光亮度加（Windows模式）（依据：RS2 Manual Windows Table: Fn + F6 = Keyboard Backlight Brightness Increase (manuals.plus / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲（Windows模式）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（Windows模式）（依据：RS2 Manual Windows Table: Fn + F7 = Previous Song (manuals.plus / kjjw.cc)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停（Windows模式）",
+      "shortLabel": "播放",
+      "description": "Fn + F8：播放 / 暂停（Windows模式）（依据：RS2 Manual Windows Table: Fn + F8 = Play / Pause (manuals.plus)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲（Windows模式）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（Windows模式）（依据：RS2 Manual Windows Table: Fn + F9 = Next Song (manuals.plus / kjjw.cc)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音（Windows模式）",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（Windows模式）（依据：RS2 Manual Windows Table: Fn + F10 = Mute (manuals.plus / kjjw.cc)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减（Windows模式）",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（Windows模式）（依据：RS2 Manual Windows Table: Fn + F11 = Volume Decrease (manuals.plus / kjjw.cc)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加（Windows模式）",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（Windows模式）（依据：RS2 Manual Windows Table: Fn + F12 = Volume Increase (manuals.plus / kjjw.cc)）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

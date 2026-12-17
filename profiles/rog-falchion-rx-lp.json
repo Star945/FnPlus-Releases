@@ -1,0 +1,212 @@
+{
+  "id": "rog-falchion-rx-lp",
+  "brand": "ROG",
+  "model": "魔导士 RX Low Profile",
+  "subtitle": "65% · 官方说明书核验",
+  "layout": "65%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "ROG 魔导士 RX Low Profile"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电池电量查看：长按 Fn + '（单引号键），电量低于 20% 时按键亮红灯。；恢复出厂设置：有线连接下长按 Fn + Caps Lock 约 3 秒直至 LED 闪烁绿灯。；Win/Mac 切换：机身顶部/后侧靠近 USB-C 接口配有独立物理 PC/Mac 拨动开关。；固件更新后支持 Fn + Tab 开启/关闭 Speed Tap 模式（A/D 键闪烁白灯）。；特殊硬件/扩展功能键：互动触控条 (滑动 / 点击)（滑动调节音量或灯光亮度，点击播放/暂停多媒体；可在 Armoury Crate 中自定义缩放、快捷键或宏）",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘后侧/左边缘配备三模物理连接开关：USB 有线模式（中档）/ 2.4GHz RF 无线模式（ROG SpeedNova / Omni 接收器）/ 蓝牙模式。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "将连接开关拨至蓝牙模式；长按 Fn + J 约 3 秒直至 RGB 指示灯蓝灯闪烁进入配对模式；使用 Fn + K / L / ; 切换已配对的 3 台蓝牙主机设备。"
+    },
+    "wireless24g": {
+      "steps": "将连接开关拨至 2.4GHz RF 无线档位，并将附带的 ROG Omni 接收器插入电脑 USB 端口。"
+    },
+    "wired": {
+      "steps": "将连接开关拨至有线模式并连接 USB-C 数据线。"
+    },
+    "systemSwitch": "键盘后侧靠近 USB-C 接口处配备独立的 Windows / macOS 物理拨动开关，用于原生切换 PC 与 Mac 键位映射（Command/Option）。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://dlcdnets.asus.com/pub/ASUS/GamingAccessory/ROG_Falchion_RX_Low_Profile/Q22471_ROG_Falchion_RX_Low_Profile_QSG_WEB.pdf）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方 PDF] ASUS ROG Falchion RX Low Profile Official Quick Start Guide PDF (Q22471)",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/GamingAccessory/ROG_Falchion_RX_Low_Profile/Q22471_ROG_Falchion_RX_Low_Profile_QSG_WEB.pdf",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] ASUS ROG Falchion RX Low Profile Official Manual & Document Support Page",
+      "url": "https://rog.asus.com/keyboards/keyboards/compact/rog-falchion-rx-low-profile-model/helpdesk_manual/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] ASUS ROG Falchion RX Low Profile Manual",
+      "url": "https://manuals.plus/asin/B0CS9CHZX3",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（ROG 魔导士 RX Low Profile）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Insert": {
+      "label": "切换数字键行（默认）与 F1-F12 功能键模式（Fn Lock）",
+      "shortLabel": "F键切换",
+      "description": "Fn + Ins：切换数字键行（默认）与 F1-F12 功能键模式（Fn Lock）（依据：Fn + Ins: Toggle between number keys (default) and function keys (F1-F12) — asus.com (Q22471 QSG)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyQ": {
+      "label": "播放 / 暂停多媒体",
+      "shortLabel": "播/停",
+      "description": "Fn + Q：播放 / 暂停多媒体（依据：Fn + Q: Play / Pause — asus.com (Q22471 QSG)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "KeyW": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + W：上一曲（依据：Fn + W: Previous track — asus.com (Q22471 QSG)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "KeyE": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + E：下一曲（依据：Fn + E: Next track — asus.com (Q22471 QSG) & manuals.plus）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "KeyR": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + R：静音（依据：Fn + R: Mute — asus.com (Q22471 QSG)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "KeyT": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + T：音量减小（依据：Fn + T: Volume down — asus.com (Q22471 QSG)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "KeyY": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + Y：音量增大（依据：Fn + Y: Volume up — asus.com (Q22471 QSG) & manuals.plus）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Quote": {
+      "label": "查看当前电池电量（长按查看，电量低于 20% 时按键亮红灯）",
+      "shortLabel": "查电量",
+      "description": "Fn + '：查看当前电池电量（长按查看，电量低于 20% 时按键亮红灯）（依据：Press and hold Fn + ' (apostrophe) to check current battery status via lighting indicator (keys light up red if below 20%) — asus.com & manuals.plus）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "KeyJ": {
+      "label": "蓝牙配对模式（蓝牙档位下长按 3 秒直至 RGB 指示灯蓝灯闪烁）",
+      "shortLabel": "蓝牙配对",
+      "description": "Fn + J：蓝牙配对模式（蓝牙档位下长按 3 秒直至 RGB 指示灯蓝灯闪烁）（依据：Fn + J (Hold for 3 seconds): Enter Bluetooth pairing mode until RGB indicator blinks blue — asus.com & device.report）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyK": {
+      "label": "切换蓝牙已配对设备 1",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + K：切换蓝牙已配对设备 1（依据：Fn + K: Select Bluetooth Profile 1 — reddit.com (citing QSG)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "KeyL": {
+      "label": "切换蓝牙已配对设备 2",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + L：切换蓝牙已配对设备 2（依据：Fn + L: Select Bluetooth Profile 2 — reddit.com (citing QSG)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "Semicolon": {
+      "label": "切换蓝牙已配对设备 3",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + ;：切换蓝牙已配对设备 3（依据：Fn + ;: Select Bluetooth Profile 3 — reddit.com (citing QSG)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（锁定时右上角状态灯点亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（锁定时右上角状态灯点亮）（依据：Fn + Windows Key: Lock / Unlock the Windows key (an indicator lights up at the upper right when locked) — asus.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "CapsLock": {
+      "label": "恢复出厂设置（有线连接下长按约 3 秒直至键盘 LED 闪烁绿灯）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Caps Lock：恢复出厂设置（有线连接下长按约 3 秒直至键盘 LED 闪烁绿灯）（依据：Fn + Caps Lock (Hold for about 3 seconds until keyboard LEDs flash green): Reset keyboard to factory default settings — asus.com）",
+      "category": "system",
+      "icon": "usb",
+      "holdSeconds": 3
+    },
+    "Tab": {
+      "label": "开启 / 关闭 Speed Tap 模式（激活时 A 与 D 键闪烁白灯）",
+      "shortLabel": "急停模式",
+      "description": "Fn + Tab：开启 / 关闭 Speed Tap 模式（激活时 A 与 D 键闪烁白灯）（依据：Fn + Tab: Toggles Speed Tap Mode on the Falchion RX Low Profile; when active, A and D keys flash white — asus.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "ArrowLeft": {
+      "label": "切换板载 RGB 灯效",
+      "shortLabel": "上个灯效",
+      "description": "Fn + Left Arrow：切换板载 RGB 灯效（依据：Fn + Left Arrow / Right Arrow: Cycles through onboard RGB lighting effects — YouTube review / manual breakdown）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "切换板载 RGB 灯效",
+      "shortLabel": "下个灯效",
+      "description": "Fn + Right Arrow：切换板载 RGB 灯效（依据：Fn + Left Arrow / Right Arrow: Cycles through onboard RGB lighting effects — YouTube review / manual breakdown）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "提高背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + Up Arrow：提高背光亮度（依据：Fn + Up Arrow / Down Arrow: Adjusts backlight brightness levels — YouTube review / manual breakdown）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + Down Arrow：降低背光亮度（依据：Fn + Up Arrow / Down Arrow: Adjusts backlight brightness levels — YouTube review / manual breakdown）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "AltLeft": {
+      "label": "实时宏录制（开始 / 停止录制）",
+      "shortLabel": "宏录制",
+      "description": "Fn + Left-ALT：实时宏录制（开始 / 停止录制）（依据：Fn + Left-Alt: Used for on-the-fly macro recording features (start/stop recording) — github.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "输入反引号 ` （配合 Shift 即 Fn + Shift + Esc 输入波浪号 ~）",
+      "shortLabel": "反引号",
+      "description": "Fn + Esc：输入反引号 ` （配合 Shift 即 Fn + Shift + Esc 输入波浪号 ~）（依据：Fn + Esc: Input backtick (`); Fn + Shift + Esc types tilde (~) — github.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "gmmk-pro",
+  "brand": "Glorious",
+  "model": "GMMK Pro",
+  "subtitle": "75% CNC 铝壳旋钮 · 有线 QMK VIA",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x320F"
+    ],
+    "pid": [
+      "0x5044",
+      "0x5092"
+    ],
+    "productNames": [
+      "GMMK Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "Glorious GMMK Pro 官方 QMK 固件：Fn+1 开关背光、Fn+W/S 调亮度、Fn+↑/↓ 切灯效、Fn+←/→ 调灯速、Fn+\\ 进入刷机模式。",
+  "connectionGuide": {
+    "hardwareSwitch": "纯有线客制化键盘（无无线开关），通过背部居中 USB-C 接口连接电脑",
+    "wired": {
+      "shortcut": "USB-C 即插即用",
+      "steps": "插入 USB-C 数据线即可使用；刷入 QMK/VIA 固件后可在「设备与同步」一键读取键盘实时 Fn 层。"
+    },
+    "systemSwitch": "可通过 VIA / QMK Configurator 自由定义 Win / Mac 键层；Fn + N 切换全键无冲 (NKRO)。"
+  },
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 qmk/qmk_firmware (keyboards/gmmk/pro/rev1/ansi/keymaps/default/keymap.c, sha256:65034b99432daf5d)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "qmk/qmk_firmware — keyboards/gmmk/pro/rev1/ansi/keymaps/default/keymap.c",
+      "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/gmmk/pro/rev1/ansi/keymaps/default/keymap.c",
+      "sha256": "65034b99432daf5d",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "qmk/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/gmmk/pro/rev1/ansi/keyboard.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "此电脑 / 资源管理器",
+      "shortLabel": "此电脑",
+      "category": "system",
+      "icon": "folder"
+    },
+    "F2": {
+      "label": "打开浏览器主页",
+      "shortLabel": "浏览器",
+      "category": "system",
+      "icon": "globe"
+    },
+    "F3": {
+      "label": "打开计算器",
+      "shortLabel": "计算器",
+      "category": "system",
+      "icon": "calculator"
+    },
+    "F4": {
+      "label": "打开媒体播放器",
+      "shortLabel": "播放器",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F7": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F8": {
+      "label": "停止播放",
+      "shortLabel": "停止",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减",
+      "shortLabel": "音量减",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量加",
+      "shortLabel": "音量增",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Digit1": {
+      "label": "开关键盘背光",
+      "shortLabel": "背光开关",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyW": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "Backslash": {
+      "label": "进入 Bootloader 刷机模式",
+      "shortLabel": "刷机模式",
+      "category": "system",
+      "icon": "rotate-ccw"
+    },
+    "KeyS": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "KeyX": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyN": {
+      "label": "切换全键无冲 (NKRO)",
+      "shortLabel": "全键无冲",
+      "category": "system",
+      "icon": "keyboard"
+    },
+    "ArrowUp": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowLeft": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowDown": {
+      "label": "上一预设灯效",
+      "shortLabel": "上灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Knob": {
+      "label": "音量调节 / 按下静音",
+      "shortLabel": "音量/静音",
+      "description": "逆时针音量减，顺时针音量加，按下静音",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

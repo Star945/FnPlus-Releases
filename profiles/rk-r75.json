@@ -1,0 +1,290 @@
+{
+  "id": "rk-r75",
+  "brand": "RK (Royal Kludge)",
+  "model": "R75 / R75 Pro",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "RK (Royal Kludge) R75 / R75 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "版本差异：R75 分为有线 QMK/VIA 版与三模无线版（R75 Pro / R75 Wireless）。QMK/VIA 版支持在 usevia.app 加载官方 JSON 自定义键位与灯效，进入 DFU 可按住空格键下隐藏开关插线、按 Fn+Right Shift+Esc 或按住 Esc 插线（QMK 复位）；标准三模版通过 Fn+Space 长按 3 秒恢复出厂、Fn+Enter 查看电量。注：手册摘录亦列出 Secondary Utility Keys（Fn+End/Scrlk/Ins/Prtsc/P），但触发键位原文未写出对应基底键。",
+  "connectionGuide": {
+    "hardwareSwitch": "无线/三模版（R75 Pro / R75 Wireless）机身配备物理模式拨动开关，含 B（蓝牙）与 G（2.4G）档位；有线 QMK/VIA 版为单模 USB-C 有线连接。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "将模式开关拨至 B 档；长按 Fn + Q / W / E 约 3 秒至按键快闪进入配对模式（蓝牙名 R75RGB 3.0 或 R75RGB 5.0）；短按 Fn + Q / W / E 切换已配对的 3 台设备。"
+    },
+    "wireless24g": {
+      "steps": "将模式开关拨至 G 档并插入 2.4G 接收器（出厂已对码）；如需重新对码，长按 Fn + P 约 3 秒至 P 键快闪后插入接收器。"
+    },
+    "wired": {
+      "steps": "通过 USB-C 数据线直连电脑（QMK/VIA 改键需在有线连接下配合官方 JSON 文件于 usevia.app 操作）。"
+    },
+    "systemSwitch": "Fn + A 切换 Windows 模式；Fn + S 切换 Mac 模式。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/rk-royal-kludge/r75-wireless-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] RK ROYAL KLUDGE R75 Wireless Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/rk-royal-kludge/r75-wireless-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] RK ROYAL KLUDGE R75 Mechanical Gaming Keyboard User Manual (Wired)",
+      "url": "https://manuals.plus/rk-royal-kludge/r75-mechanical-gaming-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] RK Gaming Store Support & Software Center",
+      "url": "https://rkgamingstore.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] Royal Kludge Official Driver & Download Hub",
+      "url": "https://rkgaming.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[QMK/VIA JSON] VIA Web Configurator (for R75 QMK/VIA Edition)",
+      "url": "https://usevia.app",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（RK (Royal Kludge) R75 / R75 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyA": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换至 Windows 系统模式（依据：\"Fn + A : Switch to Windows system mode\" (manuals.plus R75 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 Mac 系统模式",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换至 Mac 系统模式（依据：\"Fn + S : Switch to Mac system mode\" (manuals.plus R75 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyQ": {
+      "label": "蓝牙通道 1（短按切换设备，长按 3 秒进入配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + Q：蓝牙通道 1（短按切换设备，长按 3 秒进入配对）（依据：\"Press and hold Fn + Q, Fn + W, or Fn + E for 3 seconds until the key starts blinking quickly... Short press Fn + Q, Fn + W, or Fn + E to toggle between paired Bluetooth profiles\" (manuals.plus R75 wireless manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙通道 2（短按切换设备，长按 3 秒进入配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + W：蓝牙通道 2（短按切换设备，长按 3 秒进入配对）（依据：\"Press and hold Fn + Q, Fn + W, or Fn + E for 3 seconds... Short press to toggle\" (manuals.plus R75 wireless manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "蓝牙通道 3（短按切换设备，长按 3 秒进入配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + E：蓝牙通道 3（短按切换设备，长按 3 秒进入配对）（依据：\"Press and hold Fn + Q, Fn + W, or Fn + E for 3 seconds... Short press to toggle\" (manuals.plus R75 wireless manual)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyP": {
+      "label": "三模版：长按 3 秒 2.4G 接收器重新对码（G 档）；部分版本辅助键：Pause",
+      "shortLabel": "2.4G/暂停",
+      "description": "Fn + P：三模版：长按 3 秒 2.4G 接收器重新对码（G 档）；部分版本辅助键：Pause（依据：\"Flip the physical mode switch to 'G'... Press and hold Fn + P for about 3 seconds until the P key blinks rapidly\" AND \"Fn + P: Pause\" (manuals.plus R75 manuals)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Enter": {
+      "label": "长按查看电池电量（背光按键亮起指示 10%–100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + Enter：长按查看电池电量（背光按键亮起指示 10%–100%）（依据：\"Battery Level Check: Press and hold Fn + Enter to check the current battery level via the backlight indicators (illuminated keys from 10% to 100% capacity)\" (manuals.plus R75 wireless manual)）",
+      "category": "system",
+      "icon": "sparkles"
+    },
+    "Space": {
+      "label": "长按 3 秒恢复出厂设置（标准三模/无线版）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：长按 3 秒恢复出厂设置（标准三模/无线版）（依据：\"Press and hold Fn + Spacebar for about 3 seconds until the backlight flashes. This restores the keyboard layout and lighting back to factory defaults.\" (manuals.plus / rkgamingstore)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "Backspace": {
+      "label": "背光开 / 关",
+      "shortLabel": "背光开关",
+      "description": "Fn + Backspace：背光开 / 关（依据：\"Backlight On/Off: Fn + Backspace\" (manuals.plus R75 manual)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Backslash": {
+      "label": "切换背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换背光灯效模式（依据：\"Lighting Mode (Cycle Effects): Fn + \\|\" (manuals.plus / rkgamingstore)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：\"Backlight Brightness: Fn + ↑ (Up) / ↓ (Down)\" (manuals.plus R75 manual)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度减弱",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度减弱（依据：\"Backlight Brightness: Fn + ↑ (Up) / ↓ (Down)\" (manuals.plus R75 manual)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光动态速度减慢",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：背光动态速度减慢（依据：\"Fn + ← / →: Slow down / Speed up lighting animation effects\" (manuals.plus R75 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光动态速度加快",
+      "shortLabel": "速度+",
+      "description": "Fn + →：背光动态速度加快（依据：\"Fn + ← / →: Slow down / Speed up lighting animation effects\" (manuals.plus R75 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Comma": {
+      "label": "切换静态背光颜色（QMK/VIA 版手册提及 Fn + < / >）",
+      "shortLabel": "切颜色",
+      "description": "Fn + ,：切换静态背光颜色（QMK/VIA 版手册提及 Fn + < / >）（依据：\"Fn + < / > (Comma / Period): Switch static lighting colors\" (manuals.plus R75 QMK/VIA excerpt)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Period": {
+      "label": "切换静态背光颜色（QMK/VIA 版手册提及 Fn + < / >）",
+      "shortLabel": "切颜色",
+      "description": "Fn + .：切换静态背光颜色（QMK/VIA 版手册提及 Fn + < / >）（依据：\"Fn + < / > (Comma / Period): Switch static lighting colors\" (manuals.plus R75 QMK/VIA excerpt)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Escape": {
+      "label": "进入 DFU / Bootloader 刷机模式（QMK/VIA 版）",
+      "shortLabel": "DFU模式",
+      "description": "Fn + Right Shift + Esc：进入 DFU / Bootloader 刷机模式（QMK/VIA 版）（依据：\"Method 2: Simultaneously press Fn + Right Shift + Esc\" (manuals.plus R75 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F1": {
+      "label": "Win：我的电脑；Mac：屏幕亮度减",
+      "shortLabel": "电脑/亮-",
+      "description": "Fn + F1：Win：我的电脑；Mac：屏幕亮度减（依据：\"In Windows Mode: Fn + F1: My Computer... In Mac Mode: Fn + F1: Screen Brightness Down\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "Win：浏览器；Mac：屏幕亮度加",
+      "shortLabel": "网页/亮+",
+      "description": "Fn + F2：Win：浏览器；Mac：屏幕亮度加（依据：\"Win: Fn + F2: Browser; Mac: Fn + F2: Screen Brightness Up\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "Win：邮箱；Mac：键盘背光亮度减",
+      "shortLabel": "邮箱/灯-",
+      "description": "Fn + F3：Win：邮箱；Mac：键盘背光亮度减（依据：\"Win: Fn + F3: Mailbox; Mac: Fn + F3: Keyboard Backlight Brightness Down\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "sparkles"
+    },
+    "F4": {
+      "label": "Win：计算器；Mac：键盘背光亮度加",
+      "shortLabel": "计算/灯+",
+      "description": "Fn + F4：Win：计算器；Mac：键盘背光亮度加（依据：\"Win: Fn + F4: Calculator; Mac: Fn + F4: Keyboard Backlight Brightness Up\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "sparkles"
+    },
+    "F5": {
+      "label": "Win：媒体播放器；Mac：上一曲",
+      "shortLabel": "播放/上曲",
+      "description": "Fn + F5：Win：媒体播放器；Mac：上一曲（依据：\"Win: Fn + F5: Media Player; Mac: Fn + F5: Previous Track\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "Win：停止；Mac：播放/暂停",
+      "shortLabel": "停止/暂停",
+      "description": "Fn + F6：Win：停止；Mac：播放/暂停（依据：\"Win: Fn + F6: Stop; Mac: Fn + F6: Play / Pause\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F7": {
+      "label": "Win：上一曲；Mac：下一曲",
+      "shortLabel": "上曲/下曲",
+      "description": "Fn + F7：Win：上一曲；Mac：下一曲（依据：\"Win: Fn + F7: Previous Track; Mac: Fn + F7: Next Track\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "Win：播放/暂停；Mac：静音",
+      "shortLabel": "暂停/静音",
+      "description": "Fn + F8：Win：播放/暂停；Mac：静音（依据：\"Win: Fn + F8: Play / Pause; Mac: Fn + F8: Mute\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F9": {
+      "label": "Win：下一曲；Mac：音量减",
+      "shortLabel": "下曲/音-",
+      "description": "Fn + F9：Win：下一曲；Mac：音量减（依据：\"Win: Fn + F9: Next Track; Mac: Fn + F9: Volume Down\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F10": {
+      "label": "Win：静音；Mac：音量加",
+      "shortLabel": "静音/音+",
+      "description": "Fn + F10：Win：静音；Mac：音量加（依据：\"Win: Fn + F10: Mute; Mac: Fn + F10: Volume Up\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "Win：音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：Win：音量减（依据：\"Win: Fn + F11: Volume Down\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "Win：音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：Win：音量加（依据：\"Win: Fn + F12: Volume Up\" (manuals.plus R75 manual)）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Knob": {
+      "label": "顺时针音量加、逆时针音量减、按下静音/取消静音",
+      "shortLabel": "音量旋钮",
+      "description": "Knob（右上角金属旋钮）：顺时针音量加、逆时针音量减、按下静音/取消静音（依据：\"Hardware Knob Controls (Top-Right Corner): Rotate Clockwise: Volume Up; Rotate Counter-Clockwise: Volume Down; Press Down: Mute / Unmute Audio\" (manuals.plus R75 wireless manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    }
+  }
+}

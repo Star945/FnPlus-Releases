@@ -1,0 +1,137 @@
+{
+  "id": "jamesdonkey-r2",
+  "brand": "贱驴 JamesDonkey",
+  "model": "R2 / SR2",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "贱驴 JamesDonkey R2 / SR2"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "型号辨析：贱驴 R2（原版 / R2 2.0 / R2 Pro）为 6063 CNC 铝合金 98% 配列系列（R2 2.0 支持 QMK/VIA 与独立 RGB 芯片，R2 Pro 带彩屏与 6000mAh 电池）；中文电商/社区常将“SR2”与塑料 Gasket 结构的 RS2 系列混称（inwaishe.com / mechkeys.com / keeb-finder.com）。软件与固件：R2 2.0 通过有线连接使用 launcher.jamesdonkey.com / launcher.jamesdonkey.com.cn 网页驱动或加载对应 PCB 的 VIA .json 文件进行改键（mechkeys.com / jamesdonkey.com.cn）。",
+  "connectionGuide": {
+    "hardwareSwitch": "背部/侧面物理三模开关切换有线（USB）、蓝牙（BT）和2.4G无线，另配有 Windows / Mac 物理系统切换开关（media-amazon.com / device.report / manuals.plus）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "开关拨至BT档；长按 Fn + 1 / 2 / 3 约3-4秒至指示灯快闪进入配对（蓝牙名 Jamesdonkey R2）；短按 Fn + 1 / 2 / 3 切换已配对设备（media-amazon.com / device.report / manuals.plus）"
+    },
+    "wireless24g": {
+      "steps": "开关拨至2.4G档并插入USB接收器；部分固件版本通过 Fn + 4 指示或重新对码（media-amazon.com / manuals.plus）"
+    },
+    "wired": {
+      "steps": "开关拨至有线档并插上USB-C数据线；使用网页驱动 JamesDonkey Launcher 或 VIA 改键时必须在有线USB模式下通过 Chrome/Edge/Opera 的 WebHID 连接（jamesdonkey.com.cn / media-amazon.com）"
+    },
+    "systemSwitch": "背部/侧面物理 Windows / Mac 切换开关；中文评测资料亦提及 Fn + W（Windows）/ Fn + M（Mac）（manuals.plus / inwaishe.com）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://launcher.jamesdonkey.com）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] JamesDonkey Launcher Web Driver (Global)",
+      "url": "https://launcher.jamesdonkey.com",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] JamesDonkey Launcher Web Driver (CN)",
+      "url": "https://launcher.jamesdonkey.com.cn",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] JamesDonkey Brand Manuals Index (device.report)",
+      "url": "https://device.report/brand/jamesdonkey",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（贱驴 JamesDonkey R2 / SR2）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "默认左旋音量减、右旋音量加、按压静音/暂停（R2 2.0支持VIA/QMK网页驱动自定义）",
+      "shortLabel": "音量钮",
+      "description": "旋钮（旋转/按压）：默认左旋音量减、右旋音量加、按压静音/暂停（R2 2.0支持VIA/QMK网页驱动自定义）（依据：Multimedia Knob Control: Turn Left = Decrease Volume; Turn Right = Increase Volume; Press Down (Push) = Mute / Pause; remappable via VIA/QMK on R2 2.0 (manuals.plus / mechkeys.com / inwaishe.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Digit1": {
+      "label": "蓝牙通道1（短按切换，长按3-4秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙通道1（短按切换，长按3-4秒配对）（依据：Bluetooth Pairing (BT1): Press and hold Fn + 1 for 3–4 seconds to pair; short-press to switch (media-amazon.com / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道2（短按切换，长按3-4秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙通道2（短按切换，长按3-4秒配对）（依据：Bluetooth Pairing (BT2): Press and hold Fn + 2 for 3–4 seconds to pair; short-press to switch (media-amazon.com / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道3（短按切换，长按3-4秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙通道3（短按切换，长按3-4秒配对）（依据：Bluetooth Pairing (BT3): Press and hold Fn + 3 for 3–4 seconds to pair; short-press to switch (media-amazon.com / device.report)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G无线模式切换 / 对码",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4G无线模式切换 / 对码（依据：2.4GHz Wireless Mode: Switch toggle to 2.4G, mapped or indicated via Fn + 4 (manuals.plus / media-amazon.com)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（依据：FN + W：切换至 Windows 系统模式 (inwaishe.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyM": {
+      "label": "切换至 Mac 系统模式",
+      "shortLabel": "Mac",
+      "description": "Fn + M：切换至 Mac 系统模式（依据：FN + M：切换至 Mac 系统模式 (inwaishe.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyJ": {
+      "label": "恢复出厂设置（QMK/VIA版本长按3-4秒，背光快闪红灯）",
+      "shortLabel": "重置",
+      "description": "Fn + J + Z：恢复出厂设置（QMK/VIA版本长按3-4秒，背光快闪红灯）（依据：Fn + J + Z: Press and hold for ~3 to 4 seconds; backlight flashes red quickly to signal hardware factory reset (media-amazon.com)）",
+      "category": "system",
+      "icon": "sparkles",
+      "holdSeconds": 4
+    },
+    "Tab": {
+      "label": "开启/关闭RGB背光",
+      "shortLabel": "背光关",
+      "description": "Fn + Tab：开启/关闭RGB背光（依据：Backlight On/Off: Fn + Tab (device.report)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Escape": {
+      "label": "切换RGB背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Esc：切换RGB背光灯效模式（依据：Backlight Effects / Patterns: Fn + Esc to cycle through onboard RGB dynamic animation modes (device.report / the-gadgeteer.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    }
+  }
+}

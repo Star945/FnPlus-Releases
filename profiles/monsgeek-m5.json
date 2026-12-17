@@ -1,0 +1,152 @@
+{
+  "id": "monsgeek-m5",
+  "brand": "MonsGeek",
+  "model": "M5 (QMK/VIA)",
+  "subtitle": "100% 108键全尺寸铝坨坨 · 有线 QMK VIA",
+  "layout": "100%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0xFFFE"
+    ],
+    "pid": [
+      "0x000A"
+    ],
+    "productNames": [
+      "MonsGeek M5",
+      "M5 QMK"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "依据官方开源 QMK/VIA 固件源码 (qmk/qmk_firmware) 逐键提取，支持 VIA 改键与实时同步。",
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 qmk/qmk_firmware (keyboards/monsgeek/m5/keymaps/default/keymap.c, sha256:35b2e879ec0f87e4)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "qmk/qmk_firmware — keyboards/monsgeek/m5/keymaps/default/keymap.c",
+      "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m5/keymaps/default/keymap.c",
+      "sha256": "35b2e879ec0f87e4",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "qmk/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m5/keyboard.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "此电脑 / 资源管理器",
+      "shortLabel": "此电脑",
+      "category": "system",
+      "icon": "folder"
+    },
+    "F2": {
+      "label": "打开邮件客户端",
+      "shortLabel": "邮件",
+      "category": "system",
+      "icon": "mail"
+    },
+    "F3": {
+      "label": "Windows 搜索",
+      "shortLabel": "搜索",
+      "category": "system",
+      "icon": "search"
+    },
+    "F4": {
+      "label": "打开浏览器主页",
+      "shortLabel": "浏览器",
+      "category": "system",
+      "icon": "globe"
+    },
+    "F5": {
+      "label": "打开媒体播放器",
+      "shortLabel": "播放器",
+      "category": "media",
+      "icon": "play"
+    },
+    "F6": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "Minus": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Backslash": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyL": {
+      "label": "开关键盘背光",
+      "shortLabel": "背光开关",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Enter": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Win 键",
+      "shortLabel": "锁Win键",
+      "category": "system",
+      "icon": "lock"
+    },
+    "ArrowLeft": {
+      "label": "背光饱和度减少",
+      "shortLabel": "饱和减",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowRight": {
+      "label": "背光饱和度增加",
+      "shortLabel": "饱和增",
+      "category": "lighting",
+      "icon": "palette"
+    }
+  }
+}

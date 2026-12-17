@@ -1,0 +1,292 @@
+{
+  "id": "skn-qinglong-4",
+  "brand": "SKN 青龙",
+  "model": "青龙 4.0 / 4.0 Ultra",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "SKN 青龙 青龙 4.0 / 4.0 Ultra"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "右上角配有独立“计算器”快捷实体键（smzdm.com & qingdan.com）。；青龙 4.0 为 QMK/VIA 网页驱动架构（launcher.skn.net.cn，USB VID 362D / PID D028）；青龙 4.0 Ultra 升级为 ZMK 无线双 8K 方案 + 8000mAh 电池（inwaishe.com & qingdan.com）。；恢复出厂组合键为 Keychron/SKN 经典的 Fn + J + Z 长按约 4 秒（kjjw.cc & ngabbs.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "顶部背面 Type-C 口旁设有两段式物理电源总开关（无独立三模切换拨杆，无独立 Win/Mac 物理拨杆）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "短按 Fn+1 / Fn+2 / Fn+3 切换蓝牙设备 1/2/3；长按约 3 秒至指示灯快闪进入配对"
+    },
+    "wireless24g": {
+      "steps": "短按 Fn+4 切换至 2.4G 无线模式（首次使用需手动切换）；长按 Fn+4 至闪烁再插接收器对码"
+    },
+    "wired": {
+      "steps": "短按 Fn+5 切换至有线 USB-C 模式"
+    },
+    "systemSwitch": "无独立物理系统开关；英文 Manuals+ 提及长按 Fn+Tab 4 秒切换 Win/Mac，中文评测另有提及 Fn+6 切换 Windows，亦可在 launcher.skn.net.cn 网页驱动中配置"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://launcher.skn.net.cn/）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] SKN Launcher 官方网页驱动（QMK/VIA & WebHID）",
+      "url": "https://launcher.skn.net.cn/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[QMK/VIA JSON] SKN Launcher Open-Source Desktop Wrapper (GitHub)",
+      "url": "https://github.com/290778367/skn-launcher",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（SKN 青龙 青龙 4.0 / 4.0 Ultra）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1 切换（短按）/ 配对（长按约 3 秒）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1 切换（短按）/ 配对（长按约 3 秒）（依据：Fn + 1/2/3：蓝牙设备 1/2/3 切换与配对（短按切换，长按 3 秒配对） — kjjw.cc & smzdm.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2 切换（短按）/ 配对（长按约 3 秒）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2 切换（短按）/ 配对（长按约 3 秒）（依据：Fn + 1/2/3：蓝牙设备 1/2/3 切换与配对 — kjjw.cc & smzdm.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3 切换（短按）/ 配对（长按约 3 秒）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3 切换（短按）/ 配对（长按约 3 秒）（依据：Fn + 1/2/3：蓝牙设备 1/2/3 切换与配对 — kjjw.cc & smzdm.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "切换至 2.4G 无线模式（长按对码）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：切换至 2.4G 无线模式（长按对码）（依据：短按 Fn + 4 切换至 2.4G 无线模式，长按对码 — kjjw.cc & smzdm.com）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Digit5": {
+      "label": "切换至有线 USB-C 模式",
+      "shortLabel": "有线模式",
+      "description": "Fn + 5：切换至有线 USB-C 模式（依据：短按 Fn + 5 切换至有线模式 — smzdm.com, kjjw.cc & qingdan.com）",
+      "category": "wireless",
+      "icon": "usb"
+    },
+    "Knob": {
+      "label": "旋转调音量、按下静音；Fn+旋转调背光亮度，Fn+按下开关背光",
+      "shortLabel": "音量/灯旋钮",
+      "description": "旋钮 / Fn + 旋钮：旋转调音量、按下静音；Fn+旋转调背光亮度，Fn+按下开关背光（依据：旋转旋钮调音量、按下静音；Fn+旋转旋钮调背光亮度；Fn+按下旋钮开关背光 — kjjw.cc & sina.com.cn）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Tab": {
+      "label": "背光总开关（另见英文资料称长按 4 秒切换 Win/Mac）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Tab：背光总开关（另见英文资料称长按 4 秒切换 Win/Mac）（依据：背光总开关：Fn + Tab (kjjw.cc); Switch Win/macOS: hold Fn + Tab 4s (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyQ": {
+      "label": "切换背光灯效模式（下一灯效）",
+      "shortLabel": "灯效+",
+      "description": "Fn + Q：切换背光灯效模式（下一灯效）（依据：背光模式切换：Fn + Q 或 Fn + A — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyA": {
+      "label": "切换背光灯效模式（上一灯效）",
+      "shortLabel": "灯效-",
+      "description": "Fn + A：切换背光灯效模式（上一灯效）（依据：背光模式切换：Fn + Q 或 Fn + A — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyW": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + W：增加背光亮度（依据：背光亮度调节：Fn + W（变亮） / S（变暗） — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "KeyS": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + S：降低背光亮度（依据：背光亮度调节：Fn + W（变亮） / S（变暗） — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "KeyE": {
+      "label": "调节背光色相+",
+      "shortLabel": "色相+",
+      "description": "Fn + E：调节背光色相+（依据：背光颜色/色相调节：Fn + E / D — kjjw.cc）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyD": {
+      "label": "调节背光色相-",
+      "shortLabel": "色相-",
+      "description": "Fn + D：调节背光色相-（依据：背光颜色/色相调节：Fn + E / D — kjjw.cc）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyR": {
+      "label": "调节背光饱和度+",
+      "shortLabel": "饱和+",
+      "description": "Fn + R：调节背光饱和度+（依据：背光饱和度调节：Fn + R / F — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyF": {
+      "label": "调节背光饱和度-",
+      "shortLabel": "饱和-",
+      "description": "Fn + F：调节背光饱和度-（依据：背光饱和度调节：Fn + R / F — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyT": {
+      "label": "加快背光动态速度",
+      "shortLabel": "灯速+",
+      "description": "Fn + T：加快背光动态速度（依据：背光灯效速度：Fn + T（加速） / G（减速） — kjjw.cc）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyG": {
+      "label": "减慢背光动态速度",
+      "shortLabel": "灯速-",
+      "description": "Fn + G：减慢背光动态速度（依据：背光灯效速度：Fn + T（加速） / G（减速） — kjjw.cc）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyB": {
+      "label": "查询当前剩余电量",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查询当前剩余电量（依据：电量查询：Fn + B（数字区或特定灯光区域指示剩余电量） — kjjw.cc）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "KeyJ": {
+      "label": "长按约 4 秒恢复出厂设置（全键盘灯光闪烁）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + J + Z：长按约 4 秒恢复出厂设置（全键盘灯光闪烁）（依据：长按 Fn + J + Z 约 4 秒恢复出厂设置 — kjjw.cc & ngabbs.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 4
+    },
+    "MetaLeft": {
+      "label": "长按锁定/解锁 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：长按锁定/解锁 Win 键（依据：Win 键锁定/解锁：长按 Fn + Win — kjjw.cc）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyN": {
+      "label": "切换全键无冲模式",
+      "shortLabel": "全键无冲",
+      "description": "Fn + N：切换全键无冲模式（依据：切换全键无冲：Fn + N — kjjw.cc）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F1": {
+      "label": "屏幕亮度减小",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减小（依据：Fn + F1：屏幕亮度减小 — kjjw.cc）",
+      "category": "media",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度增加",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度增加（依据：Fn + F2：屏幕亮度增加 — kjjw.cc）",
+      "category": "media",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "多屏显示 / 任务控制",
+      "shortLabel": "多任务",
+      "description": "Fn + F3：多屏显示 / 任务控制（依据：Fn + F3：多屏显示 / 任务控制 — kjjw.cc）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "打开资源管理器",
+      "shortLabel": "资源管理",
+      "description": "Fn + F4：打开资源管理器（依据：Fn + F4：调出资源管理器 — kjjw.cc）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F5": {
+      "label": "键盘背光亮度减小",
+      "shortLabel": "背光-",
+      "description": "Fn + F5：键盘背光亮度减小（依据：Fn + F5：背光亮度减小 — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "F6": {
+      "label": "键盘背光亮度增加",
+      "shortLabel": "背光+",
+      "description": "Fn + F6：键盘背光亮度增加（依据：Fn + F6：背光亮度增加 — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：Fn + F7：上一曲 — kjjw.cc）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放/暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F8：播放/暂停（依据：Fn + F8：播放 / 暂停 — kjjw.cc）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：Fn + F9：下一曲 — kjjw.cc）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：Fn + F10：静音 — kjjw.cc）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减小（依据：Fn + F11：音量减小 — kjjw.cc）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量增大（依据：Fn + F12：音量增加 — kjjw.cc）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

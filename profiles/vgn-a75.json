@@ -1,0 +1,254 @@
+{
+  "id": "vgn-a75",
+  "brand": "VGN",
+  "model": "A75 磁轴",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "VGN A75 磁轴"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "指示灯说明：CAPS（大小写）、S（Scroll Lock）、WIN（锁Win）、M（切换 Win/Mac 时闪烁提示）（vgnlab.com）。；磁轴核心功能（0.1-4.0mm 触发行程、Rapid Trigger 急停、死区、20 种灯效等）主要在网页驱动 VGN WEB HUB 中配置（vgnlab.com & manuals.plus）。",
+  "connectionGuide": {
+    "hardwareSwitch": "无无线物理开关（纯有线 USB-C 霍尔磁轴键盘）",
+    "wired": {
+      "steps": "USB Type-C 有线连接（免安装客户端，支持 VGN WEB HUB 网页驱动调节 0.1-4.0mm 触发行程与 Rapid Trigger）"
+    },
+    "systemSwitch": "Fn+A 切换 Windows 模式（M 指示灯闪烁）；Fn+S 切换 Mac 模式（Win 变 Option，左 Alt 变 Command，F1-F12 默认多媒体键）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方说明书] User Manual for VGN A75 Keyboard (vgnlab.com)",
+      "url": "https://vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] VGN A75 Magnetic Gaming Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/vgn/a75-magnetic-gaming-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（VGN A75 磁轴）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "左右旋转调节系统音量，按下静音/取消静音",
+      "shortLabel": "音量旋钮",
+      "description": "旋钮（旋转 / 按下）：左右旋转调节系统音量，按下静音/取消静音（依据：Volume Knob (A): Rotate left/right to adjust system volume; Press down to mute — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "KeyA": {
+      "label": "切换 Windows 模式（M 指示灯闪烁提示）",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换 Windows 模式（M 指示灯闪烁提示）（依据：FN + A: Switch to Windows Mode (Indicator M flashes) — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换 Mac 模式（Win 变 Option、左 Alt 变 Command，F1-F12 变多媒体）",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换 Mac 模式（Win 变 Option、左 Alt 变 Command，F1-F12 变多媒体）（依据：FN + S: Switch to Mac Mode (Windows key becomes Option, left ALT becomes Command, F1-F12 default to media keys) — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "长按 3 秒恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：长按 3 秒恢复出厂设置（依据：FN + ESC: Long press for 3 seconds to restore factory settings — vgnlab.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（锁定后 WIN 指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（锁定后 WIN 指示灯常亮）（依据：Fn + WIN 锁定/解锁 Win 键；WIN Indicator stays on when Windows key is locked — vgnlab.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Space": {
+      "label": "关闭/开启背光（带状态记忆）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Space：关闭/开启背光（带状态记忆）（依据：Fn + 空格键 (Space)：关闭/开启背光（带有状态记忆） — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度（达上限时 Caps/Num 灯闪烁）",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（达上限时 Caps/Num 灯闪烁）（依据：FN + ↑: Increase backlight brightness — vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度（达下限/关闭时指示灯闪烁）",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（达下限/关闭时指示灯闪烁）（依据：FN + ↓: Decrease backlight brightness — vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "Backslash": {
+      "label": "切换背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换背光灯效模式（依据：FN + \\|: Backlight effect/mode switch — vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Minus": {
+      "label": "减慢背光灯效速度（共 5 档）",
+      "shortLabel": "灯速-",
+      "description": "Fn + -_：减慢背光灯效速度（共 5 档）（依据：FN + -_: Decrease backlight effect speed (5 levels) — vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "加快背光灯效速度（共 5 档）",
+      "shortLabel": "灯速+",
+      "description": "Fn + =+：加快背光灯效速度（共 5 档）（依据：FN + =+: Increase backlight effect speed (5 levels) — vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "PageUp": {
+      "label": "切换 4 种性能/触发模式（舒适绿/灵敏蓝/游戏红/自定义紫）",
+      "shortLabel": "性能模式",
+      "description": "Fn + PgUp：切换 4 种性能/触发模式（舒适绿/灵敏蓝/游戏红/自定义紫）（依据：FN + PgUp: Switches between 4 operation modes (Comfort/Green, Sensitive/Blue, Game/Red, Custom/Purple) — vgnlab.com/blogs/guides/user-manual-for-vgn-a75-keyboard）",
+      "category": "system",
+      "icon": "zap"
+    },
+    "ArrowLeft": {
+      "label": "切换背光动态方向",
+      "shortLabel": "灯效方向",
+      "description": "Fn + ←：切换背光动态方向（依据：FN + ←: Change backlight animation direction — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "循环切换背光颜色（预设七色/RGB）",
+      "shortLabel": "切灯色",
+      "description": "Fn + →：循环切换背光颜色（预设七色/RGB）（依据：FN + →: Cycle/adjust backlight colors (preset 7-color and RGB styles) — vgnlab.com）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyI": {
+      "label": "PrintScreen（截屏）",
+      "shortLabel": "截屏",
+      "description": "Fn + I：PrintScreen（截屏）（依据：Fn + I / O / P：PrintScreen / Scroll Lock / Pause — vgnlab.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyO": {
+      "label": "Scroll Lock",
+      "shortLabel": "滚动锁",
+      "description": "Fn + O：Scroll Lock（依据：Fn + I / O / P：PrintScreen / Scroll Lock / Pause — vgnlab.com）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "KeyP": {
+      "label": "Pause",
+      "shortLabel": "暂停键",
+      "description": "Fn + P：Pause（依据：Fn + I / O / P：PrintScreen / Scroll Lock / Pause — vgnlab.com）",
+      "category": "navigation",
+      "icon": "play"
+    },
+    "F1": {
+      "label": "此电脑（Win）/ 降低屏幕亮度（Mac）",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：此电脑（Win）/ 降低屏幕亮度（Mac）（依据：FN + F1: This PC (Win) / Decrease Screen Brightness (Mac) — vgnlab.com）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "主页（Win）/ 增加屏幕亮度（Mac）",
+      "shortLabel": "主页",
+      "description": "Fn + F2：主页（Win）/ 增加屏幕亮度（Mac）（依据：FN + F2: Home (Win) / Increase Screen Brightness (Mac) — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F3": {
+      "label": "计算器（Win）/ 多任务控制（Mac）",
+      "shortLabel": "计算器",
+      "description": "Fn + F3：计算器（Win）/ 多任务控制（Mac）（依据：FN + F3: Calculator (Win) / Multitask Controller (Mac) — vgnlab.com）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "多媒体播放器（Win）/ 程序列表（Mac）",
+      "shortLabel": "播放器",
+      "description": "Fn + F4：多媒体播放器（Win）/ 程序列表（Mac）（依据：FN + F4: Player/Multimedia (Win) / Program List (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "上一曲（Win）/ F5（Mac）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F5：上一曲（Win）/ F5（Mac）（依据：FN + F5: Previous Track (Win) / F5 (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "下一曲（Win）/ F6（Mac）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F6：下一曲（Win）/ F6（Mac）（依据：FN + F6: Next Track (Win) / F6 (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F7": {
+      "label": "播放/暂停（Win）/ 上一曲（Mac）",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F7：播放/暂停（Win）/ 上一曲（Mac）（依据：FN + F7: Play/Pause (Win) / Previous Track (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "停止/暂停（Win）/ 播放/暂停（Mac）",
+      "shortLabel": "停止",
+      "description": "Fn + F8：停止/暂停（Win）/ 播放/暂停（Mac）（依据：FN + F8: Stop/Pause (Win) / Play/Pause (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "静音（Win）/ 下一曲（Mac）",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音（Win）/ 下一曲（Mac）（依据：FN + F9: Mute (Win) / Next Track (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减小（Win）/ 静音（Mac）",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减小（Win）/ 静音（Mac）（依据：FN + F10: Decrease Volume (Win) / Mute (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量增大（Win）/ 音量减小（Mac）",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量增大（Win）/ 音量减小（Mac）（依据：FN + F11: Increase Volume (Win) / Decrease Volume (Mac) — vgnlab.com）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "邮箱（Win）/ 音量增大（Mac）",
+      "shortLabel": "邮箱",
+      "description": "Fn + F12：邮箱（Win）/ 音量增大（Mac）（依据：FN + F12: Mail (Win) / Increase Volume (Mac) — vgnlab.com）",
+      "category": "system",
+      "icon": "volume-2"
+    }
+  }
+}

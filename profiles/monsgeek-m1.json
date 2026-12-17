@@ -1,0 +1,218 @@
+{
+  "id": "monsgeek-m1",
+  "brand": "MonsGeek",
+  "model": "M1 (QMK/VIA)",
+  "subtitle": "75% 铝坨坨旋钮 · 有线 QMK VIA",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0xFFFE"
+    ],
+    "pid": [
+      "0x0005"
+    ],
+    "productNames": [
+      "MonsGeek M1",
+      "M1 QMK"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "魔极客 M1 官方 QMK 键表非常有特色：音量控制在 Fn+M / , / .，背光开关在 Fn+L，Win/Mac 切换在 Fn+O，WASD↔方向键在 Fn+W。",
+  "connectionGuide": {
+    "hardwareSwitch": "M1 有线版插线即用；M1W 三模版隐藏开关位于 CapsLock 键帽下方（上 Mac 无线 / 中 有线 / 下 Win 无线）",
+    "bluetooth": {
+      "channels": 3,
+      "pairShortcut": "M1W 三模版：长按 Fn + E / R / T (3秒)",
+      "switchShortcut": "M1W 三模版：短按 Fn + E / R / T",
+      "steps": "M1 QMK 版为纯有线；若为 M1W 三模版，将 CapsLock 下方拨杆切至无线档后，长按 Fn+E/R/T 约 3 秒配对蓝牙 1/2/3，短按切换。"
+    },
+    "wireless24g": {
+      "shortcut": "M1W 三模版：长按 Fn + Y (3秒对码)",
+      "steps": "M1W 三模版短按 Fn+Y 切入 2.4G 模式并插入接收器，断连时可长按 Fn+Y 约 3 秒重新对码（M1 有线版无 2.4G）。"
+    },
+    "wired": {
+      "shortcut": "USB-C 直连（M1W 按 Fn + U 切有线）",
+      "steps": "接入 USB-C 数据线即可使用有线模式，并可通过 FnPlus / VIA 一键读取实时 Fn 层。"
+    },
+    "systemSwitch": "QMK 版按 Fn + O 在 Windows 与 macOS 默认层之间切换；Fn + W 互换 WASD 与方向键。"
+  },
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 qmk/qmk_firmware (keyboards/monsgeek/m1/keymaps/default/keymap.c, sha256:baffe92794783788)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "qmk/qmk_firmware — keyboards/monsgeek/m1/keymaps/default/keymap.c",
+      "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m1/keymaps/default/keymap.c",
+      "sha256": "baffe92794783788",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "qmk/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/qmk/qmk_firmware/blob/master/keyboards/monsgeek/m1/keyboard.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "此电脑 / 资源管理器",
+      "shortLabel": "此电脑",
+      "category": "system",
+      "icon": "folder"
+    },
+    "F2": {
+      "label": "打开邮件客户端",
+      "shortLabel": "邮件",
+      "category": "system",
+      "icon": "mail"
+    },
+    "F3": {
+      "label": "Windows 搜索",
+      "shortLabel": "搜索",
+      "category": "system",
+      "icon": "search"
+    },
+    "F4": {
+      "label": "打开浏览器主页",
+      "shortLabel": "浏览器",
+      "category": "system",
+      "icon": "globe"
+    },
+    "F5": {
+      "label": "打开媒体播放器",
+      "shortLabel": "播放器",
+      "category": "media",
+      "icon": "play"
+    },
+    "F6": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "Knob": {
+      "label": "音量调节 / 按下静音",
+      "shortLabel": "音量/静音",
+      "description": "逆时针音量减，顺时针音量加，按下静音",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Minus": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyI": {
+      "label": "Insert",
+      "shortLabel": "Ins",
+      "category": "navigation"
+    },
+    "KeyO": {
+      "label": "切换 macOS 系统层",
+      "shortLabel": "切Mac",
+      "category": "system",
+      "icon": "apple"
+    },
+    "KeyP": {
+      "label": "Print Screen 截屏",
+      "shortLabel": "PrtSc",
+      "category": "system",
+      "icon": "camera"
+    },
+    "Backslash": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyL": {
+      "label": "开关键盘背光",
+      "shortLabel": "背光开关",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Enter": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyC": {
+      "label": "打开计算器",
+      "shortLabel": "计算器",
+      "category": "system",
+      "icon": "calculator"
+    },
+    "KeyM": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Comma": {
+      "label": "音量减",
+      "shortLabel": "音量减",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "Period": {
+      "label": "音量加",
+      "shortLabel": "音量增",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Win 键",
+      "shortLabel": "锁Win键",
+      "category": "system",
+      "icon": "lock"
+    },
+    "ArrowLeft": {
+      "label": "背光饱和度减少",
+      "shortLabel": "饱和减",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowRight": {
+      "label": "背光饱和度增加",
+      "shortLabel": "饱和增",
+      "category": "lighting",
+      "icon": "palette"
+    }
+  }
+}

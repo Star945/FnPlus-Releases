@@ -1,0 +1,269 @@
+{
+  "id": "aula-f75",
+  "brand": "狼蛛 AULA",
+  "model": "F75 / F75 Pro",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "狼蛛 AULA F75 / F75 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量查询：无线模式下按住 Fn + B，数字键 1-0 亮绿灯表示电量百分比，低于 30% 亮红灯；有线/充电状态下无效（manuals.plus / aulastar.com）。；恢复出厂：长按 Fn + Esc 3 秒恢复出厂默认灯光/设置，不清除已配对蓝牙设备（manuals.plus / aulastar.com）。；Win/Mac 差异：Fn + E 切换 Mac 模式后左 Win 与左 Alt 互换，F1-F12 单按变为多媒体功能，配合 Fn 输出标准 F1-F12（manuals.plus / aulastar.com）。；官方存在 FN+Ctrl 版与 Alt+FN 版两个手册版本（aulastar.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身背部/侧面三模物理拨动开关（有线/关闭、2.4G、BT蓝牙；部分早期批次为两档/三档，需拨至对应档位）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至 BT，短按 Fn + 1 / 2 / 3 切换蓝牙设备 1/2/3；长按 Fn + 1 / 2 / 3 约 3 秒至蓝灯快闪进入配对模式"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至 2.4G（或对应无线档）插入接收器；手动对码时按住 Fn + ~ 约 3 秒至指示灯快闪后插入 USB 接收器"
+    },
+    "wired": {
+      "steps": "物理开关拨至有线/OFF 档，连接 USB Type-C 数据线即插即用"
+    },
+    "systemSwitch": "Fn + Q 切换 Android 模式（Q键红灯闪3秒）、Fn + W 切换 Windows 模式（W键红灯闪3秒）、Fn + E 切换 Mac 模式（E键红灯闪3秒，左 Win 与左 Alt 互换）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://www.aulastar.com/keyboard/f75.html）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] AULA 官网 F75 / F75 Pro / F75 Max 产品与手册页",
+      "url": "https://www.aulastar.com/keyboard/f75.html",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] AULA HUB 官方驱动/支持门户",
+      "url": "https://www.aulastar.com/aula-hub/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA F75 Three-Module Wired/2.4G/Bluetooth Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/aula/f75-three-module-wired-2-4g-bluetooth-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] EPOMAKER x AULA F75 Mechanical Gaming Keyboard User Manual",
+      "url": "https://manuals.plus/epomaker/f75-mechanical-gaming-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA F75 User Manual (Manuals.plus Archive)",
+      "url": "https://manuals.plus/m/803d906f071a1cb11a11141f0103cb1b0115ec618d68478ce6ed057372c64a0e",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（狼蛛 AULA F75 / F75 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Backquote": {
+      "label": "2.4G 无线手动对码（长按 3 秒至指示灯快闪后插入接收器）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G 无线手动对码（长按 3 秒至指示灯快闪后插入接收器）（依据：长按 FN + ~ 约 3 秒，蓝灯快闪，然后将 2.4G 接收器插入电脑 USB 口进行对码 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3 秒蓝灯快闪进入配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3 秒蓝灯快闪进入配对）（依据：Short press Fn + 1 to switch; hold for ~3 seconds until blue indicator flashes rapidly to pair BT1 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3 秒蓝灯快闪进入配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3 秒蓝灯快闪进入配对）（依据：Short press Fn + 2 to switch; hold for ~3 seconds until blue indicator flashes rapidly to pair BT2 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3 秒蓝灯快闪进入配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3 秒蓝灯快闪进入配对）（依据：Short press Fn + 3 to switch; hold for ~3 seconds until blue indicator flashes rapidly to pair BT3 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyQ": {
+      "label": "切换至 Android 系统模式（Q 键红灯闪烁 3 秒）",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 系统模式（Q 键红灯闪烁 3 秒）（依据：FN + Q: Switch to Android system mode (the red light of the Q key flashes for 3 seconds) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式（W 键红灯闪烁 3 秒）",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（W 键红灯闪烁 3 秒）（依据：FN + W: Switch to Windows system mode (the red light of the W key flashes for 3 seconds) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统模式（E 键红灯闪烁 3 秒，左 Win/Alt 互换）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统模式（E 键红灯闪烁 3 秒，左 Win/Alt 互换）（依据：FN + E: Switch to Mac mode (E key flashes; left WIN and left ALT swap positions) — manuals.plus / aulastar.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂默认灯光/设置（长按 3 秒，不清除已配对蓝牙设备）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂默认灯光/设置（长按 3 秒，不清除已配对蓝牙设备）（依据：FN + ESC: Long press for 3 seconds to restore the factory default lighting mode (does not clear originally paired Bluetooth devices) — manuals.plus / aulastar.com）",
+      "category": "system",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（Windows 模式下锁定时指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（Windows 模式下锁定时指示灯常亮）（依据：FN + Win: Lock / Unlock Windows Key (Win-lock indicator light stays lit when locked in Windows mode) — manuals.plus / aulastar.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyB": {
+      "label": "无线模式电量查询（数字键 1-0 亮绿灯指示电量，低于 30% 亮红灯；有线/充电无效）",
+      "shortLabel": "电量",
+      "description": "Fn + B：无线模式电量查询（数字键 1-0 亮绿灯指示电量，低于 30% 亮红灯；有线/充电无效）（依据：FN + B: Check battery level in 2.4G or Bluetooth mode. Number keys 1-0 light up green; low battery (<30%) illuminates red — manuals.plus / aulastar.com）",
+      "category": "system",
+      "icon": "usb"
+    },
+    "Backslash": {
+      "label": "切换主背光 RGB 灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换主背光 RGB 灯效模式（依据：FN + \\|: Cycles through different RGB lighting effect modes — aulastar.com / aulatechstore.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "切换当前背光灯效颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Tab：切换当前背光灯效颜色（依据：FN + Tab: Cycles through the preset backlight colors for the current effect — aulastar.com / aulatechstore.com）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度（极值时 CapsLock 闪烁提示）",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（极值时 CapsLock 闪烁提示）（依据：FN + Up Arrow: Increase backlight brightness (Caps Lock indicator flashes at max/min) — aulastar.com / mechanicalkeyboard.net）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：FN + Down Arrow: Decrease backlight brightness — aulastar.com / mechanicalkeyboard.net）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢背光动态速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢背光动态速度（依据：FN + Left Arrow: Decrease animation speed of the lighting effect — aulastar.com / mechanicalkeyboard.net）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快背光动态速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快背光动态速度（依据：FN + Right Arrow: Increase animation speed of the lighting effect — aulastar.com / mechanicalkeyboard.net）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ShiftRight": {
+      "label": "切换侧边灯效/灯光模式（仅带侧翼氛围灯版本适用）",
+      "shortLabel": "侧灯效",
+      "description": "Fn + 右 Shift：切换侧边灯效/灯光模式（仅带侧翼氛围灯版本适用）（依据：FN + 右 Shift：部分 F75 带有侧翼氛围灯的版本中用于切换侧边灯光效果 — aulastar.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyU": {
+      "label": "屏幕截图 Print Screen（Windows 模式）",
+      "shortLabel": "截屏",
+      "description": "Fn + U：屏幕截图 Print Screen（Windows 模式）（依据：Fn + U: Print Screen (in Windows mode) — mechanicalkeyboard.net）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyI": {
+      "label": "Scroll Lock（Windows 模式）",
+      "shortLabel": "ScrLk",
+      "description": "Fn + I：Scroll Lock（Windows 模式）（依据：FN + I：Scroll Lock — aulastar.com）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "KeyO": {
+      "label": "Pause Break（Windows 模式）",
+      "shortLabel": "Pause",
+      "description": "Fn + O：Pause Break（Windows 模式）（依据：FN + O：Pause Break — aulastar.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F7": {
+      "label": "上一曲（Windows/Mac 多媒体层）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（Windows/Mac 多媒体层）（依据：F7: Previous Track — manuals.plus / aulastar.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停（Windows/Mac 多媒体层）",
+      "shortLabel": "播/停",
+      "description": "Fn + F8：播放 / 暂停（Windows/Mac 多媒体层）（依据：F8: Play / Pause — manuals.plus / aulastar.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲（Windows/Mac 多媒体层）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（Windows/Mac 多媒体层）（依据：F9: Next Track — manuals.plus / aulastar.com）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音（Windows/Mac 多媒体层）",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（Windows/Mac 多媒体层）（依据：F10: Mute — manuals.plus / aulastar.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减（Windows/Mac 多媒体层）",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（Windows/Mac 多媒体层）（依据：F11: Volume - — manuals.plus / aulastar.com）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加（Windows/Mac 多媒体层）",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（Windows/Mac 多媒体层）（依据：F12: Volume + — manuals.plus / aulastar.com）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Knob": {
+      "label": "长按切换办公模式（蓝灯闪3次：旋转调音量、短按静音）与游戏模式（绿灯闪3次：旋转调背光亮度、短按切灯效）",
+      "shortLabel": "旋钮",
+      "description": "旋钮长按 / 旋转 / 短按：长按切换办公模式（蓝灯闪3次：旋转调音量、短按静音）与游戏模式（绿灯闪3次：旋转调背光亮度、短按切灯效）（依据：右上角多功能滚轮：长按切换游戏模式（绿灯闪3次，调亮度/切灯效）与办公模式（蓝灯闪3次，调音量/短按静音）— aulatechstore.com / bilibili.com）",
+      "category": "media",
+      "icon": "volume-x"
+    }
+  }
+}

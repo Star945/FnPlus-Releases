@@ -1,0 +1,181 @@
+{
+  "id": "iqunix-magi65",
+  "brand": "IQUNIX",
+  "model": "Magi65 / Magi65 Pro（QMK/VIA）",
+  "subtitle": "65% · 官方说明书核验",
+  "layout": "65%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IQUNIX Magi65 / Magi65 Pro（QMK/VIA）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "内置 3000mAh 电池（关灯续航约 300 小时）；按 Fn + B 通过 Caps Lock 下方指示灯闪烁 1~10 次查看 10%~100% 电量；支持 QMK/VIA 网页端（usevia.app）在有线模式下开启 Show Design TAB 导入官方 JSON 自定义键位与灯效；若键盘死机无响应可拔下 Caps Lock 键帽拨动内部物理断电开关强制重启。",
+  "connectionGuide": {
+    "hardwareSwitch": "Caps Lock 键帽下方设有物理电源断电开关（仅用于长期存放或运输时彻底切断电池供电，非软件重置键）；日常开关机及初始无线激活使用长按 Fn + Esc 5 秒。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "短按 Fn + Q / W / E 选择蓝牙槽位 1/2/3，随后长按同一组合键 5 秒至指示灯蓝光快闪进入配对，在主机端选择 [IQUNIX MG65 BT1]（或对应通道），配对成功后熄灭。"
+    },
+    "wireless24g": {
+      "steps": "短按 Fn + R（或初始激活时长按 Fn + Esc 5 秒）并插入 2.4GHz USB 接收器（配对时紫灯快闪，连接后熄灭）；重新对码需先短按 Fn + R 再长按 5 秒至紫灯快闪后插接收器。"
+    },
+    "wired": {
+      "steps": "插入 USB-C 数据线即自动进入有线模式（指示灯亮白光；插线状态下无法通过 Fn + Esc 关机；使用 VIA 网页端 usevia.app 改键必须在有线模式下导入官方 Magi65 JSON）。"
+    },
+    "systemSwitch": "出厂默认 macOS 模式，长按 Fn + Tab 约 5 秒切换 macOS 与 Windows 布局（切至 Win 后 Command 变为 Win、Option 变为 Alt）。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://iqunix.com/blogs/support/magi-65-user-guide）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Magi 65 User Guide (Official)",
+      "url": "https://iqunix.com/blogs/support/magi-65-user-guide",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Magi 65 / Magi 65 Pro VIA Guide & JSON Download (Official)",
+      "url": "https://iqunix.com/blogs/support/magi-65-magi-65-pro-via-guide",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Official User Guide & Software Portal",
+      "url": "https://iqunix.com/pages/user-guide-software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IQUNIX Magi65 / Magi65 Pro（QMK/VIA））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Escape": {
+      "label": "开机 / 关机或初始激活进入 2.4GHz 模式（长按 5 秒；连接 USB 线时无法关机）",
+      "shortLabel": "电源开关",
+      "description": "Fn + Esc：开机 / 关机或初始激活进入 2.4GHz 模式（长按 5 秒；连接 USB 线时无法关机）（依据：Power On/Off & Initial Activation (2.4GHz): Long-press FN + ESC for 5 seconds (cannot power off while USB cable connected) (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "system",
+      "icon": "wifi",
+      "holdSeconds": 5
+    },
+    "KeyQ": {
+      "label": "蓝牙设备 1（短按切换 / 长按 5 秒进入配对，蓝灯快闪，设备名 IQUNIX MG65 BT1）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + Q：蓝牙设备 1（短按切换 / 长按 5 秒进入配对，蓝灯快闪，设备名 IQUNIX MG65 BT1）（依据：Short press FN + Q, then long-press FN + Q for 5 seconds until blue rapid flash; select IQUNIX MG65 BT1 (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "KeyW": {
+      "label": "蓝牙设备 2（短按切换 / 长按 5 秒进入配对，蓝灯快闪）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + W：蓝牙设备 2（短按切换 / 长按 5 秒进入配对，蓝灯快闪）（依据：Short press FN + W, then long-press FN + W for 5 seconds until blue rapid flash (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "KeyE": {
+      "label": "蓝牙设备 3（短按切换 / 长按 5 秒进入配对，蓝灯快闪）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + E：蓝牙设备 3（短按切换 / 长按 5 秒进入配对，蓝灯快闪）（依据：Short press FN + E, then long-press FN + E for 5 seconds until blue rapid flash (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "KeyR": {
+      "label": "2.4GHz 无线模式（短按切换 / 长按 5 秒重新对码，紫灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + R：2.4GHz 无线模式（短按切换 / 长按 5 秒重新对码，紫灯快闪）（依据：Short press FN + R for 2.4GHz mode; short press then long-press FN + R for 5s (purple rapid flash) to re-pair (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 5
+    },
+    "KeyT": {
+      "label": "切换已配对设备 / 模式通道（官方指南与 Q/W/E/R 并列列出）",
+      "shortLabel": "切通道",
+      "description": "Fn + T：切换已配对设备 / 模式通道（官方指南与 Q/W/E/R 并列列出）（依据：Switching Between Devices: Press FN + Q / W / E / R / T to toggle between paired profiles (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Tab": {
+      "label": "切换 macOS（默认）与 Windows 系统布局（长按 5 秒）",
+      "shortLabel": "切系统",
+      "description": "Fn + Tab：切换 macOS（默认）与 Windows 系统布局（长按 5 秒）（依据：OS Switching (Mac / Windows): Long-press FN + TAB for 5 seconds (defaults to macOS) (iqunix.com / manuals.plus)）",
+      "category": "system",
+      "icon": "sliders",
+      "holdSeconds": 5
+    },
+    "KeyM": {
+      "label": "切换数字行 F1~F12 功能层与多媒体键模式",
+      "shortLabel": "F区切换",
+      "description": "Fn + M：切换数字行 F1~F12 功能层与多媒体键模式（依据：Press FN + M to toggle/enable the Function layer (F1-F12 vs multimedia controls on number row) (iqunix.com / manuals.plus)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit1": {
+      "label": "触发 F1 / 多媒体功能（数字行 1~=/0 配合 Fn 访问 F1~F12）",
+      "shortLabel": "F1功能",
+      "description": "Fn + 1：触发 F1 / 多媒体功能（数字行 1~=/0 配合 Fn 访问 F1~F12）（依据：Mac Mode: FN + Number key (e.g., FN + 1 = F1) / multimedia controls (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyB": {
+      "label": "查看电池电量（Caps Lock 下方指示灯闪烁 1~10 次代表 10%~100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（Caps Lock 下方指示灯闪烁 1~10 次代表 10%~100%）（依据：Checking Battery Level: Press FN + B (LED under Caps Lock flashes 1-10 times for 10%-100%) (iqunix.com / manuals.plus)）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "BracketLeft": {
+      "label": "侧边灯条开关 / 切换灯效（仅 Magi65 Pro）",
+      "shortLabel": "灯条灯效",
+      "description": "Fn + {：侧边灯条开关 / 切换灯效（仅 Magi65 Pro）（依据：Lighting Strip Customization (Pro Version Only): Turn Effect On/Off / Switch Effect: FN + { (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "BracketRight": {
+      "label": "侧边灯条切换颜色（仅 Magi65 Pro）",
+      "shortLabel": "灯条颜色",
+      "description": "Fn + }：侧边灯条切换颜色（仅 Magi65 Pro）（依据：Lighting Strip Customization (Pro Version Only): Switch Strip Color: FN + } (iqunix.com/blogs/support/magi-65-user-guide)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Enter": {
+      "label": "切换主键区背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Enter：切换主键区背光灯效模式（依据：FN + Enter: Switches/cycles through Backlight Effects (iqunix.com / reddit.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ShiftRight": {
+      "label": "切换主键区背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Shift：切换主键区背光颜色（依据：FN + Shift: Switch backlight colors (iqunix.com / reddit.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Space": {
+      "label": "恢复出厂 / 灯光默认设置（长按至背光闪烁）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：恢复出厂 / 灯光默认设置（长按至背光闪烁）（依据：Factory Reset Lighting Defaults: Long-hold FN + Spacebar until the backlight flashes (manuals.plus)）",
+      "category": "system",
+      "icon": "sparkles"
+    },
+    "Backslash": {
+      "label": "输入反引号 `（搭配左 Shift 即 Fn + Left Shift + \\| 输入波浪号 ~）",
+      "shortLabel": "反引号",
+      "description": "Fn + \\|：输入反引号 `（搭配左 Shift 即 Fn + Left Shift + \\| 输入波浪号 ~）（依据：Special Symbols: ` : FN + \\| ; ~ : FN + Left Shift + \\| (iqunix.com/blogs/support/magi-65-user-guide / manuals.plus)）",
+      "category": "navigation",
+      "icon": "sliders"
+    }
+  }
+}

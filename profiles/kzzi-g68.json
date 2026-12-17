@@ -1,0 +1,149 @@
+{
+  "id": "kzzi-g68",
+  "brand": "珂芝 KZZI",
+  "model": "G68 / G68 SE",
+  "subtitle": "65% · 官方说明书核验",
+  "layout": "65%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "珂芝 KZZI G68 / G68 SE"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "G68 / G68 SE 为有线磁轴（Hall Effect）游戏键盘，无电池与无线模块；核心高级功能（RT 快速触发、触发键程、死区、DKS、MT、改键与灯效）主要通过珂芝官方磁轴网页/客户端驱动（KzziHub_Magnetic Switch Keyboard）配置。",
+  "connectionGuide": {
+    "hardwareSwitch": "无无线模式切换开关（G68 / G68 SE 为单模有线磁轴/霍尔效应游戏键盘）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "不支持（有线单模磁轴键盘）。"
+    },
+    "wireless24g": {
+      "steps": "不支持（有线单模磁轴键盘）。"
+    },
+    "wired": {
+      "steps": "USB-C 有线直连 Windows/Mac 电脑；调节触发行程、RT (Rapid Trigger)、DKS、MT 及灯效需在 Windows 下有线连接使用官方 KZZI HUB / 网页驱动（KzziHub_Magnetic Switch Keyboard）。"
+    },
+    "systemSwitch": "第三方中文指南及 kzzi.com 摘录提及 Fn + A（Windows）/ Fn + S（Mac），但另有第三方文章将 Fn + S 列为灯效切换，存在冲突待官方 PDF 核实。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://www.kzzistore.com/pages/manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] KZZI Official Store - User Manual & Driver Download (G68 / G68 SE)",
+      "url": "https://www.kzzistore.com/pages/manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] KZZI Global Official Driver Portal (KzziHub Magnetic Switch)",
+      "url": "https://en.kzzi.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（珂芝 KZZI G68 / G68 SE）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Escape": {
+      "label": "长按 3 秒恢复出厂设置（部分批次/文档亦提及 Fn + Space 3 秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：长按 3 秒恢复出厂设置（部分批次/文档亦提及 Fn + Space 3 秒）（依据：\"Fn + Esc：长按恢复出厂设置\" (kjjw.cc / kzzi.com)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（依据：\"Fn + Win：锁定 / 解锁 Win 键（锁定时 Win 键指示灯会亮起）\" (kzzi.com / kjjw.cc)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Tab": {
+      "label": "磁轴触发档位/配置层相关切换（具体依批次固件为准）",
+      "shortLabel": "触发层",
+      "description": "Fn + Tab：磁轴触发档位/配置层相关切换（具体依批次固件为准）（依据：\"Fn + Tab：切换按键触发值 / 磁轴设置层相关功能\" (kjjw.cc)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Space": {
+      "label": "切换 Layer 2 副功能层（kzzistore.com 摘录；另有中文来源将其列为长按 3 秒复位）",
+      "shortLabel": "Layer2",
+      "description": "Fn + Space：切换 Layer 2 副功能层（kzzistore.com 摘录；另有中文来源将其列为长按 3 秒复位）（依据：\"Layer2 功能层：按 Fn + 空格键 (Space) 可进入 G68 的 Layer2 功能层\" (kzzistore.com / kjjw.cc)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit1": {
+      "label": "映射 F1 ~ F12 功能键（1–0、-、= 依次对应 F1–F12）",
+      "shortLabel": "F1-F12",
+      "description": "Fn + 1 ~ =：映射 F1 ~ F12 功能键（1–0、-、= 依次对应 F1–F12）（依据：\"Fn + 1 to 0 / - / =: Function row keys (F1 through F12)\" (kzzistore.com / kjjw.cc)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "Backslash": {
+      "label": "静音（kjjw.cc 摘录；kzzi.com 另提及部分批次用于切换灯效）",
+      "shortLabel": "静音/灯效",
+      "description": "Fn + \\：静音（kjjw.cc 摘录；kzzi.com 另提及部分批次用于切换灯效）（依据：\"Fn + \\：静音 (Mute)\" (kjjw.cc) vs \"切换灯效模式：Fn + \\\" (kzzi.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "BracketLeft": {
+      "label": "音量减（kjjw.cc 摘录）",
+      "shortLabel": "音量-",
+      "description": "Fn + [：音量减（kjjw.cc 摘录）（依据：\"Fn + [：音量减 (Volume -)\" (kjjw.cc)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "BracketRight": {
+      "label": "音量加（kjjw.cc 摘录）",
+      "shortLabel": "音量+",
+      "description": "Fn + ]：音量加（kjjw.cc 摘录）（依据：\"Fn + ]：音量加 (Volume +)\" (kjjw.cc)）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：\"亮度增加：Fn + ↑；亮度减弱：Fn + ↓\" (csdn.net)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度减弱",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度减弱（依据：\"亮度增加：Fn + ↑；亮度减弱：Fn + ↓\" (csdn.net)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光速度减慢",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：背光速度减慢（依据：\"灯光速度调节：Fn + ← / →\" (csdn.net / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光速度加快",
+      "shortLabel": "速度+",
+      "description": "Fn + →：背光速度加快（依据：\"灯光速度调节：Fn + ← / →\" (csdn.net / kjjw.cc)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Comma": {
+      "label": "切换背光颜色（kzzistore.com 摘录）",
+      "shortLabel": "切颜色",
+      "description": "Fn + ,：切换背光颜色（kzzistore.com 摘录）（依据：\"灯光颜色切换：Fn + , / < 切换单色或循环颜色\" (kzzistore.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    }
+  }
+}

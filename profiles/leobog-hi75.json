@@ -1,0 +1,313 @@
+{
+  "id": "leobog-hi75",
+  "brand": "LEOBOG",
+  "model": "Hi75 / Hi75C",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "LEOBOG Hi75 / Hi75C"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "型号区分：LEOBOG Hi75 标准版为单模有线（无电池/无无线），Hi75C / Hi75C Pro 为三模无线版（内置 4000mAh 电池，蓝牙连接后可在系统界面查看电量，无线下 1 分钟无操作自动休眠）（manuals.plus）。；恢复出厂：Windows 模式下长按 Fn + Esc 3 秒恢复出厂设置（manuals.plus / scribd.com）。；特殊硬件/扩展功能键：Fn + End（Home（Windows 模式））",
+  "connectionGuide": {
+    "hardwareSwitch": "标准版 LEOBOG Hi75 为纯单模有线键盘（无无线物理开关）；三模衍生版 Hi75C / Hi75C Pro 配备三模切换支持",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "仅 Hi75C / Hi75C Pro 三模版支持：Fn + 1 / 2 / 3（短按切换蓝牙通道，长按 3 秒配对）；标准版 Hi75 无蓝牙"
+    },
+    "wireless24g": {
+      "steps": "仅 Hi75C / Hi75C Pro 三模版支持：Fn + ~（2.4G 对码连接）；标准版 Hi75 无 2.4G"
+    },
+    "wired": {
+      "steps": "USB Type-C 有线直连（Hi75 标准版唯一连接方式）"
+    },
+    "systemSwitch": "Fn + Q（Android）、Fn + W（Windows）、Fn + E（Mac，手册注明初连 Mac 可长按 2 秒）、Fn + R（iOS）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://epomaker.com/cdn/shop/files/Epom_x_Leobog_Hi75_manual.pdf）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方 PDF] Epomaker x LEOBOG Hi75 Official User Manual PDF",
+      "url": "https://epomaker.com/cdn/shop/files/Epom_x_Leobog_Hi75_manual.pdf",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方 PDF] LEOBOG Official CDN - Hi75 User Manual PDF",
+      "url": "https://cdn.shopify.com/s/files/1/0840/2295/2254/files/Epomaker_x_Leobog_Hi75_manual.pdf",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Official Product Page - Hi75",
+      "url": "https://leobogtech.com/products/leobog-hi75",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] EPOMAKER LEOBOG Hi75 Wired Hot-Swappable RGB Mechanical Keyboard User Guide",
+      "url": "https://manuals.plus/epomaker/leobog-hi75-wired-hot-swappable-rgb-mechanical-keyboard-user-guide",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（LEOBOG Hi75 / Hi75C）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyQ": {
+      "label": "切换至 Android 系统模式",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 系统模式（依据：FN + Q: Android Mode — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（依据：FN + W: Windows Mode — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统模式（初次接入 Mac 时长按 2 秒）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统模式（初次接入 Mac 时长按 2 秒）（依据：FN + E: Mac Mode (Hold for 2 seconds on initial Mac plug-in) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders",
+      "holdSeconds": 2
+    },
+    "KeyR": {
+      "label": "切换至 iOS 系统模式",
+      "shortLabel": "iOS",
+      "description": "Fn + R：切换至 iOS 系统模式（依据：FN + R: iOS Mode — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按 3 秒，Windows 模式下有效）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按 3 秒，Windows 模式下有效）（依据：FN + ESC (Hold for 3s): Reset keyboard to Factory Settings (Windows mode only) — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（仅 Windows 模式）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（仅 Windows 模式）（依据：FN + WIN: Lock / Unlock the Windows key (Windows mode only) — manuals.plus / scribd.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyU": {
+      "label": "Print Screen（PrtSc，Windows 模式）",
+      "shortLabel": "截屏",
+      "description": "Fn + U：Print Screen（PrtSc，Windows 模式）（依据：FN + U: Print Screen (PrtSc) — manuals.plus / scribd.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyI": {
+      "label": "Scroll Lock（ScrLK，Windows 模式）",
+      "shortLabel": "ScrLk",
+      "description": "Fn + I：Scroll Lock（ScrLK，Windows 模式）（依据：FN + I: Scroll Lock (ScrLK) — manuals.plus / scribd.com）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "KeyO": {
+      "label": "Pause Break（Windows 模式）",
+      "shortLabel": "Pause",
+      "description": "Fn + O：Pause Break（Windows 模式）（依据：FN + O: Pause Break (Pause) — manuals.plus / scribd.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "Delete": {
+      "label": "Insert（Ins，Windows 模式）",
+      "shortLabel": "Ins",
+      "description": "Fn + Del：Insert（Ins，Windows 模式）（依据：FN + DEL: Insert (Ins) — manuals.plus / scribd.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "Backslash": {
+      "label": "循环切换 16-17 种内置 RGB 背光灯效",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：循环切换 16-17 种内置 RGB 背光灯效（依据：FN + \\|: Cycle through built-in RGB backlight animation effects (16-17 modes) — manuals.plus / scribd.com / aulastar.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "切换背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Tab：切换背光颜色（依据：FN + TAB: Switch/cycle backlight solid colors — manuals.plus / scribd.com / kjjw.cc）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Backspace": {
+      "label": "开关旋钮指示灯（部分资料亦指开关背光）",
+      "shortLabel": "旋钮灯",
+      "description": "Fn + Backspace：开关旋钮指示灯（部分资料亦指开关背光）（依据：FN + BACKSPACE: Turn the knob indicator light on or off (切换/关闭滚轮灯) — manuals.plus / scribd.com / kjjw.cc）",
+      "category": "lighting",
+      "icon": "volume-2"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：FN + ↑: Increase backlight brightness — manuals.plus / scribd.com）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：FN + ↓: Decrease backlight brightness — manuals.plus / scribd.com）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢背光动画速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢背光动画速度（依据：FN + ←: Decrease backlight animation speed — manuals.plus / scribd.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快背光动画速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快背光动画速度（依据：FN + →: Increase backlight animation speed — manuals.plus / scribd.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "主页 / 屏幕亮度减",
+      "shortLabel": "主页",
+      "description": "Fn + F1：主页 / 屏幕亮度减（依据：F1: Home Page / Screen Brightness - — manuals.plus）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F2": {
+      "label": "邮件 / 屏幕亮度加",
+      "shortLabel": "邮件",
+      "description": "Fn + F2：邮件 / 屏幕亮度加（依据：F2: Mail / Screen Brightness + — manuals.plus）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "切换窗口",
+      "shortLabel": "切窗口",
+      "description": "Fn + F3：切换窗口（依据：F3: Switch Windows — manuals.plus）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "资源管理器 / 返回桌面",
+      "shortLabel": "文件",
+      "description": "Fn + F4：资源管理器 / 返回桌面（依据：F4: Explorer / Desktop — manuals.plus）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F5": {
+      "label": "背光亮度减",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：背光亮度减（依据：F5: Brightness - — manuals.plus）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "背光亮度加",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：背光亮度加（依据：F6: Brightness + — manuals.plus）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：F7: Previous Track — manuals.plus）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播/停",
+      "description": "Fn + F8：播放 / 暂停（依据：F8: Play / Pause — manuals.plus）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：F9: Next Track — manuals.plus）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：F10: Mute — manuals.plus）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：F11: Volume - — manuals.plus）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：F12: Volume + — manuals.plus）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Backquote": {
+      "label": "2.4G 无线对码连接（仅三模版适用）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~ (仅 Hi75C/Pro 三模版)：2.4G 无线对码连接（仅三模版适用）（依据：Hi75C Pro：FN + ` (波浪键)：2.4G 无线对码连接 — manuals.plus）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Digit1": {
+      "label": "蓝牙通道 1（短按切换，长按 3 秒配对；仅三模版适用）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1 (仅 Hi75C/Pro 三模版)：蓝牙通道 1（短按切换，长按 3 秒配对；仅三模版适用）（依据：Hi75C Pro：FN + 1 / 2 / 3：蓝牙通道 1/2/3（短按切换，长按 3 秒配对）— manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道 2（短按切换，长按 3 秒配对；仅三模版适用）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2 (仅 Hi75C/Pro 三模版)：蓝牙通道 2（短按切换，长按 3 秒配对；仅三模版适用）（依据：Hi75C Pro：FN + 1 / 2 / 3：蓝牙通道 1/2/3（短按切换，长按 3 秒配对）— manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道 3（短按切换，长按 3 秒配对；仅三模版适用）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3 (仅 Hi75C/Pro 三模版)：蓝牙通道 3（短按切换，长按 3 秒配对；仅三模版适用）（依据：Hi75C Pro：FN + 1 / 2 / 3：蓝牙通道 1/2/3（短按切换，长按 3 秒配对）— manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Knob": {
+      "label": "长按 3-5 秒切换办公模式（旋钮灯常亮：旋转调音量，短按静音）与游戏模式（旋钮灯呼吸：旋转调背光亮度，短按切 17 种灯效）",
+      "shortLabel": "旋钮",
+      "description": "旋钮长按 3-5 秒 / 旋转 / 短按：长按 3-5 秒切换办公模式（旋钮灯常亮：旋转调音量，短按静音）与游戏模式（旋钮灯呼吸：旋转调背光亮度，短按切 17 种灯效）（依据：Press and hold knob 3-5 seconds to toggle Office Mode (light steady: Mute / Vol +/-) and Gaming Mode (light breathing: Toggle light effect / Brightness +/-) — manuals.plus / scribd.com）",
+      "category": "media",
+      "icon": "volume-x",
+      "holdSeconds": 3
+    }
+  }
+}

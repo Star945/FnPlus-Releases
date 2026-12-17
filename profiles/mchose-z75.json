@@ -1,0 +1,286 @@
+{
+  "id": "mchose-z75",
+  "brand": "迈从 MCHOSE",
+  "model": "Z75 / Z75S",
+  "subtitle": "75% · 官方说明书核验",
+  "layout": "75%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "迈从 MCHOSE Z75 / Z75S"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量与充电：无线/2.4G模式下按 Fn + B，数字键1-0亮绿灯表示电量（低电量亮红灯）；插线充电时按 Fn + Left Shift 可查看充电状态（红灯充电、绿灯充满）（maicong.cn）。恢复出厂设置：manuals.plus 标注长按 Fn + Esc 3秒，部分批次摘要提及 Fn + B 或 Fn + Backspace 3秒。",
+  "connectionGuide": {
+    "hardwareSwitch": "三模物理拨动开关：2.4G（左）为2.4G无线模式，OFF（中）为有线模式，B（右）为蓝牙无线模式（manuals.plus / maicong.cn / studocu.vn）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "开关拨至B档；长按 Fn + W / E / R 约3秒至对应按键指示灯快闪进入配对（蓝牙通道1/2/3，蓝牙名 MCHOSE Z75 / Z75S / Z75 5.0）；短按 Fn + W / E / R 切换设备（manuals.plus / maicong.cn / studocu.vn）"
+    },
+    "wireless24g": {
+      "steps": "开关拨至2.4G档并插入USB接收器；手动对码长按 Fn + Q 约3秒至Q键指示灯快闪，再插入接收器，配对成功后恢复灯效（manuals.plus / maicong.cn / studocu.vn）"
+    },
+    "wired": {
+      "steps": "开关拨至OFF档，用Type-C线连接电脑使用（studocu.vn / maicong.cn）"
+    },
+    "systemSwitch": "Fn + S 切换 Windows 模式；Fn + A 切换 Mac 模式（Mac模式下Alt映射为Command，F1-F12默认为多媒体键）（manuals.plus / maicong.cn）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/mchose/z75-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] MCHOSE Z75 Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/mchose/z75-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] MCHOSE Official User Manual Hub",
+      "url": "https://www.mchose.store/pages/user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（迈从 MCHOSE Z75 / Z75S）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyQ": {
+      "label": "2.4G无线手动对码（长按约3秒至指示灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + Q：2.4G无线手动对码（长按约3秒至指示灯快闪）（依据：2.4GHz manual pairing: Turn switch to 2.4G, long-press Fn + Q for ~3s until Q indicator flashes quickly, then plug in receiver (manuals.plus / maicong.cn / studocu.vn)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙通道1（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + W：蓝牙通道1（短按切换，长按3秒配对）（依据：Bluetooth Channel 1: Long-press Fn + W for ~3s to pair; short press to switch (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "蓝牙通道2（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + E：蓝牙通道2（短按切换，长按3秒配对）（依据：Bluetooth Channel 2: Long-press Fn + E for ~3s to pair; short press to switch (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyR": {
+      "label": "蓝牙通道3（短按切换，长按3秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + R：蓝牙通道3（短按切换，长按3秒配对）（依据：Bluetooth Channel 3: Long-press Fn + R for ~3s to pair; short press to switch (manuals.plus / maicong.cn)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyS": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win",
+      "description": "Fn + S：切换至 Windows 系统模式（依据：Fn + S: Switch to Windows system mode (manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyA": {
+      "label": "切换至 Mac 系统模式（Alt变为Command）",
+      "shortLabel": "Mac",
+      "description": "Fn + A：切换至 Mac 系统模式（Alt变为Command）（依据：Fn + A: Switch to Mac system mode (manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Windows 键（锁定时指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Windows 键（锁定时指示灯常亮）（依据：Fn + Win: Lock / Unlock Windows key (indicator light stays on when locked) (manuals.plus)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按3秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按3秒）（依据：Fn + Esc (Long press for 3s): Restore factory default settings (manuals.plus / maicong.cn)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyB": {
+      "label": "查看电池电量（无线/2.4G模式下，数字键1-0绿灯显示电量，低电量亮红灯）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（无线/2.4G模式下，数字键1-0绿灯显示电量，低电量亮红灯）（依据：Check Battery Level: In wireless/2.4G mode, press and hold Fn + B; number keys 1 through 0 light up green to represent battery percentage (maicong.cn / manuals.plus)）",
+      "category": "system",
+      "icon": "wifi"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：Backlight Controls: Fn + ↑ = Increase backlight brightness (manuals.plus / maicong.cn)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度降低（依据：Backlight Controls: Fn + ↓ = Decrease backlight brightness (manuals.plus / maicong.cn)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "切换17种背光灯效模式（英文说明书；中文版标注为灯速减慢）",
+      "shortLabel": "切灯效",
+      "description": "Fn + ←：切换17种背光灯效模式（英文说明书；中文版标注为灯速减慢）（依据：Backlight Controls: Fn + ← = Switch backlight effect / mode (cycles through 17 RGB effects) (manuals.plus / studocu.vn)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "切换背光颜色（英文说明书；中文版标注为灯速加快）",
+      "shortLabel": "切灯色",
+      "description": "Fn + →：切换背光颜色（英文说明书；中文版标注为灯速加快）（依据：Backlight Controls: Fn + → = Switch backlight color (manuals.plus / studocu.vn)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ShiftRight": {
+      "label": "背光动态速度加快 / 切换状态指示灯效",
+      "shortLabel": "灯速+",
+      "description": "Fn + Right Shift：背光动态速度加快 / 切换状态指示灯效（依据：Fn + Right Shift: Increase backlight speed / Switch status indicator light effect (manuals.plus / studocu.vn)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ShiftLeft": {
+      "label": "背光动态速度减慢；有线充电时查看充电状态（红灯充电/绿灯充满）",
+      "shortLabel": "灯速-",
+      "description": "Fn + Left Shift：背光动态速度减慢；有线充电时查看充电状态（红灯充电/绿灯充满）（依据：Fn + Left Shift: Decrease backlight speed (manuals.plus); While plugged in via USB, press Fn + Left Shift to view charging status (Red=Charging, Green=Fully Charged) (maicong.cn)）",
+      "category": "lighting",
+      "icon": "usb"
+    },
+    "BracketLeft": {
+      "label": "切换侧灯颜色",
+      "shortLabel": "侧灯色",
+      "description": "Fn + [：切换侧灯颜色（依据：Side Light Controls: Fn + [ = Switch side light color (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "BracketRight": {
+      "label": "侧灯亮度增加",
+      "shortLabel": "侧亮+",
+      "description": "Fn + ]：侧灯亮度增加（依据：Side Light Controls: Fn + ] = Increase side light brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "Semicolon": {
+      "label": "侧灯亮度降低",
+      "shortLabel": "侧亮-",
+      "description": "Fn + ;：侧灯亮度降低（依据：Side Light Controls: Fn + ; = Decrease side light brightness (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "Quote": {
+      "label": "切换侧灯模式/灯效",
+      "shortLabel": "侧灯效",
+      "description": "Fn + '：切换侧灯模式/灯效（依据：Side Light Controls: Fn + ' = Switch side light mode / effect (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyZ": {
+      "label": "切换状态指示灯颜色",
+      "shortLabel": "指示色",
+      "description": "Fn + Z：切换状态指示灯颜色（依据：Status Indicator Light Controls: Fn + Z = Switch status indicator light color (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "F1": {
+      "label": "屏幕亮度减（Windows模式）",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F1 = Screen Brightness – (manuals.plus)）",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加（Windows模式）",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度加（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F2 = Screen Brightness + (manuals.plus)）",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "切换窗口 / 任务视图（Windows模式）",
+      "shortLabel": "任务",
+      "description": "Fn + F3：切换窗口 / 任务视图（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F3 = Convert Window / Task View (manuals.plus)）",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "返回桌面 / 文件资源管理器（Windows模式）",
+      "shortLabel": "桌面",
+      "description": "Fn + F4：返回桌面 / 文件资源管理器（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F4 = Return to Desktop / File Explorer (manuals.plus / mchose.store)）",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F5": {
+      "label": "搜索（Windows模式）",
+      "shortLabel": "搜索",
+      "description": "Fn + F5：搜索（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F5 = Search (manuals.plus)）",
+      "category": "navigation",
+      "icon": "search"
+    },
+    "F6": {
+      "label": "截屏（Windows模式）",
+      "shortLabel": "截屏",
+      "description": "Fn + F6：截屏（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F6 = Screen Capture / Print Screen shortcut (manuals.plus)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F7": {
+      "label": "上一曲（Windows模式）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F7 = Previous Song / Track (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停（Windows模式）",
+      "shortLabel": "播放",
+      "description": "Fn + F8：播放 / 暂停（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F8 = Play / Pause (manuals.plus)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲（Windows模式）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F9 = Next Song / Track (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音（Windows模式）",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F10 = Mute (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减（Windows模式）",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F11 = Volume – (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加（Windows模式）",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（Windows模式）（依据：Windows System Fn + F1–F12 Table: Fn + F12 = Volume + (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

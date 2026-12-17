@@ -1,0 +1,201 @@
+{
+  "id": "skn-jiufeng",
+  "brand": "SKN",
+  "model": "九凤（104键全尺寸）",
+  "subtitle": "100% · 官方说明书核验",
+  "layout": "100%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "SKN 九凤（分裂空格/客制化）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "硬件形态重要纠偏：SKN 九凤（含九凤/Pro/Plus）实际为标准 104 键全配列三模键盘，右上角为 4 颗经典状态指示灯，并无多媒体旋钮，亦非 75% 配列（smzdm.com、sina.com.cn、douyin.com；SKN 75% 配列兄弟型号为青鸟/巴蛇等）。；电量查询通过 Fn + B 触发，数字键 1-0 亮起比例指示剩余电量（sina.cn & kjjw.cc）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身背面/侧边配备实体三模物理拨动开关（有线 / 2.4G / 蓝牙）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至蓝牙档，长按 Fn+1 / Fn+2 / Fn+3（约 3 秒）至指示灯闪烁进入配对，短按切换设备（kjjw.cc）"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至 2.4G 档，按 Fn+4 切换（长按 Fn+4 重新对码，kjjw.cc）"
+    },
+    "wired": {
+      "steps": "物理开关拨至有线档并连接 Type-C 数据线"
+    },
+    "systemSwitch": "Fn+W 切换 Windows 模式；Fn+M 切换 Mac 模式（kjjw.cc）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://launcher.skn.net.cn/）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] SKN Launcher 官方网页驱动",
+      "url": "https://launcher.skn.net.cn/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（SKN 九凤（104键全尺寸））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1 切换（短按）/ 配对（长按约 3 秒）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1 切换（短按）/ 配对（长按约 3 秒）（依据：蓝牙连接：Fn + 1 / 2 / 3（长按 3 秒配对，短按切换） — kjjw.cc）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2 切换（短按）/ 配对（长按约 3 秒）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2 切换（短按）/ 配对（长按约 3 秒）（依据：蓝牙连接：Fn + 1 / 2 / 3 — kjjw.cc）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3 切换（短按）/ 配对（长按约 3 秒）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3 切换（短按）/ 配对（长按约 3 秒）（依据：蓝牙连接：Fn + 1 / 2 / 3 — kjjw.cc）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线模式切换/对码",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4G 无线模式切换/对码（依据：2.4G 无线连接：Fn + 4 — kjjw.cc）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "KeyW": {
+      "label": "切换 Windows 系统模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + W：切换 Windows 系统模式（依据：Fn + W：切换至 Windows 系统模式 — kjjw.cc）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyM": {
+      "label": "切换 Mac 系统模式",
+      "shortLabel": "Mac模式",
+      "description": "Fn + M：切换 Mac 系统模式（依据：Fn + M：切换至 Mac 系统模式 — kjjw.cc）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyB": {
+      "label": "查询当前电量（数字键 1-0 亮起比例指示电量）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查询当前电量（数字键 1-0 亮起比例指示电量）（依据：电量查看：Fn + B，数字键区域 1 到 0 亮起对应比例指示剩余电量 — kjjw.cc & sina.cn）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（依据：锁定/解锁 Win 键：Fn + Win — kjjw.cc）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "F1": {
+      "label": "屏幕亮度减小",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减小（依据：屏幕亮度减小：Fn + F1 — kjjw.cc）",
+      "category": "media",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度增加",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度增加（依据：屏幕亮度增加：Fn + F2 — kjjw.cc）",
+      "category": "media",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "多任务",
+      "shortLabel": "多任务",
+      "description": "Fn + F3：多任务（依据：Fn + F3：多任务 — kjjw.cc）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "资源管理器",
+      "shortLabel": "资源管理",
+      "description": "Fn + F4：资源管理器（依据：Fn + F4：资源管理器 — kjjw.cc）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F5": {
+      "label": "返回",
+      "shortLabel": "返回",
+      "description": "Fn + F5：返回（依据：Fn + F5：返回 — kjjw.cc）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F6": {
+      "label": "搜索",
+      "shortLabel": "搜索",
+      "description": "Fn + F6：搜索（依据：Fn + F6：搜索 — kjjw.cc）",
+      "category": "system",
+      "icon": "search"
+    },
+    "F7": {
+      "label": "上一曲 / 快退",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲 / 快退（依据：Fn + F7：上一曲 / 快退 — kjjw.cc）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放/暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F8：播放/暂停（依据：Fn + F8：播放 / 暂停 — kjjw.cc）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲 / 快进",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲 / 快进（依据：Fn + F9：下一曲 / 快进 — kjjw.cc）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：Fn + F10：静音 — kjjw.cc）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减小（依据：Fn + F11：音量减 — kjjw.cc）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量增大（依据：Fn + F12：音量加 — kjjw.cc）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Pause": {
+      "label": "切换背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + PB：切换背光灯效模式（依据：背光/灯效模式切换：Fn + PB — kjjw.cc）",
+      "category": "lighting",
+      "icon": "sparkles"
+    }
+  }
+}

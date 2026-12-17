@@ -1,0 +1,233 @@
+{
+  "id": "rk-m75",
+  "brand": "RK (Royal Kludge)",
+  "model": "M75（OLED+旋钮）",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "RK (Royal Kludge) M75（OLED+旋钮）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量与充电：内置 OLED 屏直接实时显示剩余电量百分比、充电状态、连接模式与 WIN/MAC 状态；建议首次使用前以 5V/1A 充电。早期 M75 为 RK 闭源驱动（非 QMK/VIA）。",
+  "connectionGuide": {
+    "hardwareSwitch": "模式切换主要通过机身 OLED 屏幕与可按压侧边旋钮完成（短按旋钮呼出 Wired / 2.4G / BT1 / BT2 / BT3 菜单，旋转选择，短按确认）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "短按旋钮打开模式菜单 -> 旋转选中 BT1 / BT2 / BT3 -> 长按旋钮至 OLED 显示 \"BT Pairing\" -> 在设备端搜索并连接 \"RK-M75\"。"
+    },
+    "wireless24g": {
+      "steps": "短按旋钮打开菜单 -> 旋转选中 2.4G -> 插上接收器即连（出厂已对码）；如需重新对码，长按旋钮至屏幕显示 \"2.4G Pairing\" 后插入接收器。"
+    },
+    "wired": {
+      "steps": "连接 USB-C 数据线，并通过旋钮在 OLED 菜单中切换至 Wired 模式（充电额定 5V/1A）。"
+    },
+    "systemSwitch": "Fn + A 切换至 Windows 模式；Fn + S 切换至 Mac 模式（当前 OS 模式同步显示在 OLED 屏幕上）。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/rk-royal-kludge/m75-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] RK ROYAL KLUDGE M75 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/rk-royal-kludge/m75-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] RK Gaming Store Support & Software Center",
+      "url": "https://rkgamingstore.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（RK (Royal Kludge) M75（OLED+旋钮））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyA": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换至 Windows 系统模式（依据：\"Fn + A: Switch to Windows system mode (The OLED screen will indicate Windows layout)\" (manuals.plus M75 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 Mac 系统模式",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换至 Mac 系统模式（依据：\"Fn + S: Switch to Mac system mode (The OLED screen will indicate Mac layout)\" (manuals.plus M75 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（依据：\"Windows Lock: Press Fn + Win to lock/unlock the Windows key\" (manuals.plus M75 manual)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Space": {
+      "label": "长按约 3 秒恢复出厂设置",
+      "shortLabel": "重置",
+      "description": "Fn + Space：长按约 3 秒恢复出厂设置（依据：\"Fn + Spacebar: Hold down for ~3 seconds to Restore Factory Settings (Reset)\" (manuals.plus M75 manual)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "Backslash": {
+      "label": "切换背光灯效模式（循环动态 RGB 模式）",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换背光灯效模式（循环动态 RGB 模式）（依据：\"Fn + \\|: Switch Backlight Mode (cycles through dynamic RGB patterns)\" (manuals.plus M75 manual)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Enter": {
+      "label": "切换背光颜色（仅 RGB 版）",
+      "shortLabel": "切颜色",
+      "description": "Fn + Enter：切换背光颜色（仅 RGB 版）（依据：\"Fn + Enter: Switch Backlight Color (RGB version only)\" (manuals.plus M75 manual)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：\"Fn + ↑: Backlight Brightness + (Increase)\" (manuals.plus M75 manual)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度减弱",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度减弱（依据：\"Fn + ↓: Backlight Brightness - (Decrease)\" (manuals.plus M75 manual)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光速度减慢",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：背光速度减慢（依据：\"Fn + ←: Backlight Speed - (Slower)\" (manuals.plus M75 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "背光速度加快",
+      "shortLabel": "速度+",
+      "description": "Fn + →：背光速度加快（依据：\"Fn + →: Backlight Speed + (Faster)\" (manuals.plus M75 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Delete": {
+      "label": "ScrLk 滚动锁定",
+      "shortLabel": "ScrLk",
+      "description": "Fn + Del：ScrLk 滚动锁定（依据：\"Fn + Del: ScrLk\" (manuals.plus / gzhls.at M75 manual)）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "PageDown": {
+      "label": "End",
+      "shortLabel": "End",
+      "description": "Fn + PgDn：End（依据：\"Fn + PgDn: End\" (manuals.plus / gzhls.at M75 manual)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F1": {
+      "label": "Win：我的电脑；Mac：屏幕亮度减",
+      "shortLabel": "电脑/亮-",
+      "description": "Fn + F1：Win：我的电脑；Mac：屏幕亮度减（依据：\"Win: Fn + F1: Computer; Mac: Fn + F1: Screen Brightness -\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "Win：浏览器；Mac：屏幕亮度加",
+      "shortLabel": "网页/亮+",
+      "description": "Fn + F2：Win：浏览器；Mac：屏幕亮度加（依据：\"Win: Fn + F2: Browser; Mac: Fn + F2: Screen Brightness +\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "Win：邮箱",
+      "shortLabel": "邮箱",
+      "description": "Fn + F3：Win：邮箱（依据：\"Win: Fn + F3: Mail / Mailbox\" (manuals.plus M75 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F4": {
+      "label": "Win：计算器",
+      "shortLabel": "计算器",
+      "description": "Fn + F4：Win：计算器（依据：\"Win: Fn + F4: Calculator\" (manuals.plus M75 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "Win：媒体播放器",
+      "shortLabel": "播放器",
+      "description": "Fn + F5：Win：媒体播放器（依据：\"Win: Fn + F5: Media Player / Player\" (manuals.plus M75 manual)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F6": {
+      "label": "Win：停止；Mac：键盘背光亮度减",
+      "shortLabel": "停止/灯-",
+      "description": "Fn + F6：Win：停止；Mac：键盘背光亮度减（依据：\"Win: Fn + F6: Stop; Mac: Fn + F6: Keyboard Backlight Brightness -\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "sparkles"
+    },
+    "F7": {
+      "label": "Win：上一曲；Mac：键盘背光亮度加",
+      "shortLabel": "上曲/灯+",
+      "description": "Fn + F7：Win：上一曲；Mac：键盘背光亮度加（依据：\"Win: Fn + F7: Last Song; Mac: Fn + F7: Keyboard Backlight Brightness +\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "Win：播放/暂停；Mac：上一曲",
+      "shortLabel": "暂停/上曲",
+      "description": "Fn + F8：Win：播放/暂停；Mac：上一曲（依据：\"Win: Fn + F8: Play / Pause; Mac: Fn + F8: Last Song\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F9": {
+      "label": "Win：下一曲；Mac：播放/暂停",
+      "shortLabel": "下曲/暂停",
+      "description": "Fn + F9：Win：下一曲；Mac：播放/暂停（依据：\"Win: Fn + F9: Next Song; Mac: Fn + F9: Play / Pause\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "Win：静音；Mac：下一曲",
+      "shortLabel": "静音/下曲",
+      "description": "Fn + F10：Win：静音；Mac：下一曲（依据：\"Win: Fn + F10: Mute; Mac: Fn + F10: Next Song\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "Win：音量减；Mac：静音",
+      "shortLabel": "音-/静音",
+      "description": "Fn + F11：Win：音量减；Mac：静音（依据：\"Win: Fn + F11: Volume -; Mac: Fn + F11: Mute\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F12": {
+      "label": "Win：音量加；Mac：音量减（摘录注：Mac 音量+位置因固件而异）",
+      "shortLabel": "音+/音-",
+      "description": "Fn + F12：Win：音量加；Mac：音量减（摘录注：Mac 音量+位置因固件而异）（依据：\"Win: Fn + F12: Volume +; Mac: Fn + F12: Volume -\" (manuals.plus / media-amazon.com M75 manual)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "Knob": {
+      "label": "主界面旋转调音量；短按打开连接模式菜单（Wired/2.4G/BT1-3），旋转选择，短按确认，选中无线项长按进入配对",
+      "shortLabel": "模式旋钮",
+      "description": "Knob（OLED 联动旋钮）：主界面旋转调音量；短按打开连接模式菜单（Wired/2.4G/BT1-3），旋转选择，短按确认，选中无线项长按进入配对（依据：\"Short press the knob to bring up the mode-switching interface on the OLED screen; Rotate to scroll (Wired, 2.4G, BT1, BT2, BT3); Long press on BT/2.4G to enter pairing; From home screen rotating adjusts volume\" (manuals.plus M75 manual)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "id": "hhkb-pro",
+  "brand": "HHKB",
+  "model": "Professional Hybrid / Classic",
+  "subtitle": "经典静电容 60 键 · 钻石方向键",
+  "layout": "hhkb",
+  "hasKnob": false,
+  "$schema": "./schema/keyboard-profile.schema.json",
+  "protocol": "static",
+  "match": {
+    "vid": [
+      "0x04FE"
+    ],
+    "pid": [
+      "0x0020",
+      "0x0021"
+    ],
+    "productNames": [
+      "HHKB-Hybrid",
+      "HHKB Professional",
+      "HHKB-Classic"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "HHKB 最经典的钻石方向键位于 [ ; ' /（上左下右），Hybrid 型号通过 Fn + Ctrl + 1~4 切换蓝牙设备。",
+  "connectionGuide": {
+    "hardwareSwitch": "背面右上角电源键：长按 2 秒开机（蓝灯亮）/ 长按关机；背面 6 位 DIP 开关可调系统布局",
+    "bluetooth": {
+      "channels": 4,
+      "pairShortcut": "先按 Fn + Q，再按 Fn + Ctrl + 1~4",
+      "switchShortcut": "Fn + Ctrl + 1 / 2 / 3 / 4",
+      "steps": "开机后按 Fn+Q 进入配对等待（蓝灯快闪），再按 Fn+Ctrl+1~4 指定通道并在电脑输入屏幕配对码回车；日常按 Fn+Ctrl+1~4 秒切 4 台设备。"
+    },
+    "wired": {
+      "shortcut": "Fn + Ctrl + 0",
+      "steps": "插入 USB-C 数据线后按 Fn+Ctrl+0 切换为 USB 有线模式（Classic 版本为纯有线，插线即用）。"
+    },
+    "systemSwitch": "通过背面 DIP 开关切换（SW1=OFF, SW2=ON 为 Mac 模式；SW1=OFF, SW2=OFF 为 Win 模式），拨动后需重新上电生效。"
+  },
+  "author": "FnPlus Core",
+  "verified": true,
+  "fnLayer": {
+    "Digit1": {
+      "label": "F1 / 蓝牙设备 1 (加Ctrl)",
+      "shortLabel": "F1/BT1",
+      "description": "Fn+1 = F1；Fn+Ctrl+1 = 切换蓝牙设备 1",
+      "category": "function"
+    },
+    "Digit2": {
+      "label": "F2 / 蓝牙设备 2 (加Ctrl)",
+      "shortLabel": "F2/BT2",
+      "description": "Fn+2 = F2；Fn+Ctrl+2 = 切换蓝牙设备 2",
+      "category": "function"
+    },
+    "Digit3": {
+      "label": "F3 / 蓝牙设备 3 (加Ctrl)",
+      "shortLabel": "F3/BT3",
+      "description": "Fn+3 = F3；Fn+Ctrl+3 = 切换蓝牙设备 3",
+      "category": "function"
+    },
+    "Digit4": {
+      "label": "F4 / 蓝牙设备 4 (加Ctrl)",
+      "shortLabel": "F4/BT4",
+      "description": "Fn+4 = F4；Fn+Ctrl+4 = 切换蓝牙设备 4",
+      "category": "function"
+    },
+    "Digit5": {
+      "label": "F5",
+      "shortLabel": "F5",
+      "category": "function"
+    },
+    "Digit6": {
+      "label": "F6",
+      "shortLabel": "F6",
+      "category": "function"
+    },
+    "Digit7": {
+      "label": "F7",
+      "shortLabel": "F7",
+      "category": "function"
+    },
+    "Digit8": {
+      "label": "F8",
+      "shortLabel": "F8",
+      "category": "function"
+    },
+    "Digit9": {
+      "label": "F9",
+      "shortLabel": "F9",
+      "category": "function"
+    },
+    "Digit0": {
+      "label": "F10 / USB 有线模式 (加Ctrl)",
+      "shortLabel": "F10/USB",
+      "description": "Fn+0 = F10；Fn+Ctrl+0 = 切换 USB 有线连接",
+      "category": "wireless",
+      "icon": "usb"
+    },
+    "Minus": {
+      "label": "F11",
+      "shortLabel": "F11",
+      "category": "function"
+    },
+    "Equal": {
+      "label": "F12",
+      "shortLabel": "F12",
+      "category": "function"
+    },
+    "Backslash": {
+      "label": "Insert",
+      "shortLabel": "Ins",
+      "category": "navigation"
+    },
+    "Backquote": {
+      "label": "Delete",
+      "shortLabel": "Del",
+      "category": "navigation",
+      "icon": "delete"
+    },
+    "Tab": {
+      "label": "Caps Lock 大小写锁定",
+      "shortLabel": "CapsLk",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyQ": {
+      "label": "蓝牙配对模式 (Fn+Q)",
+      "shortLabel": "BT配对",
+      "description": "Hybrid 版本进入蓝牙搜索配对状态",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "KeyI": {
+      "label": "Print Screen 截屏",
+      "shortLabel": "PrtSc",
+      "category": "navigation",
+      "icon": "camera"
+    },
+    "KeyO": {
+      "label": "Scroll Lock",
+      "shortLabel": "ScrLk",
+      "category": "navigation"
+    },
+    "KeyP": {
+      "label": "Pause / Break",
+      "shortLabel": "Pause",
+      "category": "navigation"
+    },
+    "BracketLeft": {
+      "label": "方向键 上 ↑",
+      "shortLabel": "↑ 上",
+      "category": "navigation",
+      "icon": "arrow-up"
+    },
+    "Semicolon": {
+      "label": "方向键 左 ←",
+      "shortLabel": "← 左",
+      "category": "navigation",
+      "icon": "arrow-left"
+    },
+    "Quote": {
+      "label": "方向键 右 →",
+      "shortLabel": "→ 右",
+      "category": "navigation",
+      "icon": "arrow-right"
+    },
+    "Slash": {
+      "label": "方向键 下 ↓",
+      "shortLabel": "↓ 下",
+      "category": "navigation",
+      "icon": "arrow-down"
+    },
+    "KeyK": {
+      "label": "Home 行首",
+      "shortLabel": "Home",
+      "category": "navigation",
+      "icon": "home"
+    },
+    "KeyL": {
+      "label": "Page Up 上一页",
+      "shortLabel": "PgUp",
+      "category": "navigation",
+      "icon": "page-up"
+    },
+    "Comma": {
+      "label": "End 行尾",
+      "shortLabel": "End",
+      "category": "navigation",
+      "icon": "end"
+    },
+    "Period": {
+      "label": "Page Down 下一页",
+      "shortLabel": "PgDn",
+      "category": "navigation",
+      "icon": "page-down"
+    },
+    "KeyA": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "KeyS": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "KeyD": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "KeyF": {
+      "label": "弹出光驱 / 休眠",
+      "shortLabel": "Eject",
+      "category": "system"
+    },
+    "KeyZ": {
+      "label": "蓝牙断开 / 休眠",
+      "shortLabel": "休眠",
+      "category": "wireless",
+      "icon": "zap"
+    }
+  },
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据 PFU HHKB Professional Hybrid / Classic 官方说明书核验。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "PFU HHKB Professional Hybrid / Classic Official User Guide",
+      "url": "https://happyhackingkb.com/manual/hybrid/",
+      "verifiedAt": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "nuphy-air75-v2",
+  "brand": "NuPhy",
+  "model": "Air75 V2",
+  "subtitle": "75% 84键无旋钮矮轴 · 2.4G / 蓝牙 / 有线 QMK VIA",
+  "layout": "75%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x19F5"
+    ],
+    "pid": [
+      "0x3246"
+    ],
+    "productNames": [
+      "NuPhy Air75 V2"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "支持蓝牙 3 通道 + 2.4GHz 无线 + 有线三模，支持通过 VIA 实时读取自定义 Fn 层。",
+  "connectionGuide": {
+    "hardwareSwitch": "顶部左上方双拨动开关：模式（Wired 有线 / Wireless 无线 / OFF）+ 系统（Mac / Win）",
+    "bluetooth": {
+      "channels": 3,
+      "pairShortcut": "长按 Fn + 1 / 2 / 3 (3秒)",
+      "switchShortcut": "短按 Fn + 1 / 2 / 3",
+      "steps": "顶部开关拨至无线档，长按 Fn+1/2/3 约 3 秒待左侧灯条蓝灯快闪进入配对（搜索 NuPhy Air75 V2）；短按 Fn+1/2/3 切换 3 台设备。"
+    },
+    "wireless24g": {
+      "shortcut": "短按 Fn + 4（长按 3秒重新对码）",
+      "steps": "无线档位下短按 Fn+4 并插入 2.4G 接收器自动回连；如需重新对码，长按 Fn+4 约 3 秒至左侧灯条绿灯快闪后重新插入接收器。"
+    },
+    "wired": {
+      "shortcut": "顶部开关拨至 Wired",
+      "steps": "拨至 Wired 档位并插入 USB-C 数据线即可使用有线模式与 VIA 实时同步。"
+    },
+    "systemSwitch": "直接拨动顶部 Mac / Win 实体开关切换系统布局；按 Fn + \\\\ 查看左侧电量灯条。"
+  },
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 nuphy-src/qmk_firmware (keyboards/nuphy/air75_v2/ansi/keymaps/via/keymap.c, sha256:e0eb517184aea045)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "nuphy-src/qmk_firmware — keyboards/nuphy/air75_v2/ansi/keymaps/via/keymap.c",
+      "url": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/air75_v2/ansi/keymaps/via/keymap.c",
+      "sha256": "e0eb517184aea045",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "nuphy-src/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/air75_v2/ansi/keyboard.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "屏幕亮度减",
+      "shortLabel": "屏暗",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加",
+      "shortLabel": "屏亮",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量减",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量增",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Digit1": {
+      "label": "蓝牙通道 1（长按配对）",
+      "shortLabel": "BT 1",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道 2（长按配对）",
+      "shortLabel": "BT 2",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道 3（长按配对）",
+      "shortLabel": "BT 3",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线模式（长按对码）",
+      "shortLabel": "2.4G",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "BracketLeft": {
+      "label": "恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "BracketRight": {
+      "label": "开关自动休眠模式",
+      "shortLabel": "休眠开关",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "Backslash": {
+      "label": "查询剩余电量",
+      "shortLabel": "查电量",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "Comma": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Period": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowLeft": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowRight": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    }
+  }
+}

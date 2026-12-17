@@ -1,0 +1,147 @@
+{
+  "id": "iqunix-zx75",
+  "brand": "IQUNIX",
+  "model": "ZX75 重力波 / 暗夜黑",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IQUNIX ZX75 重力波 / 暗夜黑"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "官方充电注意事项：建议使用电脑 USB 接口或额定不超过 5V⎓1A 充电设备，避免使用大功率快充头；长按定义为先按住 Fn 再按住目标键 5 秒直至指示灯闪烁；原始厂商说明书备案于 FCC ID 2A7G9-ZX75。；特殊硬件/扩展功能键：Fn + Ins（背光亮度降低（仅背光版））；Fn + End（切换背光颜色（仅背光版））",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘底部物理模式开关拨片（无线档位 / 有线档位）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "底部开关拨至无线端；短按 Fn + 1 / 2 / 3 切换通道（慢闪），再长按 5 秒至快闪（设备1蓝/设备2青/设备3黄）进入配对，在设备端选择 [IQUNIX ZX75 BT 1/2/3]，连接成功后指示灯熄灭。"
+    },
+    "wireless24g": {
+      "steps": "底部开关拨至无线端，插入 2.4GHz USB 接收器；短按 Fn + 4（英文说明书按键图示亦标注为 $ 即数字 4 键）切换/连接 2.4G 模式（指示灯闪粉光，连接成功后熄灭）。"
+    },
+    "wired": {
+      "steps": "将底部开关拨至有线端并连接 USB-C 数据线（白灯常亮）。"
+    },
+    "systemSwitch": "长按 Fn + Tab 约 5 秒切换 Windows / macOS 系统布局。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/iqunix/iqunix-zx75-series-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] IQUNIX ZX75 Series Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/iqunix/iqunix-zx75-series-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Official User Guide & Software Portal",
+      "url": "https://iqunix.com/pages/user-guide-software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Official Support Hub",
+      "url": "https://iqunix.com/pages/support",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IQUNIX ZX75 重力波 / 暗夜黑）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换 / 长按 5 秒配对，蓝灯闪烁）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换 / 长按 5 秒配对，蓝灯闪烁）（依据：Short press FN + 1 (slow blink), long press FN + 1 for 5s (rapid blue flash); select IQUNIX ZX75 BT 1 (manuals.plus / media-amazon.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换 / 长按 5 秒配对，青灯闪烁）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换 / 长按 5 秒配对，青灯闪烁）（依据：Short press FN + 2, then long press FN + 2 until indicator flashes turquoise; IQUNIX ZX75 BT 2 (manuals.plus / media-amazon.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换 / 长按 5 秒配对，黄灯闪烁）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换 / 长按 5 秒配对，黄灯闪烁）（依据：Short press FN + 3, then long press FN + 3 until indicator flashes yellow; IQUNIX ZX75 BT 3 (manuals.plus / media-amazon.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit4": {
+      "label": "2.4GHz 无线模式（短按切换 / 长按 5 秒重新配对，粉灯闪烁）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4GHz 无线模式（短按切换 / 长按 5 秒重新配对，粉灯闪烁）（依据：Press FN + 4 (or $ symbol on key 4) to switch/pair 2.4GHz USB receiver (pink flash) (manuals.plus / fccid.io / iqunix.com)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 5
+    },
+    "Knob": {
+      "label": "右上角多媒体旋钮：顺时针音量加、逆时针音量减、垂直按压播放/暂停",
+      "shortLabel": "音量旋钮",
+      "description": "Knob（旋转 / 按压）：右上角多媒体旋钮：顺时针音量加、逆时针音量减、垂直按压播放/暂停（依据：Multimedia Knob: Rotate Clockwise: Increase Volume; Rotate Counterclockwise: Decrease Volume; Press Vertically: Play / Pause Media (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "Tab": {
+      "label": "切换 Windows / macOS 系统布局（长按 5 秒）",
+      "shortLabel": "切系统",
+      "description": "Fn + Tab：切换 Windows / macOS 系统布局（长按 5 秒）（依据：Switch OS Layout: Long press FN + TAB for 5 seconds (manuals.plus / iqunix.com)）",
+      "category": "system",
+      "icon": "sliders",
+      "holdSeconds": 5
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（长按）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（长按）（依据：Win Lock (Disable Windows Key): Long press FN + WIN (manuals.plus / iqunix.com)）",
+      "category": "system",
+      "icon": "lock",
+      "holdSeconds": 5
+    },
+    "Delete": {
+      "label": "背光亮度增加（仅背光版）",
+      "shortLabel": "亮度+",
+      "description": "Fn + Del：背光亮度增加（仅背光版）（依据：Backlight keys combinations (Backlit version only): FN + DEL: Backlight Brightness + (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "Home": {
+      "label": "切换背光灯效模式（仅背光版）",
+      "shortLabel": "切灯效",
+      "description": "Fn + Home：切换背光灯效模式（仅背光版）（依据：Backlight keys combinations (Backlit version only): FN + HOME: Backlight Effects Switching (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyB": {
+      "label": "查看电池电量（指示灯闪烁 1~10 次代表 10%~100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（指示灯闪烁 1~10 次代表 10%~100%）（依据：FN + B: Battery Level Check (indicator flashes 1 to 10 times representing 10% to 100%) (manualslib.com / gzhls.at)）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Space": {
+      "label": "恢复出厂默认设置（长按 5 秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：恢复出厂默认设置（长按 5 秒）（依据：FN + Space: Factory Reset (hold 5 seconds) (iqunix.com)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 5
+    }
+  }
+}

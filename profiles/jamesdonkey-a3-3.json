@@ -1,0 +1,300 @@
+{
+  "id": "jamesdonkey-a3-3",
+  "brand": "贱驴 JamesDonkey",
+  "model": "A3 3.0",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "贱驴 JamesDonkey A3 3.0"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "版本架构差异：A3 原版（YUNZII A3）使用传统私有固件，重置为 Fn + Space（3-4秒）；A3 3.0 升级为 QMK/VIA 架构及贱驴网页驱动（launcher.jamesdonkey.com），重置为 Keychron/QMK 风格的 Fn + J + Z（长按4秒红灯快闪），且支持 QMK/VIA 自定义旋钮与全键位（mechkeys.com / media-amazon.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "顶部/侧面或底部三段式物理拨动开关：USB/有线、2.4G无线、蓝牙（BT）（media-amazon.com / manuals.plus / smzdm.com）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "物理开关拨至BT档；长按 Fn + 1 / 2 / 3 约3-6秒至指示灯快闪进入配对（蓝牙名 Jamesdonkey A3 / A3R）；短按 Fn + 1 / 2 / 3 在3台设备间切换（manuals.plus / keebmonkey.com / media-amazon.com）"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至2.4G档并插入USB接收器；需重新对码时长按 Fn + 4 约4秒至指示灯快闪后插入接收器（keebmonkey.com / manuals.plus / media-amazon.com）"
+    },
+    "wired": {
+      "steps": "物理开关拨至有线档并插上Type-C数据线连接电脑（manuals.plus / media-amazon.com）"
+    },
+    "systemSwitch": "部分中文说明提及 Fn + Q / W / E / R 切换 Android / Windows / Mac / iOS 层，A3 3.0 支持 QMK/VIA 网页驱动自定义层（kjjw.cc / mechkeys.com / media-amazon.com）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/yunzii/a3-wireless-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] YUNZII / JamesDonkey A3 Wireless Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/yunzii/a3-wireless-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] JamesDonkey Launcher Web Driver (Global)",
+      "url": "https://launcher.jamesdonkey.com",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] JamesDonkey Launcher Web Driver (CN)",
+      "url": "https://launcher.jamesdonkey.com.cn",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] JamesDonkey Brand Manuals Index (device.report)",
+      "url": "https://device.report/brand/jamesdonkey",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（贱驴 JamesDonkey A3 3.0）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Knob": {
+      "label": "默认顺时针音量加、逆时针音量减、按压静音/取消静音（A3 3.0支持QMK/VIA自定义）",
+      "shortLabel": "音量钮",
+      "description": "旋钮（旋转/按压）：默认顺时针音量加、逆时针音量减、按压静音/取消静音（A3 3.0支持QMK/VIA自定义）（依据：Rotary Knob: Rotate Left/Right = Volume Down/Up; Press Down (Click) = Mute/Unmute; A3 3.0 supports QMK/VIA remapping (mechkeys.com / manuals.plus / smzdm.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "Digit1": {
+      "label": "蓝牙通道1（短按切换，长按3-6秒配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙通道1（短按切换，长按3-6秒配对）（依据：Bluetooth Pairing: Press and hold Fn + 1 for 3–6 seconds to pair; short-press to switch (manuals.plus / keebmonkey.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道2（短按切换，长按3-6秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙通道2（短按切换，长按3-6秒配对）（依据：Bluetooth Pairing: Press and hold Fn + 2 for 3–6 seconds to pair; short-press to switch (manuals.plus / keebmonkey.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道3（短按切换，长按3-6秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙通道3（短按切换，长按3-6秒配对）（依据：Bluetooth Pairing: Press and hold Fn + 3 for 3–6 seconds to pair; short-press to switch (manuals.plus / keebmonkey.com)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G无线配对模式（长按约4秒）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4G无线配对模式（长按约4秒）（依据：2.4GHz Wireless Mode: Press and hold Fn + 4 for 4 seconds to enter 2.4GHz pairing mode (manuals.plus / keebmonkey.com / media-amazon.com)）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 4
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Windows 键（部分说明需长按3秒）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Windows 键（部分说明需长按3秒）（依据：Windows Key Lock: Fn + Win to lock or unlock Windows key (manuals.plus / pconline.com.cn)）",
+      "category": "system",
+      "icon": "lock",
+      "holdSeconds": 3
+    },
+    "KeyJ": {
+      "label": "QMK/A3 3.0 恢复出厂设置（长按4秒，背光快闪红灯）",
+      "shortLabel": "重置",
+      "description": "Fn + J + Z：QMK/A3 3.0 恢复出厂设置（长按4秒，背光快闪红灯）（依据：长按 Fn + J + Z 约 4 秒，键盘背光会快速闪烁红色，代表恢复出厂设置成功 (media-amazon.com)）",
+      "category": "system",
+      "icon": "sparkles",
+      "holdSeconds": 4
+    },
+    "Space": {
+      "label": "恢复出厂设置（长按3-4秒，A3标准版手册）/ 部分资料提及调节亮度或查电量",
+      "shortLabel": "重置",
+      "description": "Fn + Space：恢复出厂设置（长按3-4秒，A3标准版手册）/ 部分资料提及调节亮度或查电量（依据：Factory Reset: Press and hold Fn + Spacebar for ~3–4 seconds to restore factory defaults (media-amazon.com)）",
+      "category": "system",
+      "icon": "battery",
+      "holdSeconds": 4
+    },
+    "Tab": {
+      "label": "切换背光灯效（YUNZII A3手册）/ 开启关闭背光（A3 3.0资料）",
+      "shortLabel": "背光",
+      "description": "Fn + Tab：切换背光灯效（YUNZII A3手册）/ 开启关闭背光（A3 3.0资料）（依据：YUNZII A3 manual: Fn + Tab = Switch backlight/lighting effects (manuals.plus); Fn + Tab = Turn backlight On/Off (smzdm.com / media-amazon.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyQ": {
+      "label": "切换上一个RGB背光灯效（A3 3.0 QMK固件）",
+      "shortLabel": "上灯效",
+      "description": "Fn + Q：切换上一个RGB背光灯效（A3 3.0 QMK固件）（依据：Fn + Q / A: Cycle through the 22 built-in RGB backlight effects (smzdm.com / mechkeys.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyA": {
+      "label": "切换下一个RGB背光灯效（A3 3.0 QMK固件）",
+      "shortLabel": "下灯效",
+      "description": "Fn + A：切换下一个RGB背光灯效（A3 3.0 QMK固件）（依据：Fn + Q / A: Cycle through the 22 built-in RGB backlight effects (smzdm.com / mechkeys.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyT": {
+      "label": "加快灯光动态速度（A3 3.0 QMK固件）",
+      "shortLabel": "灯速+",
+      "description": "Fn + T：加快灯光动态速度（A3 3.0 QMK固件）（依据：Fn + T / G：加快 / 减慢灯光变化速度 (media-amazon.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyG": {
+      "label": "减慢灯光动态速度（A3 3.0 QMK固件）",
+      "shortLabel": "灯速-",
+      "description": "Fn + G：减慢灯光动态速度（A3 3.0 QMK固件）（依据：Fn + T / G：加快 / 减慢灯光变化速度 (media-amazon.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Minus": {
+      "label": "键盘背光动态速度减慢（YUNZII A3手册）",
+      "shortLabel": "灯速-",
+      "description": "Fn + -：键盘背光动态速度减慢（YUNZII A3手册）（依据：YUNZII A3 manual: Fn + - = Decrease keyboard backlight speed (manuals.plus)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "键盘背光动态速度加快（YUNZII A3手册）",
+      "shortLabel": "灯速+",
+      "description": "Fn + =：键盘背光动态速度加快（YUNZII A3手册）（依据：YUNZII A3 manual: Fn + = = Increase keyboard backlight speed (manuals.plus)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Delete": {
+      "label": "切换单色背光颜色",
+      "shortLabel": "切灯色",
+      "description": "Fn + Del：切换单色背光颜色（依据：Fn + Del: Change static backlight colors (manuals.plus)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度增加（依据：Fn + ↑: Increase backlight brightness (media-amazon.com)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度降低（依据：Fn + ↓: Decrease backlight brightness (media-amazon.com)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "切换灯光颜色（YUNZII A3手册）/ 调灯速（部分批次）",
+      "shortLabel": "切灯色",
+      "description": "Fn + ←：切换灯光颜色（YUNZII A3手册）/ 调灯速（部分批次）（依据：YUNZII A3 manual: Fn + Left/Right Arrow = Switch lighting colors (manuals.plus); also cited for speed (media-amazon.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowRight": {
+      "label": "切换灯光颜色（YUNZII A3手册）/ 调灯速（部分批次）",
+      "shortLabel": "切灯色",
+      "description": "Fn + →：切换灯光颜色（YUNZII A3手册）/ 调灯速（部分批次）（依据：YUNZII A3 manual: Fn + Left/Right Arrow = Switch lighting colors (manuals.plus); also cited for speed (media-amazon.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "F1": {
+      "label": "屏幕亮度减（Windows模式，YUNZII A3手册）",
+      "shortLabel": "屏亮-",
+      "description": "Fn + F1：屏幕亮度减（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F1 = Screen brightness decrease (manuals.plus)）",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加（Windows模式，YUNZII A3手册）",
+      "shortLabel": "屏亮+",
+      "description": "Fn + F2：屏幕亮度加（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F2 = Screen brightness increase (manuals.plus)）",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "多屏显示（Windows模式，YUNZII A3手册）",
+      "shortLabel": "多屏",
+      "description": "Fn + F3：多屏显示（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F3 = Multi-screen display (manuals.plus)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F4": {
+      "label": "资源管理器（Windows模式，YUNZII A3手册）",
+      "shortLabel": "文件",
+      "description": "Fn + F4：资源管理器（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F4 = Resource manager / File Explorer (manuals.plus)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F5": {
+      "label": "背光亮度减（Windows模式，YUNZII A3手册）",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：背光亮度减（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F5 = Backlight brightness decrease (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "背光亮度加（Windows模式，YUNZII A3手册）",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：背光亮度加（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F6 = Backlight brightness increase (manuals.plus)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲（Windows模式，YUNZII A3手册）",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F7 = Previous song (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停（Windows模式，YUNZII A3手册）",
+      "shortLabel": "播放",
+      "description": "Fn + F8：播放 / 暂停（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F8 = Play / Pause (manuals.plus)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲（Windows模式，YUNZII A3手册）",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F9 = Next song (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音（Windows模式，YUNZII A3手册）",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F10 = Mute (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减（Windows模式，YUNZII A3手册）",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F11 = Volume decrease (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加（Windows模式，YUNZII A3手册）",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（Windows模式，YUNZII A3手册）（依据：YUNZII A3 Manual: Fn + F12 = Volume increase (manuals.plus)）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

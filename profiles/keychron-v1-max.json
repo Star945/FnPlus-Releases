@@ -1,0 +1,253 @@
+{
+  "id": "keychron-v1-max",
+  "brand": "Keychron",
+  "model": "V1 Max",
+  "subtitle": "75% 旋钮 Gasket · 2.4G / 蓝牙 / 有线 QMK VIA",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x3434"
+    ],
+    "pid": [
+      "0x0913",
+      "0x0910"
+    ],
+    "productNames": [
+      "Keychron V1 Max"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "Keychron V1 Max 81 键旋钮版支持 2.4G (1000Hz) + 蓝牙 3 通道 + USB 有线三模，完全开源 QMK/VIA；Fn + 按下旋钮直接开关背光。",
+  "connectionGuide": {
+    "hardwareSwitch": "顶部左上方双拨动开关：连接模式（G = 2.4G / Cable = 有线 / BT = 蓝牙）+ 系统模式（Mac / Win）",
+    "bluetooth": {
+      "channels": 3,
+      "pairShortcut": "长按 Fn + 1 / 2 / 3 (4秒)",
+      "switchShortcut": "短按 Fn + 1 / 2 / 3",
+      "steps": "顶部开关拨至 BT，长按 Fn+1/2/3 约 4 秒至指示灯蓝灯快闪配对；配对完成后短按 Fn+1/2/3 秒切 3 台设备。"
+    },
+    "wireless24g": {
+      "shortcut": "拨至 G 档（长按 Fn + 4 约 4秒对码）",
+      "steps": "开关拨至 G 档并插入随附 USB-A / USB-C 双头 2.4G 接收器即 1000Hz 自动回连；断连时可长按 Fn+4 约 4 秒重新对码。"
+    },
+    "wired": {
+      "shortcut": "拨至中间 Cable 档",
+      "steps": "拨至 Cable 档并连接 USB-C 线即可有线使用、充电与 VIA 一键同步实时键层。"
+    },
+    "systemSwitch": "拨动顶部 Mac / Win 实体开关切换（Mac 对应 Layer 0/1，Win 对应 Layer 2/3）；Fn + B 查看电量。"
+  },
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 Keychron/qmk_firmware (keyboards/keychron/v1_max/ansi_encoder/keymaps/via/keymap.c, sha256:516e28c4d739ed06)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "Keychron/qmk_firmware — keyboards/keychron/v1_max/ansi_encoder/keymaps/via/keymap.c",
+      "url": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v1_max/ansi_encoder/keymaps/via/keymap.c",
+      "sha256": "516e28c4d739ed06",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "Keychron/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/v1_max/ansi_encoder/info.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "屏幕亮度减",
+      "shortLabel": "屏暗",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加",
+      "shortLabel": "屏亮",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "任务视图 (Win+Tab)",
+      "shortLabel": "任务视图",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "文件资源管理器 (Win+E)",
+      "shortLabel": "资源管理",
+      "category": "system",
+      "icon": "folder"
+    },
+    "F5": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量减",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量增",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Knob": {
+      "label": "音量调节 / Fn+旋转调背光 / 按下静音",
+      "shortLabel": "音量/静音",
+      "description": "旋转调节音量，按下静音；按住 Fn 旋转调节背光亮度",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Digit1": {
+      "label": "蓝牙通道 1（长按配对）",
+      "shortLabel": "BT 1",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit2": {
+      "label": "蓝牙通道 2（长按配对）",
+      "shortLabel": "BT 2",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit3": {
+      "label": "蓝牙通道 3（长按配对）",
+      "shortLabel": "BT 3",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit4": {
+      "label": "2.4G 无线模式（长按对码）",
+      "shortLabel": "2.4G",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 4
+    },
+    "Tab": {
+      "label": "开关键盘背光",
+      "shortLabel": "背光开关",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyQ": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyW": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "KeyE": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyR": {
+      "label": "背光饱和度增加",
+      "shortLabel": "饱和增",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyT": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyA": {
+      "label": "上一预设灯效",
+      "shortLabel": "上灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyS": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "KeyD": {
+      "label": "背光色相减少",
+      "shortLabel": "色相减",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyF": {
+      "label": "背光饱和度减少",
+      "shortLabel": "饱和减",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyG": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Home": {
+      "label": "End 行尾",
+      "shortLabel": "End",
+      "category": "navigation",
+      "icon": "end"
+    },
+    "KeyB": {
+      "label": "查询剩余电量",
+      "shortLabel": "查电量",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "KeyN": {
+      "label": "切换全键无冲 (NKRO)",
+      "shortLabel": "全键无冲",
+      "category": "system",
+      "icon": "keyboard"
+    }
+  }
+}

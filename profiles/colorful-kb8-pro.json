@@ -1,0 +1,290 @@
+{
+  "id": "colorful-kb8-pro",
+  "brand": "七彩虹 Colorful",
+  "model": "隐星 KB8 Pro",
+  "subtitle": "75% 81 键全铝三模 · CNC 旋钮 · 支持 VIA",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "$schema": "./schema/keyboard-profile.schema.json",
+  "customLayoutDescription": "81键配列，右上角配有圆形音量快捷旋钮（顺时针增大音量、逆时针减小音量、按下静音/取消静音），右侧功能列包含 Del、Home、PgUp、PgDn 与方向键区",
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x362D"
+    ],
+    "pid": [
+      "0x1315"
+    ],
+    "productNames": [
+      "Colorful_KB8Pro",
+      "Colorful KB8Pro",
+      "Colorful KB8 Pro",
+      "KB8Pro",
+      "KB8 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "1. 查看电量：2.4G 或蓝牙正常连接时按 Fn+B，背光熄灭、数字键 1~0 亮灯指示电量百分比（如 1~6 亮约 60%）。2. 恢复出厂设置：有线档接数据线时依序长按 Fn+J+Z 3 秒待灯闪烁三次。3. 休眠与充电：无线 10 分钟无操作熄灯休眠，按任意键唤醒；8000mAh 电池低于 30% 红灯闪，充电红灯常亮、满电绿灯常亮（请勿超 5V-1A）。4. VIA 改键：支持 https://usevia.app。",
+  "connectionGuide": {
+    "hardwareSwitch": "背面三模切换档位（从左到右依次为：2.4G 无线 — 有线模式 — 蓝牙模式；有线档未接 USB 时视为关机）",
+    "bluetooth": {
+      "channels": 3,
+      "pairShortcut": "长按 Fn + 1 / 2 / 3 (4秒)",
+      "switchShortcut": "短按 Fn + 1 / 2 / 3",
+      "steps": "将背面三模档位拨到蓝牙档，长按 Fn+1 约 4 秒待数字键「1」下方灯珠快闪进入配对，在设备搜索连接「Colorful KB8Pro」。Fn+2 / Fn+3 同理长按 4 秒配对，共记忆 3 台设备，日常短按 Fn+1/2/3 秒切重连。"
+    },
+    "wireless24g": {
+      "shortcut": "长按 Fn + 4 (4秒强制对码)",
+      "steps": "将背面三模档位拨至 2.4G 档并插入接收器即可连接。若无法配对，保持 2.4G 档位并先拔出接收器，长按 Fn+4 约 4 秒开启强制配对模式后再插回接收器即可。"
+    },
+    "wired": {
+      "shortcut": "背面拨动开关拨至中间有线档",
+      "steps": "将三模开关拨至中间有线档并插入 Type-C 数据线即可有线使用与 VIA 改键（若开关仍在 2.4G/蓝牙档，插线仅作充电用途）。"
+    },
+    "systemSwitch": "支持通过在线 VIA (https://usevia.app) 自由定制 Win / Mac 键层；按 Fn + B 查看剩余电量，长按 Fn + Win 4 秒锁定/解锁 Win 键。"
+  },
+  "author": "FnPlus Core & Community Manual",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键依据七彩虹 隐星 KB8 Pro 实机官方纸质说明书核验（32 个 Fn 组合键 + 三模配对与 8000mAh 充电说明）。",
+  "fnLayer": {
+    "F1": {
+      "label": "屏幕调暗",
+      "shortLabel": "屏暗",
+      "description": "Windows 系统下屏幕调暗",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕调亮",
+      "shortLabel": "屏亮",
+      "description": "Windows 系统下屏幕调亮",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F3": {
+      "label": "任务视图",
+      "shortLabel": "任务视图",
+      "description": "Windows 系统下打开任务视图",
+      "category": "navigation",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "资源管理器",
+      "shortLabel": "资源管理",
+      "description": "Windows 系统下打开资源管理器",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "F5": {
+      "label": "键盘背光调暗",
+      "shortLabel": "灯调暗",
+      "description": "键盘背光调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "键盘背光调亮",
+      "shortLabel": "灯调亮",
+      "description": "键盘背光调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "播放上一首",
+      "shortLabel": "上一首",
+      "description": "媒体播放上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "description": "媒体播放或暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "播放下一首",
+      "shortLabel": "下一首",
+      "description": "媒体播放下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "音量静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减少",
+      "shortLabel": "音量减",
+      "description": "降低系统音量",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量增加",
+      "shortLabel": "音量增",
+      "description": "提高系统音量",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Knob": {
+      "label": "音量调节 / 按下静音与取消静音",
+      "shortLabel": "音量/静音",
+      "description": "顺时针旋转增大音量，逆时针旋转减小音量，按下静音 / 取消静音",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Digit1": {
+      "label": "蓝牙通道 1",
+      "shortLabel": "BT 1",
+      "description": "短按重连/切换设备 1，长按 4 秒进入蓝牙配对模式",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit2": {
+      "label": "蓝牙通道 2",
+      "shortLabel": "BT 2",
+      "description": "短按重连/切换设备 2，长按 4 秒进入蓝牙配对模式",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit3": {
+      "label": "蓝牙通道 3",
+      "shortLabel": "BT 3",
+      "description": "短按重连/切换设备 3，长按 4 秒进入蓝牙配对模式",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 4
+    },
+    "Digit4": {
+      "label": "2.4G 强制配对",
+      "shortLabel": "2.4G配对",
+      "description": "在 2.4G 档位拔出接收器后长按 4 秒开启强制配对模式",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 4
+    },
+    "Tab": {
+      "label": "键盘背光开关",
+      "shortLabel": "背光开关",
+      "description": "键盘背光开 / 关",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyQ": {
+      "label": "切换下一预设灯效",
+      "shortLabel": "下灯效",
+      "description": "切换下一预设灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyA": {
+      "label": "切换上一预设灯效",
+      "shortLabel": "上灯效",
+      "description": "切换上一预设灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyW": {
+      "label": "背光调亮",
+      "shortLabel": "光调亮",
+      "description": "背光调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "KeyS": {
+      "label": "背光调暗",
+      "shortLabel": "光调暗",
+      "description": "背光调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "KeyE": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "description": "背光色相增加",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyD": {
+      "label": "背光色相减少",
+      "shortLabel": "色相减",
+      "description": "背光色相减少",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyR": {
+      "label": "背光饱和度增加",
+      "shortLabel": "饱和增",
+      "description": "背光饱和度增加",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyF": {
+      "label": "背光饱和度减少",
+      "shortLabel": "饱和减",
+      "description": "背光饱和度减少",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "KeyT": {
+      "label": "背光灯效加速",
+      "shortLabel": "灯效快",
+      "description": "背光灯效加速",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyG": {
+      "label": "背光灯效减速",
+      "shortLabel": "灯效慢",
+      "description": "背光灯效减速",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyZ": {
+      "label": "恢复出厂设置 (Fn+J+Z)",
+      "shortLabel": "恢复出厂",
+      "description": "有线档接数据线时，依序长按 Fn+J+Z 3 秒闪烁三次恢复出厂设置",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyJ": {
+      "label": "恢复出厂设置 (Fn+J+Z)",
+      "shortLabel": "恢复出厂",
+      "description": "有线档接数据线时，依序长按 Fn+J+Z 3 秒闪烁三次恢复出厂设置",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyB": {
+      "label": "查看电量",
+      "shortLabel": "查电量",
+      "description": "2.4G 或蓝牙正常连接时按下，数字键 1~0 亮灯指示电量百分比",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "MetaLeft": {
+      "label": "WIN 键锁定开关",
+      "shortLabel": "锁Win键",
+      "description": "长按 4 秒切换 WIN 键锁定开 / 关",
+      "category": "system",
+      "icon": "lock",
+      "holdSeconds": 4
+    }
+  },
+  "sources": [
+    {
+      "type": "hardware-verified",
+      "title": "七彩虹 隐星 KB8 Pro 实机官方纸质说明书逐键核验（32 个 Fn 组合键 + 三模配对说明）",
+      "verifiedAt": "2026-12-13"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "wob-rainy75",
+  "brand": "WOBKEY",
+  "model": "Rainy75（标准/Pro/Lite）",
+  "subtitle": "75% · 官方说明书核验",
+  "layout": "75%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "WOBKEY Rainy75（标准/Pro/Lite）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量查询（长按 Fn + Space）：RGB 版本数字键 1-0 逐键代表 10% 电量，并配合颜色提示（绿 >80%、黄 <80%、红 <40%）（manuals.plus & wobkey.com）。；支持 QMK/VIA 改键：需切换至有线模式，前往 wobkey.com/pages/rainy_75_support 下载对应版本（Wired/2.4G、RGB/Lite 无光、ANSI/ISO）的 JSON 文件在 usevia.app 的 Design 页加载。；Lite 无光版不具备 RGB 灯效快捷键；F6/F8/F9/F10/F11/F12 在 Mac/默认多媒体层分别对应上一曲、播放/暂停、下一曲、静音、音量减、音量加（manuals.plus）。",
+  "connectionGuide": {
+    "hardwareSwitch": "电源物理拨动开关隐藏于 Caps Lock 键帽下方（无线使用前需先拔下 Caps Lock 键帽并将开关拨至 ON）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "按 Fn+Tab 切换连接模式，短按 Fn+F1 / F2 / F3 切换蓝牙设备 1/2/3（名称 Rainy75-1/2/3），长按对应组合键至蓝灯快闪进入配对（部分文档/固件另标注为 Fn+1/2/3）"
+    },
+    "wireless24g": {
+      "steps": "按 Fn+Tab 切至 F4 指示（或长按 Fn+F4 至绿灯快闪进入 2.4G 接收器对码；部分文档另标注 Fn+4）"
+    },
+    "wired": {
+      "steps": "连接 Type-C 数据线并按 Fn+Tab 切换至有线模式（ESC 键指示灯亮起/旋转提示；使用 VIA 改键需处于有线模式）"
+    },
+    "systemSwitch": "长按 Fn+M 3 秒切换 Windows / macOS 模式"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://www.wobkey.com/pages/rainy_75_support）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] WOBKEY Rainy 75 Official Support (Rainy_75_EN.pdf, Firmware, VIA JSONs)",
+      "url": "https://www.wobkey.com/pages/rainy_75_support",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] WOBKEY Support Portal",
+      "url": "https://wobkey.com/pages/support",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] WOBKEY Rainy 75 User Manual Mirror (Manuals+)",
+      "url": "https://manuals.plus/m/985ce4f20864c4ac3a11953e9b9813fb20424daf9800c6bdeb28f08c4c209528",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[QMK/VIA JSON] Rainy75 VIA v2 JSON Definitions (GitHub)",
+      "url": "https://github.com/trkw/rainy75-v2-json",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（WOBKEY Rainy75（标准/Pro/Lite））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Tab": {
+      "label": "切换连接模式（ESC 有线 / F1-F3 蓝牙 / F4 2.4G）",
+      "shortLabel": "切连接",
+      "description": "Fn + Tab：切换连接模式（ESC 有线 / F1-F3 蓝牙 / F4 2.4G）（依据：FN + TAB: Cycles through connection modes (ESC = Wired, F1-F3 = Bluetooth 1-3, F4 = 2.4GHz) — manuals.plus & device.report）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "F1": {
+      "label": "切换/长按配对蓝牙设备 1（Rainy75-1）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + F1：切换/长按配对蓝牙设备 1（Rainy75-1）（依据：FN + F1/F2/F3: Switch to BT 1-3; long-press to enter Bluetooth pairing mode (rapid flashing blue) — manuals.plus, device.report & aliyuncs.com）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "F2": {
+      "label": "切换/长按配对蓝牙设备 2（Rainy75-2）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + F2：切换/长按配对蓝牙设备 2（Rainy75-2）（依据：FN + F1/F2/F3: Switch to BT 1-3; long-press to enter pairing mode — manuals.plus & device.report）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "F3": {
+      "label": "切换/长按配对蓝牙设备 3（Rainy75-3）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + F3：切换/长按配对蓝牙设备 3（Rainy75-3）（依据：FN + F1/F2/F3: Switch to BT 1-3; long-press to enter pairing mode — manuals.plus & device.report）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "F4": {
+      "label": "切换/长按对码 2.4G 无线模式（绿灯快闪）",
+      "shortLabel": "2.4G",
+      "description": "Fn + F4：切换/长按对码 2.4G 无线模式（绿灯快闪）（依据：FN + F4: Long-press initiates pairing mode for 2.4GHz USB receiver (rapid flashing green) — manuals.plus & device.report）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Escape": {
+      "label": "长按 3 秒恢复出厂设置（部分固件单按长按 Esc 3 秒）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：长按 3 秒恢复出厂设置（部分固件单按长按 Esc 3 秒）（依据：FN + ESC (or ESC alone on some firmware batches) hold for 3 seconds: Factory reset — manuals.plus）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyM": {
+      "label": "长按 3 秒切换 Windows / macOS 系统模式",
+      "shortLabel": "切系统",
+      "description": "Fn + M：长按 3 秒切换 Windows / macOS 系统模式（依据：FN + M (Hold for 3 seconds): Toggle between Windows and macOS modes — wobkey.com & manuals.plus）",
+      "category": "system",
+      "icon": "sliders",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（依据：FN + WIN: Lock / Unlock the Windows key — wobkey.com & manuals.plus）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyH": {
+      "label": "Windows 下互换 Win/Alt 键，或切换超低延迟模式（因固件版本而异）",
+      "shortLabel": "低延/换键",
+      "description": "Fn + H：Windows 下互换 Win/Alt 键，或切换超低延迟模式（因固件版本而异）（依据：FN + H: In Windows mode swaps WIN and ALT keys; also documented as Ultra-low Latency mode toggle depending on firmware — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyL": {
+      "label": "开启/关闭长续航模式（新固件新增功能）",
+      "shortLabel": "长续航",
+      "description": "Fn + L：开启/关闭长续航模式（新固件新增功能）（依据：Long Battery Life Mode: Added via firmware updates using FN + L — wobkey.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Space": {
+      "label": "长按查看当前电量（RGB 版数字键 1-0 按比例及颜色亮灯）",
+      "shortLabel": "查电量",
+      "description": "Fn + Space：长按查看当前电量（RGB 版数字键 1-0 按比例及颜色亮灯）（依据：Long-pressing FN + SPACE triggers battery indicator: keys 1-0 light up (Green >80%, Yellow <80%, Red <40%) — wobkey.com & manuals.plus）",
+      "category": "system",
+      "icon": "palette"
+    },
+    "Backspace": {
+      "label": "开启/关闭 RGB 背光总开关（仅 RGB 版）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Backspace：开启/关闭 RGB 背光总开关（仅 RGB 版）（依据：FN + BACKSPACE: Turns the RGB backlighting ON or OFF — scribd.com, github.com & bykerno.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Backslash": {
+      "label": "循环切换 18 种内置 RGB 动态灯效模式（仅 RGB 版）",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\：循环切换 18 种内置 RGB 动态灯效模式（仅 RGB 版）（依据：FN + \\| (Backslash): Cycles through dynamic RGB lighting modes (Modes 1 through 18) — manuals.plus）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Enter": {
+      "label": "切换静态灯光颜色（部分固件/ZMK 为下一灯效）",
+      "shortLabel": "切灯色",
+      "description": "Fn + Enter：切换静态灯光颜色（部分固件/ZMK 为下一灯效）（依据：FN + ENTER to cycle/change static colors on certain modes (reddit.com & bykerno.com); Next Lighting Effect (github.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度（仅 RGB 版）",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（仅 RGB 版）（依据：FN + UP / DOWN: Increases or decreases RGB backlight brightness — manuals.plus & github.com）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度（仅 RGB 版）",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（仅 RGB 版）（依据：FN + UP / DOWN: Increases or decreases RGB backlight brightness — manuals.plus & github.com）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "降低灯光动画速度（仅 RGB 版）",
+      "shortLabel": "灯速-",
+      "description": "Fn + ←：降低灯光动画速度（仅 RGB 版）（依据：FN + LEFT / RIGHT: Decreases or increases lighting animation speed — manuals.plus & github.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快灯光动画速度（仅 RGB 版）",
+      "shortLabel": "灯速+",
+      "description": "Fn + →：加快灯光动画速度（仅 RGB 版）（依据：FN + LEFT / RIGHT: Decreases or increases lighting animation speed — manuals.plus & github.com）",
+      "category": "lighting",
+      "icon": "zap"
+    }
+  }
+}

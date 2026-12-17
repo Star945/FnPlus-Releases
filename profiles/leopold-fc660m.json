@@ -1,0 +1,190 @@
+{
+  "id": "leopold-fc660m",
+  "brand": "Leopold 利奥博德",
+  "model": "FC660M / FC660C",
+  "subtitle": "65% 经典 66 键大厂配列",
+  "layout": "65%",
+  "hasKnob": false,
+  "$schema": "./schema/keyboard-profile.schema.json",
+  "protocol": "static",
+  "match": {
+    "vid": [
+      "0x0853"
+    ],
+    "pid": [
+      "0x0134",
+      "0x0136"
+    ],
+    "productNames": [
+      "Leopold FC660M",
+      "FC660M",
+      "FC660C"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "Leopold FC660M 通过背面 DIP 开关可交换 Ctrl/CapsLock 及 Win/Alt，Fn+Q 可锁定 Esc 为 ` ~。",
+  "connectionGuide": {
+    "hardwareSwitch": "背面 4 位 DIP 拨码开关（SW1 交换 Ctrl/Caps，SW2 交换 Win/Alt，SW3 屏蔽 Win，SW4 调整 Fn 位置）",
+    "wired": {
+      "shortcut": "USB 即插即用（纯有线）",
+      "steps": "Leopold FC660M / FC660C 为纯有线键盘，插入 USB 数据线即可免驱使用；拨动背面 DIP 开关后需重新插拔数据线生效。"
+    },
+    "systemSwitch": "macOS 用户可将背面 DIP 开关 SW2 拨至 ON，交换 Win 与 Alt 位置以贴近 Command / Option 习惯。"
+  },
+  "author": "FnPlus Core",
+  "verified": true,
+  "fnLayer": {
+    "Escape": {
+      "label": "波浪号 ~ / 反引号 `",
+      "shortLabel": "~ / `",
+      "description": "Fn + Esc 输出 `，Shift + Fn + Esc 输出 ~",
+      "category": "navigation"
+    },
+    "Digit1": {
+      "label": "F1",
+      "shortLabel": "F1",
+      "category": "function"
+    },
+    "Digit2": {
+      "label": "F2",
+      "shortLabel": "F2",
+      "category": "function"
+    },
+    "Digit3": {
+      "label": "F3",
+      "shortLabel": "F3",
+      "category": "function"
+    },
+    "Digit4": {
+      "label": "F4",
+      "shortLabel": "F4",
+      "category": "function"
+    },
+    "Digit5": {
+      "label": "F5",
+      "shortLabel": "F5",
+      "category": "function"
+    },
+    "Digit6": {
+      "label": "F6",
+      "shortLabel": "F6",
+      "category": "function"
+    },
+    "Digit7": {
+      "label": "F7",
+      "shortLabel": "F7",
+      "category": "function"
+    },
+    "Digit8": {
+      "label": "F8",
+      "shortLabel": "F8",
+      "category": "function"
+    },
+    "Digit9": {
+      "label": "F9",
+      "shortLabel": "F9",
+      "category": "function"
+    },
+    "Digit0": {
+      "label": "F10",
+      "shortLabel": "F10",
+      "category": "function"
+    },
+    "Minus": {
+      "label": "F11",
+      "shortLabel": "F11",
+      "category": "function"
+    },
+    "Equal": {
+      "label": "F12",
+      "shortLabel": "F12",
+      "category": "function"
+    },
+    "KeyQ": {
+      "label": "锁定 Esc 为 ` ~ 模式",
+      "shortLabel": "Esc锁`",
+      "description": "开启后直接按 Esc 输出反引号 `",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyI": {
+      "label": "Print Screen 截屏",
+      "shortLabel": "PrtSc",
+      "category": "navigation",
+      "icon": "camera"
+    },
+    "KeyO": {
+      "label": "Scroll Lock",
+      "shortLabel": "ScrLk",
+      "category": "navigation"
+    },
+    "KeyP": {
+      "label": "Pause / Break",
+      "shortLabel": "Pause",
+      "category": "navigation"
+    },
+    "KeyK": {
+      "label": "Home 行首",
+      "shortLabel": "Home",
+      "category": "navigation",
+      "icon": "home"
+    },
+    "KeyL": {
+      "label": "Page Up",
+      "shortLabel": "PgUp",
+      "category": "navigation",
+      "icon": "page-up"
+    },
+    "Comma": {
+      "label": "End 行尾",
+      "shortLabel": "End",
+      "category": "navigation",
+      "icon": "end"
+    },
+    "Period": {
+      "label": "Page Down",
+      "shortLabel": "PgDn",
+      "category": "navigation",
+      "icon": "page-down"
+    },
+    "ArrowUp": {
+      "label": "Page Up 上一页",
+      "shortLabel": "PgUp",
+      "category": "navigation",
+      "icon": "page-up"
+    },
+    "ArrowDown": {
+      "label": "Page Down 下一页",
+      "shortLabel": "PgDn",
+      "category": "navigation",
+      "icon": "page-down"
+    },
+    "ArrowLeft": {
+      "label": "Home 行首",
+      "shortLabel": "Home",
+      "category": "navigation",
+      "icon": "home"
+    },
+    "ArrowRight": {
+      "label": "End 行尾",
+      "shortLabel": "End",
+      "category": "navigation",
+      "icon": "end"
+    },
+    "Backspace": {
+      "label": "Menu 菜单键",
+      "shortLabel": "Menu",
+      "category": "system"
+    }
+  },
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据 Leopold 利奥博德 FC660M / FC660C 官方说明书核验。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "Leopold FC660M / FC660C Official User Manual & Side-Printed Keycap Legend",
+      "url": "https://www.leopold.co.kr/",
+      "verifiedAt": "2026-12-14"
+    }
+  ]
+}

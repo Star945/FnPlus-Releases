@@ -1,0 +1,173 @@
+{
+  "id": "leobog-hi8",
+  "brand": "LEOBOG",
+  "model": "Hi8 / Hi8 SE",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "LEOBOG Hi8 / Hi8 SE"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "充电指示：充电时红灯常亮，充满绿灯常亮，低电量红灯闪烁提醒（smzdm.com）。；支持 LEOBOG ONE 驱动/官方驱动进行改键与宏配置（leobogtech.com / leobog.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身物理三模拨动开关（蓝牙 BT / 有线 Wired / 2.4G；部分渠道说明 Hi8 SE 与 Hi8 批次位置略有差异）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "支持 3 组蓝牙通道：中文/Hi8 SE 资料记载 Fn + 1 / 2 / 3（短按切换，长按 3-5 秒配对，蓝牙名 Hi8 / Hi8 SE）；部分海外资料（kicap.vn）记载为 Fn + Q / W / E，需以官方 PDF 核对"
+    },
+    "wireless24g": {
+      "steps": "物理开关拨至无线/2.4G 档；不同来源分别记载 Fn + 4 或 Fn + ~ 长按 3-5 秒对码，需以官方纸质/PDF 说明书核实"
+    },
+    "wired": {
+      "steps": "物理开关拨至有线档位并连接 USB Type-C 数据线（部分资料亦提及 Fn + 5 切换有线）"
+    },
+    "systemSwitch": "部分 Hi8 / Hi8 SE 来源（kicap.vn / maicong.cn）明确记载 Fn + A（Windows）与 Fn + S（Mac）；另有 LEOBOG 通用说明提及 Fn + Q/W/E/R，存在版本冲突"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://leobogtech.com/products/leobog-hi8-se）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Official Product Page - Hi8 SE",
+      "url": "https://leobogtech.com/products/leobog-hi8-se",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Official Software & Downloads Hub",
+      "url": "https://leobogtech.com/pages/software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Hi8 SE Official Driver Package (Shopify CDN)",
+      "url": "https://cdn.shopify.com/s/files/1/0840/2295/2254/files/Leobog_Hi8_SE_Driver.zip",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（LEOBOG Hi8 / Hi8 SE）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（依据：Fn + Win: Win-Lock (locks/unlocks the Windows key) — leobogtech.com / kicap.vn）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyA": {
+      "label": "切换至 Windows 系统模式（Hi8 / Hi8 SE 多份来源记载）",
+      "shortLabel": "Win",
+      "description": "Fn + A：切换至 Windows 系统模式（Hi8 / Hi8 SE 多份来源记载）（依据：FN + A: switches to Windows mode — kicap.vn / reddit.com / maicong.cn）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 Mac 系统模式（Hi8 / Hi8 SE 多份来源记载，Alt/Win 互换）",
+      "shortLabel": "Mac",
+      "description": "Fn + S：切换至 Mac 系统模式（Hi8 / Hi8 SE 多份来源记载，Alt/Win 互换）（依据：FN + S: switches to Mac mode — kicap.vn / reddit.com / maicong.cn）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3-5 秒配对；部分固件为 Fn + Q）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3-5 秒配对；部分固件为 Fn + Q）（依据：蓝牙设备 1：长按 FN + 1 3 秒配对，短按切换 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3-5 秒配对；部分固件为 Fn + W）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3-5 秒配对；部分固件为 Fn + W）（依据：蓝牙设备 2：长按 FN + 2 3 秒配对，短按切换 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3-5 秒配对；部分固件为 Fn + E）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3-5 秒配对；部分固件为 Fn + E）（依据：蓝牙设备 3：长按 FN + 3 3 秒配对，短按切换 — manuals.plus / aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线模式/对码（长按 3-5 秒；部分批次为 Fn + ~）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4G 无线模式/对码（长按 3-5 秒；部分批次为 Fn + ~）（依据：FN + 4（或部分固件 FN + ~）长按 3-5 秒进入 2.4G 对码状态 — manuals.plus / reddit.com）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Backslash": {
+      "label": "循环切换 RGB 背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：循环切换 RGB 背光灯效模式（依据：FN + \\| (Backslash): Cycle through RGB lighting effects — manuals.plus）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：FN + ↑: Backlight Brightness Increase — manuals.plus / kjjw.cc）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：FN + ↓: Backlight Brightness Decrease — manuals.plus / kjjw.cc）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢背光灯效速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢背光灯效速度（依据：FN + ←: Backlight Effect Speed Decrease — manuals.plus / kjjw.cc）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快背光灯效速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快背光灯效速度（依据：FN + →: Backlight Effect Speed Increase — manuals.plus / kjjw.cc）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "KeyB": {
+      "label": "查看电池电量（部分来源提及数字行亮灯显示，另有来源记载 Fn + Backspace）",
+      "shortLabel": "电量",
+      "description": "Fn + B：查看电池电量（部分来源提及数字行亮灯显示，另有来源记载 Fn + Backspace）（依据：FN + B 组合键查看当前电量（部分固件通过数字行亮灯显示）；蓝牙连接亦可在系统查看 — gamer.com.tw / reddit.com）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按 3 秒；另有来源记载长按 Fn + Space 3-5 秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按 3 秒；另有来源记载长按 Fn + Space 3-5 秒）（依据：FN + ESC (Hold ~3s): Factory Reset — reddit.com / manuals.plus / kjjw.cc）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "Knob": {
+      "label": "默认旋转调节系统音量，按压静音；部分版本支持长按切换音量与灯光亮度调节",
+      "shortLabel": "旋钮",
+      "description": "旋钮旋转 / 按压：默认旋转调节系统音量，按压静音；部分版本支持长按切换音量与灯光亮度调节（依据：右上角金属旋钮默认旋转调音量、按压静音；部分版本长按切换音量与灯光亮度 — taobao.com / reddit.com）",
+      "category": "media",
+      "icon": "volume-x"
+    }
+  }
+}

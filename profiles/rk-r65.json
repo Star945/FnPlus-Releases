@@ -1,0 +1,223 @@
+{
+  "id": "rk-r65",
+  "brand": "RK (Royal Kludge)",
+  "model": "R65",
+  "subtitle": "65%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "65%-knob",
+  "hasKnob": true,
+  "protocol": "via",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "RK (Royal Kludge) R65"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "QMK/VIA 版本说明：RK R65 原生支持 QMK/VIA（有线与无线版本均需在 usevia.app 开启 Show Design tab 并加载 rkgaming.com/Download/1/ 下载的 JSON）；另可通过拆下空格键按住隐藏开关插线进入 DFU。有线模式下背光默认最亮，无线模式下默认略暗以省电。注意：qmk/qmk_firmware 主干因源码披露合规问题（如 Issue #24085）暂未全面合入 RK 三模版源码。",
+  "connectionGuide": {
+    "hardwareSwitch": "三模无线版配备物理模式切换开关（B 为蓝牙档、G 为 2.4G 档）；另有单模有线 QMK/VIA 版。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "拨至 B 档，长按 Fn + Q / W / E 配对最多 3 台设备（设备名 R65），短按切换。"
+    },
+    "wireless24g": {
+      "steps": "拨至 G 档插入 2.4G 接收器（出厂已配对）；长按 Fn + P 重新对码。"
+    },
+    "wired": {
+      "steps": "USB-C 有线直连电脑；QMK/VIA 改键需有线连接后在 usevia.app 开启 Design 标签并加载官网下载的 R65 JSON 文件。"
+    },
+    "systemSwitch": "Fn + A 切换 Windows 模式；Fn + S 切换 Mac 模式。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/rk-royal-kludge/r65-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] RK ROYAL KLUDGE R65 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/rk-royal-kludge/r65-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] Royal Kludge Official Driver & Download Hub",
+      "url": "https://rkgaming.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] RK Gaming Store Support Center",
+      "url": "https://rkgamingstore.com/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[QMK/VIA JSON] VIA Web Configurator (for R65 QMK/VIA)",
+      "url": "https://usevia.app",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（RK (Royal Kludge) R65）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "KeyA": {
+      "label": "切换至 Windows 模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换至 Windows 模式（依据：\"Fn + A: Switch to Windows mode\" (dns-shop.ru / manuals.plus R65 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 Mac 模式",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换至 Mac 模式（依据：\"Fn + S: Switch to Mac mode\" (dns-shop.ru / manuals.plus R65 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "ControlLeft": {
+      "label": "切换数字键行与 F1–F12 功能区行为",
+      "shortLabel": "数字/F区",
+      "description": "Fn + Left Ctrl：切换数字键行与 F1–F12 功能区行为（依据：\"Fn + Left Ctrl: Toggle function row behavior between regular number keys and F1–F12 keys\" (dns-shop.ru / manuals.plus R65 manual)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyB": {
+      "label": "切换 6 键无冲 / 全键无冲 (NKRO)",
+      "shortLabel": "无冲切换",
+      "description": "Fn + B：切换 6 键无冲 / 全键无冲 (NKRO)（依据：\"Fn + B: Switch between 6-key rollover and full-key (N-key) rollover\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键",
+      "shortLabel": "锁Win",
+      "description": "Fn + Left Win：锁定 / 解锁 Windows 键（依据：\"Fn + Left Win: Win Lock (disable/enable Windows key)\" (manuals.plus R65 manual)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyQ": {
+      "label": "蓝牙设备 1（长按配对，短按切换，设备名 R65）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + Q：蓝牙设备 1（长按配对，短按切换，设备名 R65）（依据：\"Bluetooth Mode (B toggle): Long press Fn + Q, W, or E to pair up to 3 separate devices; short press to switch between them. (Device name: R65)\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "KeyW": {
+      "label": "蓝牙设备 2（长按配对，短按切换）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + W：蓝牙设备 2（长按配对，短按切换）（依据：\"Long press Fn + Q, W, or E to pair... short press to switch\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "KeyE": {
+      "label": "蓝牙设备 3（长按配对，短按切换）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + E：蓝牙设备 3（长按配对，短按切换）（依据：\"Long press Fn + Q, W, or E to pair... short press to switch\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "wireless",
+      "icon": "bluetooth"
+    },
+    "KeyP": {
+      "label": "2.4G 无线接收器对码（G 档位长按）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + P：2.4G 无线接收器对码（G 档位长按）（依据：\"2.4GHz Wireless Mode (G toggle): Long press Fn + P to pair the 2.4GHz dongle (pre-paired from the factory)\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Enter": {
+      "label": "长按查看电池电量（数字行 1–0 亮起显示 10%–100%，部分固件变体为 Fn + Space）",
+      "shortLabel": "查电量",
+      "description": "Fn + Enter：长按查看电池电量（数字行 1–0 亮起显示 10%–100%，部分固件变体为 Fn + Space）（依据：\"Battery Level Check: Press and hold Fn + Enter (or Fn + Space depending on firmware variant) to light up the number row (1 through 0) indicating battery percentage\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Quote": {
+      "label": "PrtSc 截屏",
+      "shortLabel": "PrtSc",
+      "description": "Fn + '：PrtSc 截屏（依据：\"Fn + ' -> PrtSc\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "Delete": {
+      "label": "Insert 插入",
+      "shortLabel": "Ins",
+      "description": "Fn + Del：Insert 插入（依据：\"Fn + Del -> Ins\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "PageUp": {
+      "label": "Pause 暂停",
+      "shortLabel": "Pause",
+      "description": "Fn + PgUp：Pause 暂停（依据：\"Fn + PgUp -> Pause\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "navigation",
+      "icon": "play"
+    },
+    "PageDown": {
+      "label": "End",
+      "shortLabel": "End",
+      "description": "Fn + PgDn：End（依据：\"Fn + PgDn -> End\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "BracketLeft": {
+      "label": "Home",
+      "shortLabel": "Home",
+      "description": "Fn + [{：Home（依据：\"Fn + [{ -> Home\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "BracketRight": {
+      "label": "ScrLK 滚动锁定",
+      "shortLabel": "ScrLK",
+      "description": "Fn + ]}：ScrLK 滚动锁定（依据：\"Fn + ]} -> ScrLK\" (media-amazon.com R65 PDF excerpt)）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "ArrowLeft": {
+      "label": "切换背光灯效（manuals.plus R65 摘录）",
+      "shortLabel": "切灯效",
+      "description": "Fn + ←：切换背光灯效（manuals.plus R65 摘录）（依据：\"Fn + Right Arrow / Left Arrow: Cycle through backlight effects (RGB version) or switch monochrome patterns\" (manuals.plus R65 manual)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "切换背光灯效（manuals.plus R65 摘录）",
+      "shortLabel": "切灯效",
+      "description": "Fn + →：切换背光灯效（manuals.plus R65 摘录）（依据：\"Fn + Right Arrow / Left Arrow: Cycle through backlight effects\" (manuals.plus R65 manual)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "背光速度调节（manuals.plus R65 摘录：Up/Down 调速度）",
+      "shortLabel": "灯效速度",
+      "description": "Fn + ↑：背光速度调节（manuals.plus R65 摘录：Up/Down 调速度）（依据：\"Fn + Up Arrow / Down Arrow: Adjust backlight speed (faster/slower)\" (manuals.plus R65 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowDown": {
+      "label": "背光速度调节（manuals.plus R65 摘录：Up/Down 调速度）",
+      "shortLabel": "灯效速度",
+      "description": "Fn + ↓：背光速度调节（manuals.plus R65 摘录：Up/Down 调速度）（依据：\"Fn + Up Arrow / Down Arrow: Adjust backlight speed (faster/slower)\" (manuals.plus R65 manual)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Escape": {
+      "label": "有线连接下短按进入 DFU 刷机模式（QMK/VIA）",
+      "shortLabel": "DFU模式",
+      "description": "Fn + Right Shift + Esc：有线连接下短按进入 DFU 刷机模式（QMK/VIA）（依据：\"Method 2: Connect the keyboard via cable, then short press Fn + Right Shift + Esc simultaneously\" (dns-shop.ru / manuals.plus R65 manual)）",
+      "category": "system",
+      "icon": "usb"
+    },
+    "Knob": {
+      "label": "顺时针音量加、逆时针音量减、按下静音",
+      "shortLabel": "音量旋钮",
+      "description": "Knob（金属旋钮）：顺时针音量加、逆时针音量减、按下静音（依据：\"Clockwise: Volume Up (Volume+); Anticlockwise: Volume Down (Volume-); Press Down: Mute\" (dns-shop.ru R65 manual)）",
+      "category": "media",
+      "icon": "volume-x"
+    }
+  }
+}

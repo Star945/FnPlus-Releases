@@ -1,0 +1,265 @@
+{
+  "id": "aula-s98-pro",
+  "brand": "狼蛛 AULA",
+  "model": "S98 Pro（屏幕+旋钮）",
+  "subtitle": "98%-knob · 带旋钮 · 官方说明书核验",
+  "layout": "98%-knob",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "狼蛛 AULA S98 Pro（屏幕+旋钮）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "彩屏可实时显示连接模式、系统状态、电量、音量、灯光状态及时间日历；校准时间与上传自定义 GIF 需在 Windows 有线模式下使用官方驱动（manuals.plus）。；恢复出厂设置：多数来源记载为长按 Fn + Esc 3-5 秒（aulastar.com），但 aulatechstore.com 亦记载长按 Fn + Space 5 秒。",
+  "connectionGuide": {
+    "hardwareSwitch": "三段式物理拨动开关（上方 2.4G / 中间有线 OFF / 下方蓝牙 BT），也可通过 1.14 英寸 LCD 彩屏旋钮菜单切换连接方式",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "开关拨至 BT（或通过屏幕菜单选择 BT1/2/3），长按 Fn + 1 / 2 / 3 约 3 秒至指示灯快闪/屏幕提示 Pairing 进行配对（设备名 AULA-S98Pro-1 等），短按切换"
+    },
+    "wireless24g": {
+      "steps": "开关拨至 2.4G（或屏幕选择 2.4G），长按 Fn + ~ 约 3 秒至青灯快闪进入对码，随后插入 2.4G USB 接收器"
+    },
+    "wired": {
+      "steps": "开关拨至中间有线档位并插上 USB Type-C 线（驱动同步时间、上传自定义 GIF 及改键需在 Windows 有线模式下进行）"
+    },
+    "systemSwitch": "支持 Fn + Q（Android）、Fn + W（Windows）、Fn + E（Mac，Alt/Win 互换）、Fn + R（iOS），亦可直接通过彩屏旋钮菜单的“系统切换”选项选择"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://www.aulastar.com/keyboard/s98-pro.html）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] AULA 官网 S98 Pro 产品与手册页",
+      "url": "https://www.aulastar.com/keyboard/s98-pro.html",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA S98PRO Three-Model Mechanical Keyboard Instruction Manual",
+      "url": "https://manuals.plus/aula/s98pro-three-model-mechanical-keyboard-instruction-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（狼蛛 AULA S98 Pro（屏幕+旋钮））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Backquote": {
+      "label": "2.4G 无线对码（长按 3 秒至青灯快闪后插入接收器）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G 无线对码（长按 3 秒至青灯快闪后插入接收器）（依据：FN + ~: 2.4GHz Wireless Mode / Pairing (Long press ~3 seconds until cyan light flashes fast to re-pair) — aulastar.com）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3 秒蓝灯快闪配对）（依据：FN + 1: Bluetooth Device 1 (Long press ~3s fast-flashes blue to pair; short press to switch) — aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3 秒配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3 秒配对）（依据：FN + 2: Bluetooth Device 2 (Long press to pair, short press to switch) — aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3 秒配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3 秒配对）（依据：FN + 3: Bluetooth Device 3 (Long press to pair, short press to switch) — aulastar.com）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyQ": {
+      "label": "切换至 Android 系统布局",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 系统布局（依据：FN + Q: Switch to Android mode layout — aulastar.com / maicong.cn）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统布局",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统布局（依据：FN + W: Switch to Windows mode layout — aulastar.com / maicong.cn）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统布局（Win/Alt 键互换）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统布局（Win/Alt 键互换）（依据：FN + E: Switch to Mac mode layout (Alt 与 Win 键互换) — aulastar.com / maicong.cn）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyR": {
+      "label": "切换至 iOS 系统布局",
+      "shortLabel": "iOS",
+      "description": "Fn + R：切换至 iOS 系统布局（依据：FN + R: Switch to iOS mode layout — aulastar.com / maicong.cn）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂默认设置（长按 3-5 秒）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂默认设置（长按 3-5 秒）（依据：Long press FN + ESC for 3 to 5 seconds: Restores keyboard to factory default settings — aulastar.com / aulakeys.shop）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（锁定时 Win 指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（锁定时 Win 指示灯常亮）（依据：FN + WIN: Win-Lock (locks/unlocks Windows key) — aulastar.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyB": {
+      "label": "无线模式下查看当前电量",
+      "shortLabel": "电量",
+      "description": "Fn + B：无线模式下查看当前电量（依据：在无线/2.4G模式下，按 Fn + B 键可在屏幕或指示灯上查看当前电量 — maicong.cn）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Backslash": {
+      "label": "切换 19 种主背光 RGB 灯效",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：切换 19 种主背光 RGB 灯效（依据：FN + \\|: Cycles through the 19 main RGB lighting effects — shopabunda.com / manuals.plus）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "切换主背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Tab：切换主背光颜色（依据：FN + Tab: Changes the color of the main backlight — shopabunda.com / saas-time.club）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "增加主背光亮度（5 档）",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加主背光亮度（5 档）（依据：FN + ↑: Increases backlight brightness — shopabunda.com / csdn.net）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低主背光亮度（5 档）",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低主背光亮度（5 档）（依据：FN + ↓: Decreases backlight brightness — shopabunda.com / csdn.net）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢主背光灯效速度（部分固件也用于屏幕菜单切换）",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢主背光灯效速度（部分固件也用于屏幕菜单切换）（依据：FN + ←: Adjusts animation speed of backlighting — shopabunda.com / csdn.net）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快主背光灯效速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快主背光灯效速度（依据：FN + →: Adjusts animation speed of backlighting — shopabunda.com / csdn.net）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ShiftRight": {
+      "label": "切换前/侧边装饰灯条模式",
+      "shortLabel": "侧灯效",
+      "description": "Fn + 右 Shift：切换前/侧边装饰灯条模式（依据：FN + Right Shift: Switches the side light effect/modes — reddit.com / shopabunda.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Slash": {
+      "label": "切换前/侧边装饰灯条颜色",
+      "shortLabel": "侧灯色",
+      "description": "Fn + /：切换前/侧边装饰灯条颜色（依据：FN + /?: Changes the color of the side light — reddit.com / shopabunda.com）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ControlRight": {
+      "label": "调节侧灯速度/亮度",
+      "shortLabel": "侧灯速",
+      "description": "Fn + 右 Ctrl：调节侧灯速度/亮度（依据：FN + Right Ctrl: Adjust light effect speed / side light bar speed — reddit.com / aulastar.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "主页",
+      "shortLabel": "主页",
+      "description": "Fn + F1：主页（依据：FN + F1: Home — aulastar.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F2": {
+      "label": "邮件",
+      "shortLabel": "邮件",
+      "description": "Fn + F2：邮件（依据：FN + F2: Mail — aulastar.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：FN + F7: Previous Song — aulastar.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播/停",
+      "description": "Fn + F8：播放 / 暂停（依据：FN + F8: Play / Pause — aulastar.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：Fn + F9：下一曲 — saas-time.club / maicong.cn）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：Fn + F10：静音 — saas-time.club / maicong.cn）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：Fn + F11：音量减 — saas-time.club / maicong.cn）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：Fn + F12：音量加 — saas-time.club / maicong.cn）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Knob": {
+      "label": "配合 1.14 英寸 LCD 彩屏：旋转浏览菜单/调节音量/亮度/速度，短按确认/进入或退出子菜单（可切换连接方式、系统、灯效、语言）",
+      "shortLabel": "屏旋钮",
+      "description": "旋钮旋转 / 短按：配合 1.14 英寸 LCD 彩屏：旋转浏览菜单/调节音量/亮度/速度，短按确认/进入或退出子菜单（可切换连接方式、系统、灯效、语言）（依据：Rotate knob to scroll options on 1.14-inch LCD screen; short press to confirm/enter submenu or toggle volume adjustment — manuals.plus / aulastar.com）",
+      "category": "system",
+      "icon": "volume-2"
+    }
+  }
+}

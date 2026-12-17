@@ -1,0 +1,325 @@
+{
+  "id": "vgn-v87",
+  "brand": "VGN",
+  "model": "V87 / V87 Pro",
+  "subtitle": "80% · 官方说明书核验",
+  "layout": "80%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "VGN V87 / V87 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "主背光与长条指示灯区分：键盘主背光由 Fn+Del/Ins/方向键/-=/控制，辅助看电量等功能的长条指示灯由 Fn+Home/End/PgUp/PgDn/[/] 独立控制。；V87/V87 Pro 与后续 V87 V2 存在键位差异：V87/Pro 使用 Fn+1/2/3 配对蓝牙，而 V87 V2 官方手册改用 Fn+W/E/R 配对蓝牙、Fn+Q 重对码 2.4G。；Fn + 右Ctrl 通过长条指示灯显示电量与充电状态：多色跑马灯为充电中，绿灯常亮为充满，低电红灯闪烁。",
+  "connectionGuide": {
+    "hardwareSwitch": "侧边物理三模拨动开关：BT（蓝牙）/ 中间（有线）/ 2.4G",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "侧边开关拨至 BT；V87/V87 Pro 长按 Fn+1 / Fn+2 / Fn+3（约 3 秒）至长条灯快闪配对，短按切换（注意：V87 V2 版本官方手册为长按 Fn+W / E / R 配对）"
+    },
+    "wireless24g": {
+      "steps": "侧边开关拨至 2.4G，插入 USB 接收器；重对码：中文手册/kjjw 标注长按 Fn+4，V87 V2 官方手册标注长按 Fn+Q 至 Q 键白灯快闪"
+    },
+    "wired": {
+      "steps": "侧边开关拨至中间并连接 Type-C 数据线"
+    },
+    "systemSwitch": "Fn+A 切换 Windows 模式；Fn+S 切换 Mac 模式（Win 与 Alt 互换，F1-F12 变为 Mac 多媒体键）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://vgnlab.com/blogs/news/user-manual-for-vgn-v87-v87pro-keyboard）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] User Manual for VGN V87 / V87PRO Keyboard (Official)",
+      "url": "https://vgnlab.com/blogs/news/user-manual-for-vgn-v87-v87pro-keyboard",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] VGN V87 / V87 PRO User Manual (Manuals+)",
+      "url": "https://manuals.plus/m/e82c27465111f5d18110fb3ee3b8f5355fb78423530f7eae748669f0836d8f1e",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] User Manual for VGN V87 V2 Wireless Mechanical Keyboard (Official)",
+      "url": "https://vgnlab.com/blogs/news/user-manual-for-vgn-v87-v2-wireless-mechanical-keyboard",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] VGN V87 V2 User Manual (Manuals+)",
+      "url": "https://manuals.plus/vgn/user-manual-for-vgn-v87-v2-wireless-mechanical-keyboard",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（VGN V87 / V87 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1 切换（短按）/ 配对（长按 3 秒，V87/Pro）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1 切换（短按）/ 配对（长按 3 秒，V87/Pro）（依据：Long-press FN + 1, 2, or 3 to enter pairing mode for up to 3 devices; short-press to switch — vgnlab.com (user-manual-for-vgn-v87-v87pro-keyboard) & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2 切换（短按）/ 配对（长按 3 秒，V87/Pro）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2 切换（短按）/ 配对（长按 3 秒，V87/Pro）（依据：Long-press FN + 1, 2, or 3 to enter pairing mode; short-press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3 切换（短按）/ 配对（长按 3 秒，V87/Pro）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3 切换（短按）/ 配对（长按 3 秒，V87/Pro）（依据：Long-press FN + 1, 2, or 3 to enter pairing mode; short-press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线对码（部分 V87/Pro 批次；V87 V2 为 Fn + Q）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + 4：2.4G 无线对码（部分 V87/Pro 批次；V87 V2 为 Fn + Q）（依据：长按 Fn + 4 进行 2.4G 对码连接 (kjjw.cc & manuals.plus); V2 re-pair uses FN + Q (vgnlab.com)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "KeyA": {
+      "label": "切换 Windows 模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换 Windows 模式（依据：FN + A: Switch to Windows mode — vgnlab.com）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换 Mac 模式（Win/Alt 互换，F 区变多媒体）",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换 Mac 模式（Win/Alt 互换，F 区变多媒体）（依据：FN + S: Switch to MAC mode (swaps Windows and Alt/Option keys; top row acts as multimedia keys) — vgnlab.com & manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（锁定后 Win 指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（锁定后 Win 指示灯常亮）（依据：FN + WIN: Lock/Unlock the Windows key (WIN indicator light turns on when locked) — vgnlab.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Escape": {
+      "label": "长按 3 秒恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：长按 3 秒恢复出厂设置（依据：FN + Esc (Hold for 3 seconds): Factory reset — vgnlab.com & kjjw.cc）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "ControlRight": {
+      "label": "查看电量及充电状态（长条指示灯显示）",
+      "shortLabel": "查电量",
+      "description": "Fn + 右Ctrl：查看电量及充电状态（长条指示灯显示）（依据：FN + Right CTRL: Check battery/charging status via the stripe indicator — vgnlab.com & manuals.plus）",
+      "category": "system",
+      "icon": "battery"
+    },
+    "Insert": {
+      "label": "切换背光模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + Ins：切换背光模式（依据：用户核对官方表：Fn + INS = 切换背光模式 — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Delete": {
+      "label": "关闭/打开背光（带记忆）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Del：关闭/打开背光（带记忆）（依据：用户核对官方表：Fn + DEL = 关闭/打开背光（带记忆）— vgnlab.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Home": {
+      "label": "切换长条指示灯灯效",
+      "shortLabel": "灯条效",
+      "description": "Fn + Home：切换长条指示灯灯效（依据：用户核对官方表：Fn + HOME = 切换长条指示灯灯效）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "End": {
+      "label": "长条指示灯颜色切换",
+      "shortLabel": "灯条色",
+      "description": "Fn + End：长条指示灯颜色切换（依据：用户核对官方表：Fn + END = 长条指示灯颜色切换）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "PageUp": {
+      "label": "长条指示灯速度增加",
+      "shortLabel": "灯条速+",
+      "description": "Fn + PgUp：长条指示灯速度增加（依据：用户核对官方表：Fn + PGUP = 长条指示灯速度增加）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "PageDown": {
+      "label": "长条指示灯速度减小",
+      "shortLabel": "灯条速-",
+      "description": "Fn + PgDn：长条指示灯速度减小（依据：用户核对官方表：Fn + PGDN = 长条指示灯速度减小）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "BracketLeft": {
+      "label": "长条指示灯亮度降低",
+      "shortLabel": "灯条暗",
+      "description": "Fn + [：长条指示灯亮度降低（依据：用户核对官方表：Fn + [{ = 长条指示灯亮度降低）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "BracketRight": {
+      "label": "长条指示灯亮度提高",
+      "shortLabel": "灯条亮",
+      "description": "Fn + ]：长条指示灯亮度提高（依据：用户核对官方表：Fn + ]} = 长条指示灯亮度提高）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "Backquote": {
+      "label": "开始/保存自定义背光录制",
+      "shortLabel": "自定义灯",
+      "description": "Fn + ~：开始/保存自定义背光录制（依据：FN + ~: Start/Save custom lighting recording — vgnlab.com & manuals.plus）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowUp": {
+      "label": "背光亮度提高",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：背光亮度提高（依据：用户核对官方表：Fn + ↑ = 背光亮度提高）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：背光亮度降低（依据：用户核对官方表：Fn + ↓ = 背光亮度降低）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "背光灯光方向切换",
+      "shortLabel": "灯效方向",
+      "description": "Fn + ←：背光灯光方向切换（依据：用户核对官方表：Fn + ← = 背光灯光方向切换）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowRight": {
+      "label": "快速调节七色背光",
+      "shortLabel": "七色背光",
+      "description": "Fn + →：快速调节七色背光（依据：用户核对官方表：Fn + → = 快速调节七色背光）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Minus": {
+      "label": "背光速度减小",
+      "shortLabel": "灯速-",
+      "description": "Fn + -：背光速度减小（依据：用户核对官方表：Fn + -_ = 背光速度减小）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Equal": {
+      "label": "背光速度增加",
+      "shortLabel": "灯速+",
+      "description": "Fn + =：背光速度增加（依据：用户核对官方表：Fn + =+ = 背光速度增加）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "我的电脑（V87/Pro Win）；V87 V2 为降低屏幕亮度",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：我的电脑（V87/Pro Win）；V87 V2 为降低屏幕亮度（依据：Fn + F1：我的电脑 (kjjw.cc); V87 V2: Decrease screen brightness (vgnlab.com)）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "浏览器主页（V87/Pro Win）；V87 V2 为增加屏幕亮度",
+      "shortLabel": "主页",
+      "description": "Fn + F2：浏览器主页（V87/Pro Win）；V87 V2 为增加屏幕亮度（依据：Fn + F2：浏览器主页 (kjjw.cc); V87 V2: Increase screen brightness (vgnlab.com)）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F3": {
+      "label": "计算器（V87/Pro Win）；V87 V2 为任务视图/调度中心",
+      "shortLabel": "计算器",
+      "description": "Fn + F3：计算器（V87/Pro Win）；V87 V2 为任务视图/调度中心（依据：Fn + F3：计算器 (kjjw.cc); V87 V2: Task View / Mission Control (vgnlab.com)）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "多媒体播放器（V87/Pro Win）；V87 V2 为我的电脑/启动台",
+      "shortLabel": "播放器",
+      "description": "Fn + F4：多媒体播放器（V87/Pro Win）；V87 V2 为我的电脑/启动台（依据：Fn + F4：多媒体播放器 (kjjw.cc); V87 V2: My Computer / Launchpad (vgnlab.com)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "上一曲（V87/Pro Win）；V87 V2 为搜索/Siri",
+      "shortLabel": "上一曲",
+      "description": "Fn + F5：上一曲（V87/Pro Win）；V87 V2 为搜索/Siri（依据：Fn + F5：上一曲 (kjjw.cc); V87 V2: Search / Siri (vgnlab.com)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "下一曲（V87/Pro Win）；V87 V2 为截屏",
+      "shortLabel": "下一曲",
+      "description": "Fn + F6：下一曲（V87/Pro Win）；V87 V2 为截屏（依据：Fn + F6：下一曲 (kjjw.cc); V87 V2: Screenshot (vgnlab.com)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F7": {
+      "label": "播放/暂停（V87/Pro Win）；V87 V2 为上一曲",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F7：播放/暂停（V87/Pro Win）；V87 V2 为上一曲（依据：Fn + F7：播放/暂停 (kjjw.cc); V87 V2: Previous Track (vgnlab.com)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "停止（V87/Pro Win）；V87 V2 为播放/暂停",
+      "shortLabel": "停止",
+      "description": "Fn + F8：停止（V87/Pro Win）；V87 V2 为播放/暂停（依据：Fn + F8：停止 (kjjw.cc); V87 V2: Play / Pause (vgnlab.com)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "静音（V87/Pro Win）；V87 V2 为下一曲",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音（V87/Pro Win）；V87 V2 为下一曲（依据：Fn + F9：静音 (kjjw.cc); V87 V2: Next Track (vgnlab.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减（V87/Pro Win）；V87 V2 为静音",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减（V87/Pro Win）；V87 V2 为静音（依据：Fn + F10：音量减 (kjjw.cc); V87 V2: Mute (vgnlab.com)）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量加（V87/Pro Win）；V87 V2 为音量减",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量加（V87/Pro Win）；V87 V2 为音量减（依据：Fn + F11：音量加 (kjjw.cc); V87 V2: Decrease Volume (vgnlab.com)）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "邮件（V87/Pro Win）；V87 V2 为音量加",
+      "shortLabel": "邮件",
+      "description": "Fn + F12：邮件（V87/Pro Win）；V87 V2 为音量加（依据：Fn + F12：邮件 (kjjw.cc); V87 V2: Increase Volume (vgnlab.com)）",
+      "category": "system",
+      "icon": "volume-2"
+    }
+  }
+}

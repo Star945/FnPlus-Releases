@@ -1,0 +1,179 @@
+{
+  "id": "nuphy-halo96-v2",
+  "brand": "NuPhy",
+  "model": "Halo96 V2",
+  "subtitle": "98% 99键无旋钮光环灯带 · 2.4G / 蓝牙 / 有线 QMK VIA",
+  "layout": "98%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x19F5"
+    ],
+    "pid": [
+      "0x3302"
+    ],
+    "productNames": [
+      "NuPhy Halo96 V2"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "依据官方开源 QMK/VIA 固件源码 (nuphy-src/qmk_firmware) 逐键提取，支持 VIA 改键与实时同步。",
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 nuphy-src/qmk_firmware (keyboards/nuphy/halo96_v2/ansi/keymaps/via/keymap.c, sha256:c26368efff2f6c3c)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "nuphy-src/qmk_firmware — keyboards/nuphy/halo96_v2/ansi/keymaps/via/keymap.c",
+      "url": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo96_v2/ansi/keymaps/via/keymap.c",
+      "sha256": "c26368efff2f6c3c",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "nuphy-src/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo96_v2/ansi/keyboard.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "F1": {
+      "label": "屏幕亮度减",
+      "shortLabel": "屏暗",
+      "category": "system",
+      "icon": "sun-dim"
+    },
+    "F2": {
+      "label": "屏幕亮度加",
+      "shortLabel": "屏亮",
+      "category": "system",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一首",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一首",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音 / 取消静音",
+      "shortLabel": "静音",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量减",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量增",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "Delete": {
+      "label": "Insert",
+      "shortLabel": "Ins",
+      "category": "navigation"
+    },
+    "Digit1": {
+      "label": "蓝牙通道 1（长按配对）",
+      "shortLabel": "BT 1",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙通道 2（长按配对）",
+      "shortLabel": "BT 2",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙通道 3（长按配对）",
+      "shortLabel": "BT 3",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线模式（长按对码）",
+      "shortLabel": "2.4G",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "BracketLeft": {
+      "label": "恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "BracketRight": {
+      "label": "开关自动休眠模式",
+      "shortLabel": "休眠开关",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "Backslash": {
+      "label": "查询剩余电量",
+      "shortLabel": "查电量",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "Comma": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Period": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowLeft": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowRight": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    }
+  }
+}

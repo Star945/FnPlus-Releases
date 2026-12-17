@@ -1,0 +1,203 @@
+{
+  "id": "nuphy-halo65-v2",
+  "brand": "NuPhy",
+  "model": "Halo65 V2",
+  "subtitle": "65% 67键无旋钮光环灯带 · 2.4G / 蓝牙 / 有线 QMK VIA",
+  "layout": "65%",
+  "hasKnob": false,
+  "protocol": "via",
+  "match": {
+    "vid": [
+      "0x19F5"
+    ],
+    "pid": [
+      "0x3315"
+    ],
+    "productNames": [
+      "NuPhy Halo65 V2"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "依据官方开源 QMK/VIA 固件源码 (nuphy-src/qmk_firmware) 逐键提取，支持 VIA 改键与实时同步。",
+  "author": "FnPlus Official QMK Importer",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "逐键自动提取自官方开源 QMK 固件仓库 nuphy-src/qmk_firmware (keyboards/nuphy/halo65_v2/ansi/keymaps/via/keymap.c, sha256:fc413c2a4a5cc986)。",
+  "sources": [
+    {
+      "type": "qmk-firmware",
+      "title": "nuphy-src/qmk_firmware — keyboards/nuphy/halo65_v2/ansi/keymaps/via/keymap.c",
+      "url": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo65_v2/ansi/keymaps/via/keymap.c",
+      "sha256": "fc413c2a4a5cc986",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "type": "qmk-firmware",
+      "title": "nuphy-src/qmk_firmware — hardware descriptor",
+      "url": "https://github.com/nuphy-src/qmk_firmware/blob/nuphy-keyboards/keyboards/nuphy/halo65_v2/ansi/keyboard.json",
+      "verifiedAt": "2026-12-14"
+    }
+  ],
+  "fnLayer": {
+    "Escape": {
+      "label": "反引号 ` / 波浪号 ~",
+      "shortLabel": "` / ~",
+      "category": "function"
+    },
+    "Digit1": {
+      "label": "F1",
+      "shortLabel": "F1",
+      "category": "function"
+    },
+    "Digit2": {
+      "label": "F2",
+      "shortLabel": "F2",
+      "category": "function"
+    },
+    "Digit3": {
+      "label": "F3",
+      "shortLabel": "F3",
+      "category": "function"
+    },
+    "Digit4": {
+      "label": "F4",
+      "shortLabel": "F4",
+      "category": "function"
+    },
+    "Digit5": {
+      "label": "F5",
+      "shortLabel": "F5",
+      "category": "function"
+    },
+    "Digit6": {
+      "label": "F6",
+      "shortLabel": "F6",
+      "category": "function"
+    },
+    "Digit7": {
+      "label": "F7",
+      "shortLabel": "F7",
+      "category": "function"
+    },
+    "Digit8": {
+      "label": "F8",
+      "shortLabel": "F8",
+      "category": "function"
+    },
+    "Digit9": {
+      "label": "F9",
+      "shortLabel": "F9",
+      "category": "function"
+    },
+    "Digit0": {
+      "label": "F10",
+      "shortLabel": "F10",
+      "category": "function"
+    },
+    "Minus": {
+      "label": "F11",
+      "shortLabel": "F11",
+      "category": "function"
+    },
+    "Equal": {
+      "label": "F12",
+      "shortLabel": "F12",
+      "category": "function"
+    },
+    "KeyQ": {
+      "label": "蓝牙通道 1（长按配对）",
+      "shortLabel": "BT 1",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyW": {
+      "label": "蓝牙通道 2（长按配对）",
+      "shortLabel": "BT 2",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyE": {
+      "label": "蓝牙通道 3（长按配对）",
+      "shortLabel": "BT 3",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyR": {
+      "label": "2.4G 无线模式（长按对码）",
+      "shortLabel": "2.4G",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "BracketLeft": {
+      "label": "恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "BracketRight": {
+      "label": "开关自动休眠模式",
+      "shortLabel": "休眠开关",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "Backslash": {
+      "label": "查询剩余电量",
+      "shortLabel": "查电量",
+      "category": "wireless",
+      "icon": "battery"
+    },
+    "PageUp": {
+      "label": "Home 行首",
+      "shortLabel": "Home",
+      "category": "navigation",
+      "icon": "home"
+    },
+    "Comma": {
+      "label": "灯效速度减慢",
+      "shortLabel": "灯效慢",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Period": {
+      "label": "灯效速度加快",
+      "shortLabel": "灯效快",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowUp": {
+      "label": "背光亮度增加",
+      "shortLabel": "灯调亮",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "PageDown": {
+      "label": "End 行尾",
+      "shortLabel": "End",
+      "category": "navigation",
+      "icon": "end"
+    },
+    "ArrowLeft": {
+      "label": "下一预设灯效",
+      "shortLabel": "下灯效",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ArrowDown": {
+      "label": "背光亮度降低",
+      "shortLabel": "灯调暗",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowRight": {
+      "label": "背光色相增加",
+      "shortLabel": "色相增",
+      "category": "lighting",
+      "icon": "palette"
+    }
+  }
+}

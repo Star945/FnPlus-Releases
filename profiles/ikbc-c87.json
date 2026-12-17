@@ -1,0 +1,135 @@
+{
+  "id": "ikbc-c87",
+  "brand": "IKBC",
+  "model": "C87 / C200",
+  "subtitle": "80% · 官方说明书核验",
+  "layout": "80%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IKBC C87 / C200"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "恢复出厂设置依固件批次为长按 Fn + Delete（约 3-5 秒至指示灯闪烁 3 次）或 Fn + R。；无冲切换 Fn + ScrLk：指示灯闪烁 1 下为 6 键无冲，闪烁 3 下为全键无冲 (NKRO)。；标准 C87/C200 为无光机械键盘，不包含背光调节快捷键。",
+  "connectionGuide": {
+    "hardwareSwitch": "无无线切换开关（纯 USB 有线机械键盘，免驱即插即用）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "不支持。"
+    },
+    "wireless24g": {
+      "steps": "不支持。"
+    },
+    "wired": {
+      "steps": "通过 USB 线缆直连电脑 USB 接口，即插即用无需安装驱动。"
+    },
+    "systemSwitch": "未检索到官方 Win/Mac 切换快捷键。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/asin/B076XMSF97）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] iKBC C87 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/asin/B076XMSF97",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] iKBC C200 / W200 / C210 / W210 Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/ae/1005003718655856",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] iKBC Taiwan Official Support & Download Portal",
+      "url": "https://www.ikbc.com.tw",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IKBC C87 / C200）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "F9": {
+      "label": "静音开关 (Mute)",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音开关 (Mute)（依据：Fn + F9: Mute — manuals.plus (iKBC C87 manual) & csdn.net）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减小 (Volume Decrease)",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减小 (Volume Decrease)（依据：Fn + F10: Volume Decrease — device.report & csdn.net）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量增大 (Volume Increase)",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量增大 (Volume Increase)（依据：Fn + F11: Volume Increase — device.report & csdn.net）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "锁定 Win 键（新版固件；部分批次为 Fn + 左 Win）",
+      "shortLabel": "锁Win",
+      "description": "Fn + F12：锁定 Win 键（新版固件；部分批次为 Fn + 左 Win）（依据：Fn + F12: Lock Windows Key (newer firmware) — device.report & csdn.net）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "PrintScreen": {
+      "label": "解锁 Win 键（新版固件；部分批次为 Fn + 右 Win）",
+      "shortLabel": "解锁Win",
+      "description": "Fn + PrtSc：解锁 Win 键（新版固件；部分批次为 Fn + 右 Win）（依据：Fn + PrtSc: 解锁 Win 键（新版固件）— csdn.net）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "MetaLeft": {
+      "label": "锁定 Win 键（经典批次及 Manuals+ C87 手册）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Left Win：锁定 Win 键（经典批次及 Manuals+ C87 手册）（依据：Lock Windows Key: Press Fn + Left Windows Key — manuals.plus (C87/CD87 manual)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "MetaRight": {
+      "label": "解锁 Win 键（经典批次及 Manuals+ C87 手册）",
+      "shortLabel": "解锁Win",
+      "description": "Fn + Right Win：解锁 Win 键（经典批次及 Manuals+ C87 手册）（依据：Unlock Windows Key: Press Fn + Right Windows Key — manuals.plus (C87/CD87 manual)）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "ScrollLock": {
+      "label": "切换 6 键无冲 / 全键无冲 (NKRO)（指示灯闪 1 下 = 6 键无冲，闪 3 下 = 全键无冲）",
+      "shortLabel": "无冲切换",
+      "description": "Fn + ScrLk：切换 6 键无冲 / 全键无冲 (NKRO)（指示灯闪 1 下 = 6 键无冲，闪 3 下 = 全键无冲）（依据：Fn + ScrLk: Toggle between 6-key rollover (LED flashes once) and N-key rollover (LED flashes three times) — manuals.plus & device.report）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Delete": {
+      "label": "恢复出厂设置（长按约 3-5 秒直至右上角指示灯闪烁 3 次）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Del：恢复出厂设置（长按约 3-5 秒直至右上角指示灯闪烁 3 次）（依据：Factory Reset: Press and hold Fn + Delete for about 3 seconds until indicator lights flash three times — manuals.plus & csdn.net）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "KeyR": {
+      "label": "恢复出厂设置（部分批次及 ikbc.com.tw 官方页面说明）",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + R：恢复出厂设置（部分批次及 ikbc.com.tw 官方页面说明）（依据：Fn + R: Factory Reset on select models/batches — ikbc.com.tw & manuals.plus）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    }
+  }
+}

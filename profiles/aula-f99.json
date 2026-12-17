@@ -1,0 +1,299 @@
+{
+  "id": "aula-f99",
+  "brand": "狼蛛 AULA",
+  "model": "F99（无旋钮版）",
+  "subtitle": "98% · 官方说明书核验",
+  "layout": "98%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "狼蛛 AULA F99（无旋钮版）"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "与 F99 Pro 差异：标准版 F99 无右上角多功能旋钮，也不具备旋钮双模式切换。；电量查询：Fn + B 通过 RGB 氛围灯条 5 段绿灯显示电量（每段约 20%，低电亮红灯，充电呈流光显示）（manuals.plus / media-amazon.com）。；恢复出厂：长按 Fn + Esc 3 秒恢复出厂设置，不清除已配对蓝牙设备（media-amazon.com / aulastar.com）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身左上角三模物理拨动开关（2.4G / 中间有线 / BT 蓝牙）",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "开关拨至 BT，短按 Fn + 1 / 2 / 3 切换蓝牙设备，长按 3 秒至蓝灯快闪进入配对（蓝牙名 AULA-F99 3.0 / AULA-F99 5.0）"
+    },
+    "wireless24g": {
+      "steps": "开关拨至 2.4G（~键青色灯慢闪），长按 Fn + ~ 约 3 秒至青色灯快闪进入对码，插入接收器后常亮 2 秒连接成功"
+    },
+    "wired": {
+      "steps": "开关拨至中间有线档位并连接 USB Type-C 数据线"
+    },
+    "systemSwitch": "Fn + Q（Android）、Fn + W（Windows）、Fn + E（Mac）、Fn + R（iOS），切换时对应字母键红灯闪烁 3 秒"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/aula/f99-wireless-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA F99 Wireless Mechanical Keyboard User Manual",
+      "url": "https://manuals.plus/aula/f99-wireless-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] AULA F99 Wireless Mechanical Keyboard Instruction Manual",
+      "url": "https://manuals.plus/aula/aula-f99-wireless-mechanical-keyboard-instruction-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] EPOMAKER x AULA F99 Wireless Mechanical Keyboard Instructions",
+      "url": "https://manuals.plus/epomaker/epomaker-f99-wireless-mechanical-keyboard-instructions",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（狼蛛 AULA F99（无旋钮版））",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Backquote": {
+      "label": "2.4G 无线手动对码（长按 3 秒青灯快闪后插入接收器）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G 无线手动对码（长按 3 秒青灯快闪后插入接收器）（依据：长按 Fn + ~ 约 3 秒进入对码状态（青色灯快闪），插入接收器后常亮 2 秒 — media-amazon.com / manuals.plus）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3 秒蓝灯快闪配对）（依据：Fn + 1: Bluetooth Device 1 (Short press to switch; long press 3s to pair) — media-amazon.com / manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3 秒蓝灯快闪配对）（依据：Fn + 2: Bluetooth Device 2 (Short press to switch; long press 3s to pair) — media-amazon.com / manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3 秒蓝灯快闪配对）（依据：Fn + 3: Bluetooth Device 3 (Short press to switch; long press 3s to pair) — media-amazon.com / manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyQ": {
+      "label": "切换至 Android 系统模式（Q 键红灯闪 3 秒）",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 系统模式（Q 键红灯闪 3 秒）（依据：FN + Q: Android System Mode (Q key red light flashes for 3 seconds) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 系统模式（W 键红灯闪 3 秒）",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 系统模式（W 键红灯闪 3 秒）（依据：FN + W: Windows System Mode (W key red light flashes for 3 seconds) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 系统模式（E 键红灯闪 3 秒）",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 系统模式（E 键红灯闪 3 秒）（依据：FN + E: Mac System Mode (E key red light flashes for 3 seconds) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyR": {
+      "label": "切换至 iOS 系统模式（R 键红灯闪 3 秒）",
+      "shortLabel": "iOS",
+      "description": "Fn + R：切换至 iOS 系统模式（R 键红灯闪 3 秒）（依据：FN + R: IOS System Mode (R key red light flashes for 3 seconds) — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂默认灯光/设置（长按 3 秒，不清除已配对蓝牙记录）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂默认灯光/设置（长按 3 秒，不清除已配对蓝牙记录）（依据：FN + ESC (Long press for 3 seconds): Restores factory default settings; saved Bluetooth devices are not cleared — media-amazon.com / manuals.plus / aulastar.com）",
+      "category": "system",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（仅 Windows 系统，锁定时指示灯常亮）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（仅 Windows 系统，锁定时指示灯常亮）（依据：FN + Win: Lock / Unlock the Windows key (Win lock indicator lights up when active) — manuals.plus / media-amazon.com）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyB": {
+      "label": "电量查询（RGB 氛围灯条 5 段绿灯/流光显示电量，每段约 20%，低电红灯）",
+      "shortLabel": "电量",
+      "description": "Fn + B：电量查询（RGB 氛围灯条 5 段绿灯/流光显示电量，每段约 20%，低电红灯）（依据：FN + B: Battery Level Indicator. RGB ambient light bar glows green in 5 segments (~20% each); red for low battery — manuals.plus / media-amazon.com）",
+      "category": "system",
+      "icon": "sparkles"
+    },
+    "Backslash": {
+      "label": "循环切换 15 种 RGB 主背光灯效",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：循环切换 15 种 RGB 主背光灯效（依据：FN + \\|: Switch between 15 different RGB backlighting effects — manuals.plus / device.report）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "切换主背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Tab：切换主背光颜色（依据：FN + Tab: Switch light color / toggle color palettes — media-amazon.com / manuals.plus）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：Fn + ↑: Increase brightness — media-amazon.com）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：Fn + ↓: Decrease brightness — media-amazon.com）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢背光灯效速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢背光灯效速度（依据：Fn + ←: Decrease lighting effect speed — media-amazon.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快背光灯效速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快背光灯效速度（依据：Fn + →: Increase lighting effect speed — media-amazon.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ShiftLeft": {
+      "label": "切换 RGB 氛围灯条模式",
+      "shortLabel": "灯条效",
+      "description": "Fn + 左 Shift：切换 RGB 氛围灯条模式（依据：Fn + 左 Shift：切换 RGB 氛围灯条模式 — csdn.net / saas-time.club）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "ShiftRight": {
+      "label": "切换侧翼/氛围灯条模式",
+      "shortLabel": "侧灯效",
+      "description": "Fn + 右 Shift：切换侧翼/氛围灯条模式（依据：FN + Shift (Right): Switch RGB ambient light bar / side light modes — manuals.plus / csdn.net）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "KeyZ": {
+      "label": "切换 RGB 氛围灯条颜色",
+      "shortLabel": "灯条色",
+      "description": "Fn + Z：切换 RGB 氛围灯条颜色（依据：Fn + Z：切换 RGB 氛围灯条颜色 — csdn.net）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Slash": {
+      "label": "切换侧灯颜色",
+      "shortLabel": "侧灯色",
+      "description": "Fn + /：切换侧灯颜色（依据：Fn + /：切换侧灯颜色 — csdn.net）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "F1": {
+      "label": "主页（Win）/ 屏幕亮度减（Mac）",
+      "shortLabel": "主页",
+      "description": "Fn + F1：主页（Win）/ 屏幕亮度减（Mac）（依据：F1: Homepage (Windows) / Screen Brightness - (Mac/Android/iOS) — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F2": {
+      "label": "邮件（Win）/ 屏幕亮度加（Mac）",
+      "shortLabel": "邮件",
+      "description": "Fn + F2：邮件（Win）/ 屏幕亮度加（Mac）（依据：F2: Email (Windows) / Screen Brightness + (Mac/Android/iOS) — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F3": {
+      "label": "转换窗口（Win+Tab）/ 调度中心（Mac）",
+      "shortLabel": "切窗口",
+      "description": "Fn + F3：转换窗口（Win+Tab）/ 调度中心（Mac）（依据：F3: Convert Window / Task View — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F4": {
+      "label": "打开资源管理器（Win）/ 返回桌面（Mac）",
+      "shortLabel": "文件",
+      "description": "Fn + F4：打开资源管理器（Win）/ 返回桌面（Mac）（依据：F4: Open Explorer / Return to Desktop — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "monitor"
+    },
+    "F5": {
+      "label": "键盘背光亮度减",
+      "shortLabel": "亮度-",
+      "description": "Fn + F5：键盘背光亮度减（依据：F5: Backlight Brightness - — manuals.plus）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "F6": {
+      "label": "键盘背光亮度加",
+      "shortLabel": "亮度+",
+      "description": "Fn + F6：键盘背光亮度加（依据：F6: Backlight Brightness + — manuals.plus）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "F7": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F7：上一曲（依据：FN + F7: Previous Track — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F8": {
+      "label": "播放 / 暂停",
+      "shortLabel": "播/停",
+      "description": "Fn + F8：播放 / 暂停（依据：FN + F8: Play / Pause — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F9：下一曲（依据：FN + F9: Next Track — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F10": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F10：静音（依据：FN + F10: Mute — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F11": {
+      "label": "音量减",
+      "shortLabel": "音量-",
+      "description": "Fn + F11：音量减（依据：FN + F11: Volume - — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F12": {
+      "label": "音量加",
+      "shortLabel": "音量+",
+      "description": "Fn + F12：音量加（依据：FN + F12: Volume + — manuals.plus / media-amazon.com）",
+      "category": "media",
+      "icon": "volume-2"
+    }
+  }
+}

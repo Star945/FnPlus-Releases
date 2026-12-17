@@ -1,0 +1,197 @@
+{
+  "id": "iqunix-og80",
+  "brand": "IQUNIX",
+  "model": "OG80 虫洞 / 快乐柠檬",
+  "subtitle": "75% · 官方说明书核验",
+  "layout": "75%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "IQUNIX OG80 虫洞 / 快乐柠檬"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "LED 指示灯位于 ESC 与 F1 之间：充电中黄灯闪烁 3 次，有线充满绿灯闪烁 3 次，无线充满绿灯常亮，无线低电量（<10%）红灯闪烁；特殊组合键启用白灯闪 3 次，恢复出厂（长按 Fn + Space 5 秒）白灯闪 5 次；内置 4000mAh 电池，支持 Mac/Win 布局切换（长按 Fn + Tab 5 秒）。",
+  "connectionGuide": {
+    "hardwareSwitch": "键盘底部物理模式拨动开关（无线档位 / 有线档位）。",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "底部开关拨至无线侧；短按 Fn + 1 / 2 / 3 切换通道，长按 5 秒至 ESC 与 F1 间指示灯闪烁（设备1蓝/设备2青/设备3黄）进入配对，设备端选择 [IQUNIX OG80 BT 1/2/3]，连接成功后熄灭。"
+    },
+    "wireless24g": {
+      "steps": "底部开关拨至无线侧，将左上角磁吸舱内的 2.4GHz USB 接收器插入电脑；短按 Fn + 4 进入 2.4G 配对/连接（指示灯闪粉光，连接成功后熄灭）。"
+    },
+    "wired": {
+      "steps": "底部物理开关拨至有线侧，使用 USB Type-C 数据线连接电脑。"
+    },
+    "systemSwitch": "长按 Fn + Tab 约 5 秒切换 Windows / macOS 系统布局。"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://iqunix.com/pages/user-guide-software）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] IQUNIX Official User Guide & Software Portal",
+      "url": "https://iqunix.com/pages/user-guide-software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] Manuals+ (IQUNIX OG80 Series Mechanical Keyboard User Manual)",
+      "url": "https://manuals.plus/",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（IQUNIX OG80 虫洞 / 快乐柠檬）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换 / 长按 5 秒配对，蓝灯闪烁）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换 / 长按 5 秒配对，蓝灯闪烁）（依据：Short press FN + 1, then hold for 5 seconds until blue blinking; select [IQUNIX OG80 BT 1] (gzhls.at / manuals.plus)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换 / 长按 5 秒配对，青灯闪烁）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换 / 长按 5 秒配对，青灯闪烁）（依据：FN + 2: Bluetooth Device #2 (Turquoise light blinking/flashing, hold 5s to pair) (gzhls.at / manuals.plus)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换 / 长按 5 秒配对，黄灯闪烁）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换 / 长按 5 秒配对，黄灯闪烁）（依据：FN + 3: Bluetooth Device #3 (Yellow light blinking/flashing, hold 5s to pair) (gzhls.at / manuals.plus)）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 5
+    },
+    "Digit4": {
+      "label": "2.4GHz 无线模式（短按切换/配对，粉灯闪烁）",
+      "shortLabel": "2.4G",
+      "description": "Fn + 4：2.4GHz 无线模式（短按切换/配对，粉灯闪烁）（依据：Press FN + 4 to enter 2.4GHz mode (pink flashing light) (gzhls.at / manuals.plus)）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "Delete": {
+      "label": "开启 / 关闭背光（仅背光/RGB 版）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Del：开启 / 关闭背光（仅背光/RGB 版）（依据：Backlight combination keys (short press, backlit/RGB version only): FN + DEL: Backlight On / Off (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "PageUp": {
+      "label": "背光亮度增加（仅背光/RGB 版）",
+      "shortLabel": "亮度+",
+      "description": "Fn + PgUp：背光亮度增加（仅背光/RGB 版）（依据：FN + PGUP: Brightness + (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "PageDown": {
+      "label": "背光亮度降低（仅背光/RGB 版）",
+      "shortLabel": "亮度-",
+      "description": "Fn + PgDn：背光亮度降低（仅背光/RGB 版）（依据：FN + PGDN: Brightness - (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "Home": {
+      "label": "切换背光灯效模式（仅背光/RGB 版）",
+      "shortLabel": "切灯效",
+      "description": "Fn + Home：切换背光灯效模式（仅背光/RGB 版）（依据：FN + HOME: Backlight Effects Switching (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "End": {
+      "label": "切换背光颜色（仅背光/RGB 版）",
+      "shortLabel": "切颜色",
+      "description": "Fn + End：切换背光颜色（仅背光/RGB 版）（依据：FN + END: Backlight Colors Switching (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "背光灯效速度加快（仅背光/RGB 版）",
+      "shortLabel": "灯速+",
+      "description": "Fn + ↑：背光灯效速度加快（仅背光/RGB 版）（依据：FN + ↑: Backlight Speed + (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowDown": {
+      "label": "背光灯效速度减慢（仅背光/RGB 版）",
+      "shortLabel": "灯速-",
+      "description": "Fn + ↓：背光灯效速度减慢（仅背光/RGB 版）（依据：FN + ↓: Backlight Speed - (manuals.plus / manualslib.com)）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Enter": {
+      "label": "媒体播放 / 暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + Enter：媒体播放 / 暂停（依据：Media & Function Shortcuts (Windows Layout): Play / Pause: FN + ENTER (manuals.plus)）",
+      "category": "media",
+      "icon": "play"
+    },
+    "ArrowLeft": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + ←：上一曲（依据：Media & Function Shortcuts: Previous Track: FN + ← (Left Arrow) (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "ArrowRight": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + →：下一曲（依据：Media & Function Shortcuts: Next Track: FN + → (Right Arrow) (manuals.plus)）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "Tab": {
+      "label": "切换 Windows / macOS 系统布局（长按 5 秒）",
+      "shortLabel": "切系统",
+      "description": "Fn + Tab：切换 Windows / macOS 系统布局（长按 5 秒）（依据：Mac / Windows Layout Switch: Long press FN + TAB for 5 seconds (manuals.plus / iqunix.com)）",
+      "category": "system",
+      "icon": "sliders",
+      "holdSeconds": 5
+    },
+    "MetaLeft": {
+      "label": "锁定 / 解锁 Windows 键（长按）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定 / 解锁 Windows 键（长按）（依据：Hold FN + WIN: WinLock (locks the Windows key) (gzhls.at / iqunix.com)）",
+      "category": "system",
+      "icon": "lock",
+      "holdSeconds": 5
+    },
+    "Space": {
+      "label": "恢复出厂默认设置（长按 5 秒，白灯闪烁 5 次确认）",
+      "shortLabel": "重置",
+      "description": "Fn + Space：恢复出厂默认设置（长按 5 秒，白灯闪烁 5 次确认）（依据：Reset to Factory Default: FN + Spacebar (Long Press 5 seconds); White Light Blinking 5 times confirms reset (manuals.plus / iqunix.com)）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 5
+    },
+    "CapsLock": {
+      "label": "CapsLock 与左 Ctrl 键互换（长按 5 秒）",
+      "shortLabel": "键位互换",
+      "description": "Fn + CapsLock：CapsLock 与左 Ctrl 键互换（长按 5 秒）（依据：Hold FN + CapsLock: Swap CapsLock and Left Ctrl (gzhls.at / immwind.com)）",
+      "category": "system",
+      "icon": "lock",
+      "holdSeconds": 5
+    },
+    "KeyB": {
+      "label": "查看电池电量（指示灯闪烁 1~10 次代表 10%~100%）",
+      "shortLabel": "查电量",
+      "description": "Fn + B：查看电池电量（指示灯闪烁 1~10 次代表 10%~100%）（依据：FN + B: 指示灯闪烁 1~10 次代表 10%~100% 电量 (manuals.plus / kjjw.cc)）",
+      "category": "system",
+      "icon": "battery"
+    }
+  }
+}

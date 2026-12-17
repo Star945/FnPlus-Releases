@@ -1,0 +1,221 @@
+{
+  "id": "leobog-k81",
+  "brand": "LEOBOG",
+  "model": "K81 / K81 Pro",
+  "subtitle": "75%-81 · 带旋钮 · 官方说明书核验",
+  "layout": "75%-81",
+  "hasKnob": true,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "LEOBOG K81 / K81 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电池与休眠：内置约 3000mAh 锂电池，无线模式下 5 分钟无操作进入省电休眠，单击任意键唤醒（manuals.plus / scribd.com）。；电量显示：K81 Pro 可通过 0.85 英寸 LCD 彩屏直接显示剩余电量百分比与充电状态；标准版 K81 手册中未见 Fn + B 的硬编码全局定义（manuals.plus）。；恢复出厂：长按 Fn + Esc 3 秒恢复出厂默认灯效与基础设置，不清除已配对蓝牙设备（manuals.plus）。",
+  "connectionGuide": {
+    "hardwareSwitch": "机身物理三模切换开关（有线 / 2.4G / 蓝牙）；K81 Pro 亦可通过 0.85 英寸 LCD 屏幕菜单配合旋钮切换连接模式",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "切至 BT 模式，长按 Fn + 1 / 2 / 3 约 3-5 秒至蓝灯快闪配对（蓝牙名 LEOBOG K81 / K81-BT / K81Pro-5.1），短按切换设备"
+    },
+    "wireless24g": {
+      "steps": "切至 2.4G 模式，长按 Fn + ~ 约 3-5 秒至绿灯快闪对码后插入接收器（K81 Pro 亦可在屏幕选择 2.4G 后长按旋钮 5 秒进入对码）"
+    },
+    "wired": {
+      "steps": "连接 USB Type-C 数据线并将开关/屏幕菜单切换至有线模式"
+    },
+    "systemSwitch": "Fn + Q（Android）、Fn + W（Windows）、Fn + E（Mac，左 Win/Alt 转为 Option/Command）、Fn + R（iOS）；K81 Pro 也可通过屏幕菜单切换"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://leobogtech.com/products/leobog-k81-75-wireless-mechanical-keyboard）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Official Product Page - K81 75% Wireless Mechanical Keyboard",
+      "url": "https://leobogtech.com/products/leobog-k81-75-wireless-mechanical-keyboard",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG Official Software & Downloads Hub",
+      "url": "https://leobogtech.com/pages/software",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] LEOBOG K81 Official Driver Package (Shopify CDN)",
+      "url": "https://cdn.shopify.com/s/files/1/0840/2295/2254/files/LEOBOG_K81_driver.zip",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] LEOBOG K81 Wireless Keyboard User Manual",
+      "url": "https://manuals.plus/leobog/k81-wireless-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] EPOMAKER x LEOBOG K81 Type-C Mechanical Keyboard Instruction Manual",
+      "url": "https://manuals.plus/epomaker/k81-type-c-mechanical-keyboard-instruction-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（LEOBOG K81 / K81 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Backquote": {
+      "label": "2.4G 无线模式/对码（长按 3-5 秒绿灯快闪配对）",
+      "shortLabel": "2.4G",
+      "description": "Fn + ~：2.4G 无线模式/对码（长按 3-5 秒绿灯快闪配对）（依据：2.4GHz Wireless Pairing: Toggle to 2.4G mode, hold FN + ~ for 3-5 seconds until it flashes green — manuals.plus）",
+      "category": "wireless",
+      "icon": "wifi",
+      "holdSeconds": 3
+    },
+    "Digit1": {
+      "label": "蓝牙设备 1（短按切换，长按 3-5 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1（短按切换，长按 3-5 秒蓝灯快闪配对）（依据：Bluetooth Pairing (BT1/2/3): Hold FN + 1/2/3 for 3-5 seconds until indicator flashes quickly blue — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2（短按切换，长按 3-5 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2（短按切换，长按 3-5 秒蓝灯快闪配对）（依据：Bluetooth Pairing: Hold FN + 2 for 3-5 seconds to pair; short press to switch — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3（短按切换，长按 3-5 秒蓝灯快闪配对）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3（短按切换，长按 3-5 秒蓝灯快闪配对）（依据：Bluetooth Pairing: Hold FN + 3 for 3-5 seconds to pair; short press to switch — manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "KeyQ": {
+      "label": "切换至 Android 模式",
+      "shortLabel": "安卓",
+      "description": "Fn + Q：切换至 Android 模式（依据：FN + Q: Switch to Android Mode — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyW": {
+      "label": "切换至 Windows 模式",
+      "shortLabel": "Win",
+      "description": "Fn + W：切换至 Windows 模式（依据：FN + W: Switch to Windows Mode — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyE": {
+      "label": "切换至 Mac 模式",
+      "shortLabel": "Mac",
+      "description": "Fn + E：切换至 Mac 模式（依据：FN + E: Switch to Mac Mode — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyR": {
+      "label": "切换至 iOS 模式",
+      "shortLabel": "iOS",
+      "description": "Fn + R：切换至 iOS 模式（依据：FN + R: Switch to iOS Mode — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "Escape": {
+      "label": "恢复出厂设置（长按 3 秒，恢复默认灯效，不清除已配对蓝牙设备）",
+      "shortLabel": "重置",
+      "description": "Fn + Esc：恢复出厂设置（长按 3 秒，恢复默认灯效，不清除已配对蓝牙设备）（依据：FN + ESC (Hold for 3 seconds): Reset keyboard to factory settings (restores default lighting; does not clear paired Bluetooth devices) — manuals.plus）",
+      "category": "system",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁 Win 键（Windows 模式）",
+      "shortLabel": "锁Win",
+      "description": "Fn + Win：锁定/解锁 Win 键（Windows 模式）（依据：FN + WIN: Win Lock (disables/enables Windows key) — manuals.plus）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "KeyU": {
+      "label": "Print Screen（PrtSc，Windows 模式）",
+      "shortLabel": "截屏",
+      "description": "Fn + U：Print Screen（PrtSc，Windows 模式）（依据：FN + U: Print Screen (PrtSc) — manuals.plus / aphnetworks.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "KeyI": {
+      "label": "Scroll Lock（ScrLk，Windows 模式）",
+      "shortLabel": "ScrLk",
+      "description": "Fn + I：Scroll Lock（ScrLk，Windows 模式）（依据：FN + I: Scroll Lock (ScrLk) — manuals.plus / aphnetworks.com）",
+      "category": "navigation",
+      "icon": "lock"
+    },
+    "KeyO": {
+      "label": "Pause / Break（Windows 模式）",
+      "shortLabel": "Pause",
+      "description": "Fn + O：Pause / Break（Windows 模式）（依据：FN + O: Pause / Break — manuals.plus / aphnetworks.com）",
+      "category": "navigation",
+      "icon": "sliders"
+    },
+    "Backslash": {
+      "label": "循环切换 RGB 背光灯效模式",
+      "shortLabel": "切灯效",
+      "description": "Fn + \\|：循环切换 RGB 背光灯效模式（依据：FN + \\|: 切换背光特效（cycle through RGB lighting effects）— manuals.plus / aphnetworks.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Tab": {
+      "label": "切换背光颜色",
+      "shortLabel": "切颜色",
+      "description": "Fn + Tab：切换背光颜色（依据：FN + TAB：切换背光颜色 — manuals.plus）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：Fn + Up Arrow: Increase Backlight Brightness — manuals.plus）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：Fn + Down Arrow: Decrease Backlight Brightness — manuals.plus）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "减慢背光灯效速度",
+      "shortLabel": "速度-",
+      "description": "Fn + ←：减慢背光灯效速度（依据：Fn + Left Arrow: Adjust Lighting Effect Speed — manuals.plus）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快背光灯效速度",
+      "shortLabel": "速度+",
+      "description": "Fn + →：加快背光灯效速度（依据：Fn + Right Arrow: Adjust Lighting Effect Speed — manuals.plus）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "Knob": {
+      "label": "日常旋转调音量、短按播放/暂停；K81 Pro 菜单下旋转滚动 0.85 英寸 LCD 彩屏选项、短按确认，2.4G 下长按 5 秒进入对码",
+      "shortLabel": "旋钮",
+      "description": "旋钮旋转 / 短按 / 长按：日常旋转调音量、短按播放/暂停；K81 Pro 菜单下旋转滚动 0.85 英寸 LCD 彩屏选项、短按确认，2.4G 下长按 5 秒进入对码（依据：旋转调音量或滚动 LCD 菜单，短按确认或播放/暂停；K81 Pro 2.4G 模式下长按旋钮 5 秒进入配对 — manuals.plus / scribd.com）",
+      "category": "media",
+      "icon": "wifi",
+      "holdSeconds": 5
+    }
+  }
+}

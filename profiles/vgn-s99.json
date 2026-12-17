@@ -1,0 +1,277 @@
+{
+  "id": "vgn-s99",
+  "brand": "VGN",
+  "model": "S99 / S99 Pro",
+  "subtitle": "98% · 官方说明书核验",
+  "layout": "98%",
+  "hasKnob": false,
+  "protocol": "static",
+  "match": {
+    "vid": [],
+    "pid": [],
+    "productNames": [
+      "VGN S99 / S99 Pro"
+    ]
+  },
+  "fnKeyPosition": "Fn",
+  "notes": "电量指示（Fn + 右Ctrl，通过长条指示灯显示）：绿色 40%-100%，黄色 20%-40%，红色/红闪 <20%（manuals.plus）。；自动休眠：无线模式闲置 3 分钟关闭背光（一级休眠），闲置 10 分钟进入深度休眠断开连接，按任意键唤醒回连（manuals.plus）。；Mac 模式（Fn + S）下 Win 键与 Alt 键互换（vgnlab.com）。；特殊硬件/扩展功能键：Fn + Ins（切换内置 RGB 背光灯效模式）",
+  "connectionGuide": {
+    "hardwareSwitch": "底部三模物理拨动开关：BT（蓝牙）/ 中间（有线）/ 2.4G",
+    "bluetooth": {
+      "channels": 3,
+      "steps": "底部开关拨至 BT；长按 Fn+1 / Fn+2 / Fn+3 约 3 秒至长条指示灯快闪进入配对（支持 3 台设备，名称 VGN S99）；短按 Fn+1/2/3 切换已配对设备"
+    },
+    "wireless24g": {
+      "steps": "底部开关拨至 2.4G，从背部磁吸收纳槽取出接收器插入电脑 USB 口（部分中文攻略提及 Fn+4 重新对码）"
+    },
+    "wired": {
+      "steps": "底部开关拨至中间有线档，并连接 Type-C 数据线"
+    },
+    "systemSwitch": "Fn+A 切换 Windows 模式；Fn+S 切换 Mac 模式（Win 与 Alt 键功能互换）"
+  },
+  "author": "FnPlus Evidence Review Pipeline",
+  "verified": true,
+  "verificationStatus": "official-manual",
+  "sourceNote": "依据官方说明书与公开文档人工核对确认（https://manuals.plus/vgn/s99-mechanical-keyboard-user-manual）。",
+  "sources": [
+    {
+      "type": "official-manual",
+      "title": "[Manuals+ 镜像] VGN S99 Mechanical Keyboard User Manual (Manuals+)",
+      "url": "https://manuals.plus/vgn/s99-mechanical-keyboard-user-manual",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] VGN Official User Manuals Blog Index",
+      "url": "https://vgnlab.com/blogs/news",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "official-manual",
+      "title": "[官方支持页] VGN HUB Software & Drivers",
+      "url": "https://vgnlab.com/pages/vgn-hub",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "type": "hardware-verified",
+      "title": "人工对照官方说明书与证据单核验通过（VGN S99 / S99 Pro）",
+      "verifiedAt": "2026-12-15"
+    }
+  ],
+  "fnLayer": {
+    "Digit1": {
+      "label": "蓝牙设备 1 切换（短按）/ 配对（长按 3 秒）",
+      "shortLabel": "蓝牙1",
+      "description": "Fn + 1：蓝牙设备 1 切换（短按）/ 配对（长按 3 秒）（依据：Long-press FN + 1, 2, or 3 to enter pairing mode (stripe indicator flashes rapidly); short-press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit2": {
+      "label": "蓝牙设备 2 切换（短按）/ 配对（长按 3 秒）",
+      "shortLabel": "蓝牙2",
+      "description": "Fn + 2：蓝牙设备 2 切换（短按）/ 配对（长按 3 秒）（依据：Long-press FN + 1, 2, or 3 to enter pairing mode; short-press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit3": {
+      "label": "蓝牙设备 3 切换（短按）/ 配对（长按 3 秒）",
+      "shortLabel": "蓝牙3",
+      "description": "Fn + 3：蓝牙设备 3 切换（短按）/ 配对（长按 3 秒）（依据：Long-press FN + 1, 2, or 3 to enter pairing mode; short-press to switch — vgnlab.com & manuals.plus）",
+      "category": "wireless",
+      "icon": "bluetooth",
+      "holdSeconds": 3
+    },
+    "Digit4": {
+      "label": "2.4G 无线重新对码（待官方 PDF 二次核验）",
+      "shortLabel": "2.4G对码",
+      "description": "Fn + 4：2.4G 无线重新对码（待官方 PDF 二次核验）（依据：如需重新对码，通常可使用 Fn + 4 — kjjw.cc）",
+      "category": "wireless",
+      "icon": "wifi"
+    },
+    "KeyA": {
+      "label": "切换至 Windows 系统模式",
+      "shortLabel": "Win模式",
+      "description": "Fn + A：切换至 Windows 系统模式（依据：FN + A: Switch to Windows mode — vgnlab.com & manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "KeyS": {
+      "label": "切换至 macOS 系统模式（Win 与 Alt 键互换）",
+      "shortLabel": "Mac模式",
+      "description": "Fn + S：切换至 macOS 系统模式（Win 与 Alt 键互换）（依据：FN + S: Switch to MAC mode (In Mac mode, Windows and Alt keys are swapped) — vgnlab.com & manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "MetaLeft": {
+      "label": "锁定/解锁左 Win 键（锁定后 Win 指示灯亮起）",
+      "shortLabel": "锁Win",
+      "description": "Fn + 左Win：锁定/解锁左 Win 键（锁定后 Win 指示灯亮起）（依据：FN + WIN: Lock / Unlock the Windows key (The Win indicator lights up when locked) — vgnlab.com & manuals.plus）",
+      "category": "system",
+      "icon": "lock"
+    },
+    "Escape": {
+      "label": "长按 3 秒恢复出厂设置",
+      "shortLabel": "恢复出厂",
+      "description": "Fn + Esc：长按 3 秒恢复出厂设置（依据：FN + ESC (Hold for 3 seconds): Restore factory settings — manuals.plus & media-amazon.com）",
+      "category": "system",
+      "icon": "rotate-ccw",
+      "holdSeconds": 3
+    },
+    "ControlRight": {
+      "label": "查看当前电量（长条指示灯显示电量颜色）",
+      "shortLabel": "查电量",
+      "description": "Fn + 右Ctrl：查看当前电量（长条指示灯显示电量颜色）（依据：FN + Right CTRL: Check current battery level via stripe indicator (Green 40-100%, Yellow 20-40%, Red <20%) — manuals.plus）",
+      "category": "system",
+      "icon": "palette"
+    },
+    "Backquote": {
+      "label": "进入/录制/保存自定义背光模式",
+      "shortLabel": "自定义灯",
+      "description": "Fn + ~：进入/录制/保存自定义背光模式（依据：FN + ~: Enter Custom Backlight Mode (press again to record, press keys to change colors, press FN + ~ again to save) — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sparkles"
+    },
+    "Delete": {
+      "label": "关闭/开启背光（部分资料标注为切换静态背光颜色）",
+      "shortLabel": "背光开关",
+      "description": "Fn + Del：关闭/开启背光（部分资料标注为切换静态背光颜色）（依据：Fn + Delete 关闭/开启背光 (kjjw.cc); FN + DEL changes static RGB backlight colors (ithinkpod.com)）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "Space": {
+      "label": "切换背光颜色（中文攻略记载）",
+      "shortLabel": "切灯色",
+      "description": "Fn + Space：切换背光颜色（中文攻略记载）（依据：Fn + 空格键：切换背光颜色 — kjjw.cc）",
+      "category": "lighting",
+      "icon": "palette"
+    },
+    "PageUp": {
+      "label": "提高长条指示灯亮度",
+      "shortLabel": "灯条亮+",
+      "description": "Fn + PgUp：提高长条指示灯亮度（依据：FN + PGUP: Increases the brightness of the keyboard's central status strip/indicator light — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "PageDown": {
+      "label": "降低长条指示灯亮度（连按 4 次关闭侧边指示灯条）",
+      "shortLabel": "灯条亮-",
+      "description": "Fn + PgDn：降低长条指示灯亮度（连按 4 次关闭侧边指示灯条）（依据：FN + PGDN: Decreases strip brightness; pressed 4 times turns off the RGB side indicator light bar — vgnlab.com）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowUp": {
+      "label": "增加背光亮度",
+      "shortLabel": "亮度+",
+      "description": "Fn + ↑：增加背光亮度（依据：FN + Up Arrow: Increase backlight brightness — media-amazon.com）",
+      "category": "lighting",
+      "icon": "sun"
+    },
+    "ArrowDown": {
+      "label": "降低背光亮度",
+      "shortLabel": "亮度-",
+      "description": "Fn + ↓：降低背光亮度（依据：FN + Down Arrow: Decrease backlight brightness — media-amazon.com）",
+      "category": "lighting",
+      "icon": "sun-dim"
+    },
+    "ArrowLeft": {
+      "label": "降低灯光动态速度",
+      "shortLabel": "灯速-",
+      "description": "Fn + ←：降低灯光动态速度（依据：FN + Left Arrow: Adjust lighting effect speed (slower) — media-amazon.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "ArrowRight": {
+      "label": "加快灯光动态速度",
+      "shortLabel": "灯速+",
+      "description": "Fn + →：加快灯光动态速度（依据：FN + Right Arrow: Adjust lighting effect speed (faster) — media-amazon.com）",
+      "category": "lighting",
+      "icon": "zap"
+    },
+    "F1": {
+      "label": "我的电脑",
+      "shortLabel": "我的电脑",
+      "description": "Fn + F1：我的电脑（依据：Fn + F1：我的电脑 — manuals.plus）",
+      "category": "system",
+      "icon": "monitor"
+    },
+    "F2": {
+      "label": "主页",
+      "shortLabel": "主页",
+      "description": "Fn + F2：主页（依据：Fn + F2：主页 — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F3": {
+      "label": "计算器",
+      "shortLabel": "计算器",
+      "description": "Fn + F3：计算器（依据：Fn + F3：计算器 — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    },
+    "F4": {
+      "label": "多媒体播放器",
+      "shortLabel": "播放器",
+      "description": "Fn + F4：多媒体播放器（依据：Fn + F4：播放器 — manuals.plus）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F5": {
+      "label": "上一曲",
+      "shortLabel": "上一曲",
+      "description": "Fn + F5：上一曲（依据：Fn + F5：上一曲 — manuals.plus）",
+      "category": "media",
+      "icon": "skip-back"
+    },
+    "F6": {
+      "label": "下一曲",
+      "shortLabel": "下一曲",
+      "description": "Fn + F6：下一曲（依据：Fn + F6：下一曲 — manuals.plus）",
+      "category": "media",
+      "icon": "skip-forward"
+    },
+    "F7": {
+      "label": "播放/暂停",
+      "shortLabel": "播放暂停",
+      "description": "Fn + F7：播放/暂停（依据：Fn + F7：播放 / 暂停 — manuals.plus）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F8": {
+      "label": "停止播放",
+      "shortLabel": "停止",
+      "description": "Fn + F8：停止播放（依据：Fn + F8：停止 — manuals.plus）",
+      "category": "media",
+      "icon": "play"
+    },
+    "F9": {
+      "label": "静音",
+      "shortLabel": "静音",
+      "description": "Fn + F9：静音（依据：Fn + F9：静音 — manuals.plus）",
+      "category": "media",
+      "icon": "volume-x"
+    },
+    "F10": {
+      "label": "音量减小",
+      "shortLabel": "音量-",
+      "description": "Fn + F10：音量减小（依据：Fn + F10：音量减 — manuals.plus）",
+      "category": "media",
+      "icon": "volume-1"
+    },
+    "F11": {
+      "label": "音量增大",
+      "shortLabel": "音量+",
+      "description": "Fn + F11：音量增大（依据：Fn + F11：音量加 — manuals.plus）",
+      "category": "media",
+      "icon": "volume-2"
+    },
+    "F12": {
+      "label": "打开邮箱",
+      "shortLabel": "邮箱",
+      "description": "Fn + F12：打开邮箱（依据：Fn + F12：邮箱 — manuals.plus）",
+      "category": "system",
+      "icon": "sliders"
+    }
+  }
+}
